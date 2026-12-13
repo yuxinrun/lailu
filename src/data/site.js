@@ -10,7 +10,7 @@ export const site = {
   storyCount: 61,
   chapterCount: 7,
   span: '1994 — 2026',
-  baseUrl: 'https://yuxinrun.github.io/the-life-i-walked-through',
+  baseUrl: 'https://www.yuxin.run/the-life-i-walked-through',
   repoName: 'the-life-i-walked-through',
   copyrightYear: 2026,
   theme: '人生往往不是在某个宏大的时刻突然改变，而是在一次次普通的犹豫、离开和重新开始里，慢慢转了方向。',

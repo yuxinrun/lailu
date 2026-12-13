@@ -107,7 +107,7 @@ export const charactersPage = {
 
         <section class="clover-rules" aria-labelledby="rules-title">
           <div class="clover-rules__visual">
-            <img src="${asset('images/stories/53.webp')}" alt="冬天乡村房屋门口搭起红色婚礼棚子的插画" width="1024" height="768" loading="lazy" />
+            <img src="${asset('images/stories/86.webp')}" alt="冬天乡村房屋门口搭起红色婚礼棚子的插画" width="1024" height="768" loading="lazy" />
             <span class="clover-rules__stamp">${icon('quill')} 写作约定</span>
           </div>
           <div class="clover-rules__content">

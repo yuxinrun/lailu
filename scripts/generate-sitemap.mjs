@@ -6,13 +6,15 @@ import { site } from '../src/data/site.js';
 
 const base = site.baseUrl;
 const storiesDir = path.resolve('src/data/stories');
-const files = (await readdir(storiesDir)).filter((file) => /^\d{2}\.js$/.test(file)).sort();
+const files = (await readdir(storiesDir)).filter((file) => /^\d{2,3}\.js$/.test(file)).sort();
 
 const stories = [];
 for (const file of files) {
   const module = await import(pathToFileURL(path.join(storiesDir, file)).href);
   stories.push(module.default);
 }
+
+stories.sort((a, b) => a.id - b.id);
 
 const latestDate = stories.map((story) => story.date).sort().at(-1);
 const escape = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

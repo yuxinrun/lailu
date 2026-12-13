@@ -56,13 +56,13 @@ const catalog = () => `
 
 const places = [
   { src: 'images/stories/07.webp', label: '小沈庄', note: '从东往西数第三户，西边隔壁是爷爷家' },
-  { src: 'images/stories/15.webp', label: '小于小吃部', note: '杨口乡街面，灯亮到夜里十一二点' },
-  { src: 'images/stories/36.webp', label: '农光东里', note: '北京的老小区，六层红砖楼，暖气片' },
-  { src: 'images/stories/53.webp', label: '家门口的婚礼', note: '2020 年，杨口乡那套房子的门口' },
-  { src: 'images/stories/32.webp', label: '京东仓库', note: '退件、货架和一套 WMS 系统' },
-  { src: 'images/stories/44.webp', label: '博世园区', note: '外包工牌戴了三年多的地方' },
-  { src: 'images/stories/35.webp', label: '北京南站', note: '二十五岁，第一次去那么远的地方' },
-  { src: 'images/stories/58.webp', label: '星鹊', note: '阳台上的书桌，和窗外的一只喜鹊' }
+  { src: 'images/stories/33.webp', label: '小于小吃部', note: '杨口乡街面，灯亮到夜里十一二点' },
+  { src: 'images/stories/64.webp', label: '农光东里', note: '北京的老小区，六层红砖楼，暖气片' },
+  { src: 'images/stories/86.webp', label: '家门口的婚礼', note: '2019 年冬天，杨口乡那套房子的门口' },
+  { src: 'images/stories/59.webp', label: '京东仓库', note: '退件、货架和一套 WMS 系统' },
+  { src: 'images/stories/74.webp', label: '博世园区', note: '外包工牌戴了三年多的地方' },
+  { src: 'images/stories/63.webp', label: '北京南站', note: '二十五岁，第一次去那么远的地方' },
+  { src: 'images/stories/97.webp', label: '星鹊', note: '阳台上的书桌，和窗外的一只喜鹊' }
 ];
 
 const faqs = [

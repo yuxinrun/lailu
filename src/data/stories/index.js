@@ -1,4 +1,4 @@
-const modules = import.meta.glob('./[0-9][0-9].js', { eager: true });
+const modules = import.meta.glob('./[0-9]*.js', { eager: true });
 
 export const stories = Object.values(modules)
   .map((module) => module.default)

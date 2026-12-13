@@ -146,7 +146,7 @@ const storyEntrance = () => `
         <span>离家、转行、成家</span>
       </div>
       <div class="story-grid story-grid--three">
-        ${[50, 48, 64].map((id) => storyMap.get(id)).filter(Boolean).map((story) => storyCard(story)).join('')}
+        ${[63, 61, 81].map((id) => storyMap.get(id)).filter(Boolean).map((story) => storyCard(story)).join('')}
       </div>
     </div>
   </section>
@@ -254,24 +254,24 @@ const twoLines = () => `
     <div class="world-grid">
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/stories/09.webp')}" alt="父母当年烧砖砌墙盖房的插画" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/stories/11.webp')}" alt="父母当年烧砖砌墙盖房的插画" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#8A6E4B;--tag-soft:#EFE8DA">在村里</span>
           <h3>砖窑、灶台、小吃部的灯</h3>
           <p>父亲在梯子上砌墙，母亲在下面递砖。他们用最笨的办法，把一间破土房变成三间瓦房，把一家人的日子往上垒。</p>
-          <a class="text-link" href="#/stories/9">读《砖窑与梯子》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/11">读《砖窑与梯子》 ${icon('arrowRight')}</a>
         </div>
       </article>
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/stories/45.webp')}" alt="博世办公室里加班的插画" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/stories/76.webp')}" alt="博世办公室里加班的插画" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#52667A;--tag-soft:#E4E8EE">在外面</span>
           <h3>工位、屏幕、夜里的代码</h3>
           <p>从京东仓库里对一套系统的好奇，到北京机房里的 Hello World，再到博世的工位和阳台上的工作室。我用了很多年，才把“想学”变成“会做”。</p>
-          <a class="text-link" href="#/stories/38">读《第一次运行成功》 ${icon('arrowRight')}</a>
+          <a class="text-link" href="#/stories/66">读《第一次运行成功》 ${icon('arrowRight')}</a>
         </div>
       </article>
     </div>

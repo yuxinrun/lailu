@@ -10,7 +10,7 @@ import { markRead, fontScaleLabel } from '../utils/storage.js';
 import { storyJsonLd } from '../utils/seo.js';
 
 const storyIdFromPath = (path) => {
-  const match = path.match(/^\/stories\/(\d{1,2})$/);
+  const match = path.match(/^\/stories\/(\d{1,3})$/);
   return match ? Number(match[1]) : null;
 };
 

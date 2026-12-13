@@ -3,7 +3,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const dir = path.resolve('src/data/stories');
-const files = (await fs.readdir(dir)).filter((f) => /^\d{2}\.js$/.test(f)).sort();
+const files = (await fs.readdir(dir)).filter((f) => /^\d{2,3}\.js$/.test(f)).sort();
 
 const newPrefix = (subject) =>
   `Warm watercolor and gouache illustration with fine pencil linework, ${subject} nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood,`;
@@ -26,6 +26,8 @@ for (const file of files) {
   const mod = await import(pathToFileURL(path.join(dir, file)).href);
   stories.push(mod.default);
 }
+
+stories.sort((a, b) => a.id - b.id);
 
 const styleBlock = `## 统一风格
 
@@ -177,7 +179,7 @@ ${chapters}
 
 ${portraits}
 
-## 80 篇故事插画
+## 100 篇故事插画
 
 `;
 

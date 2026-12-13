@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 
 const dir = path.resolve('src/data/stories');
 const files = (await readdir(dir))
-  .filter((file) => /^\d{2}\.js$/.test(file))
+  .filter((file) => /^\d{2,3}\.js$/.test(file))
   .sort();
 
 const categories = new Set(['childhood', 'family', 'school', 'drift', 'code', 'career', 'home']);
@@ -19,6 +19,8 @@ for (const file of files) {
   stories.push({ file, ...mod.default });
 }
 
+stories.sort((a, b) => a.id - b.id);
+
 const seen = new Set();
 const titles = new Set();
 
@@ -27,7 +29,7 @@ for (const story of stories) {
   const warnings = [];
   const where = `${String(story.id).padStart(2, '0')}.js`;
 
-  if (!/^\d{2}\.js$/.test(story.file) || String(story.id).padStart(2, '0') !== story.file.slice(0, 2)) {
+  if (!/^\d{2,3}\.js$/.test(story.file) || String(story.id) !== story.file.slice(0, -3)) {
     errors.push('文件名与 id 不一致');
   }
   if (seen.has(story.id)) errors.push('id 重复');
@@ -65,8 +67,8 @@ for (const story of stories) {
   );
 }
 
-if (stories.length !== 80) {
-  console.log(`\n共 ${stories.length} 篇（目标 80 篇）`);
+if (stories.length !== 100) {
+  console.log(`\n共 ${stories.length} 篇（目标 100 篇）`);
   hasWarning = true;
 }
 

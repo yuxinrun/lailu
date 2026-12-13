@@ -6,7 +6,7 @@ const root = process.cwd();
 const sourceDir = path.join(root, 'raw-images', 'generated');
 const outputRoot = path.join(root, 'public', 'images');
 
-const storyIds = Array.from({ length: 80 }, (_, index) => String(index + 1).padStart(2, '0'));
+const storyIds = Array.from({ length: 100 }, (_, index) => String(index + 1).padStart(2, '0'));
 const portraits = ['me', 'father', 'mother', 'grandpa', 'grandma', 'great-grandma', 'wife', 'daughter', 'ouyang', 'lihengjun'];
 
 const targets = [

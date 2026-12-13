@@ -25,7 +25,7 @@ import {
 const resolvePage = (path) => {
   if (path === '/') return { page: homePage, name: 'home' };
   if (path === '/stories') return { page: storiesPage, name: 'stories' };
-  if (/^\/stories\/\d{1,2}$/.test(path)) return { page: storyPage, name: 'story' };
+  if (/^\/stories\/\d{1,3}$/.test(path)) return { page: storyPage, name: 'story' };
   if (/^\/chapters\/\d+$/.test(path)) return { page: chapterPage, name: 'chapter' };
   if (path === '/characters') return { page: charactersPage, name: 'characters' };
   if (path === '/about') return { page: aboutPage, name: 'about' };
@@ -33,7 +33,7 @@ const resolvePage = (path) => {
 };
 
 const currentStoryId = (path) => {
-  const match = path.match(/^\/stories\/(\d{1,2})$/);
+  const match = path.match(/^\/stories\/(\d{1,3})$/);
   return match ? Number(match[1]) : null;
 };
 

@@ -86,9 +86,9 @@ await visit(desktop, '/stories/25');
 await inspect(desktop, 'story-25');
 await desktop.screenshot({ path: `${outDir}/story-25-desktop.png` });
 
-await visit(desktop, '/stories/61');
-await inspect(desktop, 'story-61');
-await desktop.screenshot({ path: `${outDir}/story-61-desktop.png` });
+await visit(desktop, '/stories/80');
+await inspect(desktop, 'story-80');
+await desktop.screenshot({ path: `${outDir}/story-80-desktop.png` });
 
 await visit(desktop, '/chapters/4');
 await inspect(desktop, 'chapter-4');

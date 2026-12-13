@@ -49,6 +49,8 @@ no text, no letters, no watermark.
 - **佳宜**：六岁，黑色齐肩发，黄色星星发卡，鹅黄色背带裙/棉袄，圆脸。
 - **欧阳希**：五十多岁，短发，眼镜，衬衫，常端一只玻璃茶杯。
 - **李恒君**：六十岁上下，蓝色工装，手背粗糙，站在机床旁。
+- **爷爷于士亮**：七十多岁，旧解放帽，深色旧棉袄，心软、爱逗孩子的小卖部老人。
+- **奶奶**：五十多岁，灰白头发，蓝头巾，信耶稣、会纳鞋底、唱赞美诗。
 `;
 
 const hero = `## 首页大图 · hero
@@ -100,7 +102,7 @@ A winter village wedding in northern Jiangsu, 2019: a red canopy set up at the g
 \`\`\`
 `;
 
-const portraits = `## 八位人物肖像
+const portraits = `## 十位人物肖像
 
 尺寸 900×1200，半身，暖水彩，背景保留其标志性环境元素，面部温和具体但不追求照片写实。
 
@@ -143,6 +145,16 @@ A half-body portrait of a Chinese man in his fifties, short hair, glasses, calm 
 \`\`\`
 A half-body portrait of a Chinese machinist in his sixties, short graying hair, weathered hands, blue work uniform, standing beside a CNC machine, calipers and worn work gloves on the bench, cool workshop light with one warm lamp, warm watercolor, gentle expressive face, no text.
 \`\`\`
+
+### 爷爷 于士亮
+\`\`\`
+A half-body portrait of a Chinese grandfather in his seventies, wearing an old liberation cap and a dark padded jacket, kind mischievous eyes, standing behind the glass counter of a tiny village shop, a jar of wrapped fruit candies and an abacus beside him, warm afternoon light, warm watercolor, gentle expressive face, no text.
+\`\`\`
+
+### 奶奶
+\`\`\`
+A half-body portrait of a Chinese grandmother in her late fifties, gray-streaked hair under a blue headscarf, gentle tired eyes, sitting by a kang bed with a shoe sole and needle in her hands, a small hymn book beside her, soft window light, warm watercolor, gentle expressive face, no text.
+\`\`\`
 `;
 
 let body = `# 《走过来的人生》AI 插画提示词包
@@ -165,7 +177,7 @@ ${chapters}
 
 ${portraits}
 
-## 61 篇故事插画
+## 80 篇故事插画
 
 `;
 

@@ -65,8 +65,8 @@ for (const story of stories) {
   );
 }
 
-if (stories.length !== 61) {
-  console.log(`\n共 ${stories.length} 篇（目标 61 篇）`);
+if (stories.length !== 80) {
+  console.log(`\n共 ${stories.length} 篇（目标 80 篇）`);
   hasWarning = true;
 }
 

@@ -146,7 +146,7 @@ const storyEntrance = () => `
         <span>离家、转行、成家</span>
       </div>
       <div class="story-grid story-grid--three">
-        ${[1, 25, 49].map((id) => storyMap.get(id)).filter(Boolean).map((story) => storyCard(story)).join('')}
+        ${[50, 48, 64].map((id) => storyMap.get(id)).filter(Boolean).map((story) => storyCard(story)).join('')}
       </div>
     </div>
   </section>

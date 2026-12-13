@@ -51,8 +51,8 @@ export const charactersPage = {
             <h1>人物志</h1>
             <p class="characters-hero__subtitle">他们没有一个人说过什么大道理。可我今天的样子，都是被他们一点一点托起来的。</p>
             <div class="characters-hero__meta">
-              <span>${icon('user')} 8 位主要人物</span>
-              <span>${icon('route')} 12 位路上遇到的人</span>
+              <span>${icon('user')} ${friends.length} 位主要人物</span>
+              <span>${icon('route')} ${sidePeople.length} 位路上遇到的人</span>
             </div>
             <a class="button button--primary" href="#/stories/1">从第一章开始读 ${icon('arrowRight')}</a>
           </div>

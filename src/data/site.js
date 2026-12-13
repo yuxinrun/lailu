@@ -3,11 +3,11 @@ export const site = {
   english: 'The Life I Walked Through',
   tagline: '一个普通农村家庭的孩子，如何一步步走到今天。',
   description:
-    '《走过来的人生》是于鑫的个人传记。从苏北小沈庄出发，经淮安、苏州、上海、北京，再回到昆山；61 篇文学化回忆，记录一个普通人在家庭托举、个人摸索、职业转型、婚姻与育儿中，一步步走到今天。',
+    '《走过来的人生》是于鑫的个人传记。从苏北小沈庄出发，经淮安、苏州、上海、北京，再回到昆山；80 篇文学化回忆，记录一个普通人在家庭托举、个人摸索、职业转型、婚姻与育儿中，一步步走到今天。',
   author: '于鑫',
   authorNote: '于鑫，1994 年生于江苏涟水，现居昆山，在博世工作，业余经营星鹊软件工作室。',
   partsLabel: '七部',
-  storyCount: 61,
+  storyCount: 80,
   chapterCount: 7,
   span: '1994 — 2026',
   baseUrl: 'https://www.yuxin.run/the-life-i-walked-through',
@@ -19,7 +19,7 @@ export const site = {
 };
 
 export const stats = [
-  { value: '61', label: '篇回忆' },
+  { value: '80', label: '篇回忆' },
   { value: '7', label: '个人生阶段' },
   { value: '32', label: '年（1994—2026）' },
   { value: '6', label: '个反复出现的意象' }

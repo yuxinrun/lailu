@@ -29,7 +29,8 @@ for (const story of stories) {
   const warnings = [];
   const where = `${String(story.id).padStart(2, '0')}.js`;
 
-  if (!/^\d{2,3}\.js$/.test(story.file) || String(story.id) !== story.file.slice(0, -3)) {
+  const fileId = Number(story.file.slice(0, -3));
+  if (!/^\d{2,3}\.js$/.test(story.file) || !Number.isInteger(fileId) || story.id !== fileId) {
     errors.push('文件名与 id 不一致');
   }
   if (seen.has(story.id)) errors.push('id 重复');
@@ -89,5 +90,7 @@ console.log(`\n共 ${stories.length} 篇，${errorsSummary(stories)}`);
 process.exitCode = hasError ? 1 : 0;
 
 function errorsSummary() {
-  return hasWarning ? '存在警告' : '全部通过';
+  if (hasError) return '存在错误';
+  if (hasWarning) return '存在警告';
+  return '全部通过';
 }

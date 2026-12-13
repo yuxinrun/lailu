@@ -1,7 +1,7 @@
 export default {
   id: 24,
   title: '转学戴洼',
-  period: '2002 年秋',
+  period: '三年级那年',
   date: '2002-10-15',
   chapter: 2,
   category: 'school',

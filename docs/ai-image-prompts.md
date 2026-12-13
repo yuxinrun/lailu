@@ -372,7 +372,7 @@ Warm watercolor and gouache illustration with fine pencil linework, nostalgic Ch
 Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2002 in northern Jiangsu: a wooden handcart loaded with several old school desks stacked upside down on a dirt lane between ripening rice fields, a lean Chinese man in a dark worn jacket pulling the shafts, a round-faced boy with a flat crop haircut walking behind holding the load, two rows of red-brick village classrooms in the distance with doors standing open and grass growing in the empty yard, dusty golden afternoon light, long shadows, faces gentle and softly detailed, quiet and slightly wistful.
 ```
 
-### 24｜转学戴洼（2002 年秋）
+### 24｜转学戴洼（三年级那年）
 
 - 文件：`story-24.png` → `public/images/stories/24.webp`
 - 画面：2002 年秋天的戴洼小学：两排平房围着一块空地，一棵高大的梧桐树叶子半黄，落叶铺在泥地上，男孩背着布书包从校门走进去，远处教室后墙贴着红纸奖状。

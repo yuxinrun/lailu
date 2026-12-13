@@ -7,7 +7,7 @@ export default {
   category: 'school',
   keywords: ['金庄小学', '奶奶陪读', '怕迟到', '冬天', '村小'],
   summary:
-    '六岁那年我去金庄小学报名，怕上学，奶奶在教室最后一排陪我坐了很久。入冬以后，我天天摸着黑出门，蹲在校门口等那把锁打开。',
+    '六岁那年我去金庄小学报名上幼儿园，怕上学，奶奶在教室最后一排陪我坐了很久。入冬以后，我天天摸着黑出门，蹲在校门口等那把锁打开。',
   cover: {
     src: 'images/stories/12.webp',
     alt: '冬日清晨的村小门口，一个穿厚棉袄的男孩蹲在红砖墙根，地上铺着白霜，远处奶奶正走来',
@@ -17,7 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cold winter dawn at a small village primary school in northern Jiangsu, 2000: two rows of low red-brick classrooms with plastic sheeting over wooden windows, a locked iron gate, a small round-faced boy with a flat crop haircut in a thick padded cotton jacket squatting against the brick wall with his hands tucked into his sleeves, white frost on the dirt road and dry grass, an old woman with grey hair and a blue headscarf walking toward him far down the road, pale grey-blue sky, faint cooking smoke, faces gentle and softly detailed, tender and restrained."
   },
   body: [
-    '二〇〇〇年秋天，我去金庄小学报名。那年我六岁。',
+    '二〇〇〇年秋天，我去金庄小学报名上幼儿园。那年我六岁，幼儿园只读一年。',
     '学校在村后，两排平房，红砖墙，走廊是水泥地。报名那天院子里站满了大人孩子，空气里有新课本的油墨味。',
     '报名的老师姓钱，说话不快。她蹲下来问我，会写名字吗。我摇头。',
     '她在纸上写了“于鑫”两个字，把笔递给我，让我照着描。我手心出汗，笔杆直打滑，描出来的字歪得像刚学走路。',

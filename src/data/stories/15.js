@@ -1,0 +1,62 @@
+export default {
+  id: 15,
+  title: '小于小吃部',
+  period: '2003 年',
+  date: '2003-04-12',
+  chapter: 2,
+  category: 'family',
+  keywords: ['小于小吃部', '豆腐脑', '鸡蛋饼', '杨口', '油烟'],
+  summary:
+    '父母在杨口乡街面开了一间小吃部，卖豆腐脑、鸡蛋饼、韭菜盒子和家常炒菜。没有帮工，两个人从天不亮忙到半夜。我在角落的小桌上写作业，闻着油烟长大。',
+  cover: {
+    src: 'images/stories/15.webp',
+    alt: '乡镇小吃部的清晨，门口油锅冒着热气，父母在灶前忙碌，男孩在角落小桌写作业',
+    description:
+      '2003 年杨口乡街面的一间小吃部：天刚亮，门口支着油锅，母亲围着围裙在摊鸡蛋饼，父亲在后厨端出一盆豆腐脑，靠墙的小方桌上摊着作业本，墙面被油烟熏黄。',
+    prompt:
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Early morning at a tiny street food shop in a northern Jiangsu township, 2003: one narrow storefront with a smoking oil griddle at the door, a woman in an apron spreading egg batter, a man carrying a basin of doufunao from the back kitchen, steam and warm haze, walls yellowed by cooking smoke, a small wooden table against the wall where a boy does homework with a pencil, bicycles passing on the street outside, grey-blue dawn, faces gentle and softly detailed, warm and restrained."
+  },
+  body: [
+    '二〇〇三年春天，我父母在杨口乡的街面上租了一间门面，开了家小吃部。',
+    '招牌是木头的，红漆写的四个字：小于小吃部。小于，是我爸。他在外头，人家都叫他小于。',
+    '门面只有一间，前头摆四张桌子，后头是灶。门口支一口油锅，早上摊鸡蛋饼，炸韭菜盒子。',
+    '后厨有一口大锅，两个煤炉。墙被油烟熏得发黄，靠灶那块是深褐色，摸上去发黏。',
+    '从那天起，我家的钟点就跟别人家不一样了。',
+    '凌晨三点多，父母就起来。先磨豆浆。豆子是头天晚上泡的，泡得胀开，一捏就碎。',
+    '豆浆磨好，倒进大锅烧。父亲守在锅边，撇沫，看火。豆浆滚了，要马上转小火。',
+    '点卤是父亲的活。石膏化在水里，一点一点往豆浆里兑，勺子轻轻推。',
+    '推上几十下，豆浆就慢慢凝住，变成一锅嫩豆腐脑。迟一点就老，早一点不成。',
+    '母亲那边在和面。鸡蛋饼的面糊要稀，韭菜盒子的面要软。她两只手在盆里揉，手腕上沾着干面。',
+    '天蒙蒙亮，第一锅油热了。',
+    '韭菜盒子下锅，嗞啦一声，油花跳起来。母亲拿长筷子翻面，两面煎黄，捞出来控油。',
+    '鸡蛋饼是现摊的。一勺面糊下去，用竹片刮开，打一个鸡蛋，抹匀，撒葱花，刷一层酱。',
+    '街坊上早班的人陆续来。有人要一碗豆腐脑，两个韭菜盒子；有人赶时间，鸡蛋饼卷着就走。',
+    '豆腐脑盛在白瓷碗里，加酱油、榨菜末、虾皮、一点辣油。父亲舀豆腐脑的手很稳，一勺下去，片片不碎。',
+    '母亲管收钱。她围裙口袋里永远有橡皮筋和零钱，找了钱，顺手把散票子抹平。',
+    '一早上下来，两个人的后背都是湿的。',
+    '中午和晚上卖炒菜。父亲的刀工是辽阳学的，土豆丝切得细而匀，抓一把能透光。',
+    '没有帮工。择菜、洗碗、擦桌子、倒泔水，全是他们两个人。',
+    '我放学从戴洼过来，书包往角落一放，就在那张小方桌上写作业。',
+    '那张桌子挨着墙，头顶一盏灯泡，黄黄的。桌上总有一层薄油，本子放上去，翻页时沙沙地粘。',
+    '油烟味往鼻子里钻，混着葱姜下锅的香。闻久了就不觉得，回家反倒睡不着。',
+    '有时候客人多，母亲喊我：鑫，帮忙把这两碗端过去。',
+    '我端着碗，从人缝里挤过去，汤晃出来一点，烫手。客人笑，说小于家儿子会帮忙了。',
+    '晚上九点以后，人才渐渐少。父母把桌子擦一遍，把剩菜收进盆里。',
+    '十点多，开始洗碗。一大摞碗，一大把筷子，热水兑凉水，洗洁精放一点点。',
+    '我趴在桌上写作业，写着写着就睡着。醒来的时候，母亲还在洗，一双手泡得发白。',
+    '十一二点，卷帘门才拉下来。街面上一片黑，只有远处路灯亮着。',
+    '父亲锁门，母亲把当天的钱倒出来，一张一张理。',
+    '铁盒是饼干盒改的，里面分几格，一块的、五块的、十块的，各夹各的。',
+    '她把钱按面额夹好，压平，数一遍，再数一遍。数完在本子上记个总数。',
+    '赊账的人不少。街坊吃完说一句“记上”，父亲就从兜里摸出半张烟盒纸，用圆珠笔写上名字和数目。',
+    '烟盒纸背面粗糙，圆珠笔写上去费劲，他就把纸垫在膝盖上，一笔一笔写。',
+    '那些纸片攒在一个铁皮罐里，月底翻出来对。有的一对就对不上，他也不恼，说下回再问。',
+    '那几年，是我记忆里父母最辛苦的几年。',
+    '我那时候不懂什么叫辛苦。我只知道，他们很少坐下来吃饭，总是站着，或者蹲在门槛上，几口扒完。',
+    '母亲问得最多的一句话是：吃饱了没有。',
+    '有一年冬天，她的手背冻裂了，一道道口子。晚上收工，她从小铁盒里挖一点蛤蜊油，抹在手上，搓一搓。',
+    '那股味道有点腥，有点香。她抹完手，还要把第二天的豆子泡上，才去睡。'
+  ],
+  reflection:
+    '后来我做软件，给小店做台账。第一次画功能表的时候，脑子里冒出来的不是数据库，是我爸垫在膝盖上的那半张烟盒纸，和我妈分格夹钱的饼干盒。他们把一天的流水记在纸片上，记了那么多年，没出过大错。'
+};

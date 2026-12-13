@@ -1,0 +1,61 @@
+export default {
+  id: 11,
+  title: '教室门口的冬天',
+  period: '2000 年 12 月',
+  date: '2000-12-18',
+  chapter: 2,
+  category: 'school',
+  keywords: ['金庄小学', '奶奶陪读', '怕迟到', '冬天', '村小'],
+  summary:
+    '六岁那年我去金庄小学报名，怕上学，奶奶在教室最后一排陪我坐了很久。入冬以后，我天天摸着黑出门，蹲在校门口等那把锁打开。',
+  cover: {
+    src: 'images/stories/11.webp',
+    alt: '冬日清晨的村小门口，一个穿厚棉袄的男孩蹲在红砖墙根，地上铺着白霜，远处奶奶正走来',
+    description:
+      '2000 年 12 月的苏北村小：天刚亮，铁栅栏门还锁着，男孩蹲在墙根，霜把土路和草叶盖成一片白，奶奶裹着蓝头巾从远处走来，窗户上糊着塑料膜。',
+    prompt:
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cold winter dawn at a small village primary school in northern Jiangsu, 2000: two rows of low red-brick classrooms with plastic sheeting over wooden windows, a locked iron gate, a small round-faced boy with a flat crop haircut in a thick padded cotton jacket squatting against the brick wall with his hands tucked into his sleeves, white frost on the dirt road and dry grass, an old woman with grey hair and a blue headscarf walking toward him far down the road, pale grey-blue sky, faint cooking smoke, faces gentle and softly detailed, tender and restrained."
+  },
+  body: [
+    '二〇〇〇年秋天，我去金庄小学报名。那年我六岁。',
+    '学校在村后，两排平房，红砖墙，走廊是水泥地。报名那天院子里站满了大人孩子，空气里有新课本的油墨味。',
+    '报名的老师姓钱，说话不快。她蹲下来问我，会写名字吗。我摇头。',
+    '她在纸上写了“于鑫”两个字，把笔递给我，让我照着描。我手心出汗，笔杆直打滑，描出来的字歪得像刚学走路。',
+    '她看了看，笑了一下，说，行，收下。',
+    '从那天起，我就开始怕。',
+    '怕什么，说不清。怕人多，怕铃声，怕那些比我高半个头的孩子，也怕母亲松开我的手。',
+    '开学头一个星期，我天天哭。走到校门口就往回缩，布鞋底在土路上蹭出两道印子。',
+    '母亲把我往里推。我抓着她的衣角，她掰开我一根手指，我又勾上一根。',
+    '后来母亲不送了，换成奶奶。',
+    '奶奶头发灰白，用黑卡子别住，头上包一块蓝头巾，走路不快。她牵着我的手，手心干，暖。',
+    '到了教室门口，我还是不肯进。老师拿我没辙，说，那就先坐最后一排。',
+    '奶奶就在最后一排坐下，坐在长板凳的头上，挨着我。',
+    '她坐得笔直，两只手压在膝盖上，蓝头巾也不摘。她一个字不认识，黑板上的字在她眼里只是一片白。',
+    '可她坐在那儿，我就不哭了。',
+    '钱老师上课时会看我一眼，笑一下，接着往下讲。她的声音软，念课文像在说家常。',
+    '教室里冷。窗户是木框的，冬天在外面糊一层塑料膜，风一吹，膜就鼓一下，瘪一下，响得像有人叹气。',
+    '我穿的棉袄是母亲絮的，厚，胳膊弯不过来，穿上像个圆桶。袖口被鼻涕和饭渍磨得发亮。',
+    '入冬以后，天亮得晚。',
+    '我不肯迟到。这念头不知道从哪里来，就是不肯。',
+    '母亲说天还黑着，再躺一会儿。我不躺，坐在床沿上把衣裳一件件穿好，扣子扣到最上面一颗。',
+    '早饭是稀饭、萝卜干，有时添一个咸鸭蛋。我吃得急，烫了嘴也不吭声，放下碗就往外走。',
+    '从家到学校要过一段土路，再上一道坡。冬天的土路冻硬了，踩上去咔咔响。',
+    '草叶上覆着一层霜，走过去，裤脚湿一截。天上的星星还没退，东边刚泛出一点灰白。',
+    '学校的大门是两扇铁栅栏，中间挂一把锁。我到的时候，门总是锁着。',
+    '我蹲在门口，背贴着红砖墙。墙凉，凉气隔着棉袄往里钻。',
+    '手揣在袖筒里，指尖还是冻得发红，裂开几道小口子，一弯就疼。我往指尖上呵气，白气散得很快。',
+    '路上有人经过。先是拉菜的板车，后来是卖豆腐的自行车，后架上挂一只木桶，走一路，梆子响一路。',
+    '再后来，上学的孩子多起来。远远有人喊一嗓子名字，声音在霜气里传得很清楚。',
+    '看门的老头来开锁，看见我，总要嘟囔一句：又是你，这么早。',
+    '我不说话，等他开了门，先进教室把书包放好，再出来站在走廊上。',
+    '教室里有股潮气，混着粉笔灰。我把手按在桌面上，等那块凉木头一点点被焐热。',
+    '上课的铃是手摇的，铁皮铃，老师站在廊下摇，哐啷哐啷，能传到操场那头。',
+    '有一回霜下得重，我的睫毛上都挂了白。奶奶不放心，一路找到学校。',
+    '她看见我蹲在墙根，把我拉起来，弯腰给我拍身上的霜。她的手也凉，拍着拍着，我就暖了。',
+    '那天她又在小板凳上坐了一天。',
+    '很多年里我都记得那个冬天。铁门，白霜，红砖墙，和一个蹲在墙根的小人。',
+    '我在等门开。好像门一开，这一天就有了着落。'
+  ],
+  reflection:
+    '后来我上学、上班，落下了同一个毛病：宁可早到，不肯迟到。站在空荡荡的门口等过几回，我才明白，怕的不是老师，是怕被关在门外。等人来开门的滋味，比自己推门进去难受多了。奶奶那时坐得笔直的背影，比任何一句劝都管用。'
+};

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+raw-images/
+vibe_images/
+.DS_Store
+*.local
+.vite/
+
+# 私人原始素材与本地 QA 截图，不推送
+docs/guidelines.txt
+docs/memory_notes.txt
+docs/*.docx
+docs/screenshots/

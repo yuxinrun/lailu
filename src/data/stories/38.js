@@ -1,0 +1,60 @@
+export default {
+  id: 38,
+  title: '第一次运行成功',
+  period: '2018 年 11 月',
+  date: '2018-11-20',
+  chapter: 5,
+  category: 'code',
+  keywords: ['Eclipse', 'Hello World', '控制台', '乱码', '编程'],
+  summary:
+    '装 JDK 花了我一个晚上。第一次在 Eclipse 里点运行，控制台跳出一行 Hello World。后来我把它改成中文，出来一串乱码，改成 UTF-8 才认出来。',
+  cover: {
+    src: 'images/stories/38.webp',
+    alt: '深夜的机房里，一个年轻人凑近屏幕，屏幕上是一行刚跑出来的字符',
+    description:
+      '2018 年 11 月的机房深夜：只剩一两台机器亮着，年轻人凑近显示器，屏幕的光照在镜片和桌面上，旁边的本子上写满代码。',
+    prompt:
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese city classroom life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A dark computer room at night in November 2018: only a few monitors still glowing, a young man leaning close to the screen with the pale light on his glasses and hands, an open notebook covered with handwritten code lines (illegible), a disposable cup, chairs pushed back, the rest of the room in deep blue shadow, seen from behind and to the side, faces gentle and softly detailed, quiet and hopeful."
+  },
+  body: [
+    '装 JDK 花了我一个晚上。',
+    '先下载，再配环境变量。教员在白板上写过两行：JAVA_HOME，Path。我在宿舍的小桌上照着写，写完打开命令行，敲 javac，屏幕上跳出一行字：不是内部或外部命令，也不是可运行的程序。',
+    '我把安装包删了，重新下一次，再配一遍。老赵在旁边看着，说，你那个路径后面别加分号。',
+    '改完再敲，屏幕吐出一大串英文，抬头是“用法”两个字。我看不懂，但知道它成了。',
+    '第二个星期，我们开始用 Eclipse。',
+    '图标是一个紫色的圆。双击打开，要等很久，等它把那些窗口一个一个吐出来：左边的项目树，中间一块大白板，下面一条窄窄的控制台。',
+    '第一次打开的时候，我盯着屏幕，不知道先点哪。鼠标在桌面上挪来挪去，像刚学走路。',
+    '教员说，新建项目，新建类，写 main，然后点运行。',
+    '我一步一步照做。新建 Java 项目，名字叫 hello；新建类，名字叫 Hello。',
+    '代码框里自动出来几行字，public class Hello {}，中间是空的，一个光标在里面闪。',
+    '我把光标放进去，敲下 public static void main(String[] args) {}。括号一定要配对，花括号、圆括号、方括号，多一个少一个都报错。',
+    '然后是这一行：System.out.println(“Hello World”)。我敲得很慢，一个字母一个字母看，生怕敲错一个大小写。',
+    '点运行之前，我停了一下。我不知道会发生什么。屏幕会动吗，会响吗，会不会被我弄坏。',
+    '我点了。',
+    '底下的控制台闪了一下，跳出来一行字：Hello World',
+    '就这一行，白底黑字，前面没有报错，后面没有警告。我把它读了三遍。',
+    'Console 三个字在窗口下面，字很小。蓝底白字，一行一行往上滚的时候像什么东西在呼吸。',
+    '我盯着它看了很久，看到那行字好像浮了起来。机房里键盘声响成一片，空调在头顶吹，机箱的热风从桌下冒上来，没有人注意到我。',
+    '我把手放在桌上，忽然有点想笑，又忍住了。',
+    '这是我第一次让一台机器按我的意思做了一件事。虽然只是打印一行字，可那行字是我写出来的。',
+    '那天下午，我又试了一次，把 Hello World 改成“你好，世界”。',
+    '运行。控制台里出来一团问号，还有几个乱码的方块。“你好”变成了“浣犲ソ”，像一串不认识的符号。',
+    '我以为是自己打错了字，删了重打，还是一样。又试了“中国”，出来的是两个方块。',
+    '旁边的人凑过来看了一眼，说，编码问题。',
+    '教员走过来，说，你的文件是 UTF-8，控制台是 GBK，两个不一样，中文就认不出来。',
+    '他让我在项目上右键，点属性，找到编码，改成 UTF-8。',
+    '我一步一步做，手有点抖，怕点错哪个框就全乱了。',
+    '再运行。控制台里跳出来：你好，世界',
+    '六个字，一个逗号，清清楚楚。那一刻比刚才还高兴——刚才是我让它说话，现在它说的是我的话。',
+    'GBK 和 UTF-8 这两个词，我那天晚上抄在本子上，还是不懂它们是什么，只知道它们不一样，会让同一句话变成两副样子。',
+    '那天晚上十点多，机房只剩几个人。我走的时候又点了一次运行，看那行字跳出来，才关掉电脑。',
+    '楼道里的声控灯亮了又灭，我一层层往下走，脚步声很响。',
+    '回宿舍要经过一条小巷，巷口有小饭馆，油烟味很重。我饿得厉害，买了两个包子，边走边吃。',
+    '那天晚上我在本子上写了一行字：我让它做了什么，它就做了什么。',
+    '写完我自己看了一遍，觉得这话有点傻。可我确实是这样想的。',
+    '后来我写过很多行代码，也见过很多次控制台输出。但那种感觉只有那一次。'
+  ],
+  reflection:
+    '后来我才知道，Hello World 是所有人学编程的第一课，全世界都一样，它简单到不算一个程序。可对我来说，那是我第一次从一个只会看屏幕的人，变成能让屏幕动一下的人。往后所有的接口、报表、系统，都是从那一行字开始的。',
+  note: '第一次运行 Hello World 与中文乱码的经历来自回忆录；JDK 安装过程与机房细节为文学性重构。'
+};

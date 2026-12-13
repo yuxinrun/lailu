@@ -1,0 +1,61 @@
+export default {
+  id: 14,
+  title: '转学戴洼',
+  period: '2002 年秋',
+  date: '2002-09-02',
+  chapter: 2,
+  category: 'school',
+  keywords: ['转学', '戴洼小学', '外婆', '梧桐', '走读'],
+  summary:
+    '三年级开学，我从金庄小学转到外婆家庄上的戴洼小学。路近了，人换了，一棵大梧桐替掉了金庄的水泥操场。',
+  cover: {
+    src: 'images/stories/14.webp',
+    alt: '秋天的小学校门口，一个背书包的男孩往里走，门内一棵大梧桐落叶铺地',
+    description:
+      '2002 年秋天的戴洼小学：两排平房围着一块空地，一棵高大的梧桐树叶子半黄，落叶铺在泥地上，男孩背着布书包从校门走进去，远处教室后墙贴着红纸奖状。',
+    prompt:
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2002 at a small village primary school in northern Jiangsu: two rows of low brick classrooms facing a dirt yard, one tall plane tree with half-yellow leaves dropping onto the ground, a boy with a cloth schoolbag seen from behind walking in through the open gate, red paper award notices on the classroom wall, harvested rice fields beyond the wall, thin morning light, faces gentle and softly detailed, quiet and slightly wistful."
+  },
+  body: [
+    '二年级念完的那个暑假，母亲说，开学你去戴洼念。',
+    '戴洼是外婆家的庄。从我们小沈庄过去，走田埂，半个多钟头。',
+    '我问，为什么。母亲说，你爸和我要去杨口街上开店，顾不上你。戴洼离得近，中午去外婆家吃饭。',
+    '我没说话。',
+    '金庄小学我从幼儿园念到二年级，教室、操场、小卖部，闭着眼都摸得到。钱老师在，奶奶也在。',
+    '可这事由不得我。',
+    '开学那天，母亲把我送到半路，指给我看：顺着这条渠走，过了桥，看见一棵大梧桐，就是学校。',
+    '我说，你送我去。母亲说，家里一堆事，走不开。',
+    '她给我理了理衣领，把书包带子往我肩上一推，转身就往回走。',
+    '我站在原地，看她走远，才慢慢往前挪。',
+    '路是田埂，窄，两边是水稻。稻子快熟了，穗子垂着，走过去蹭一裤腿的露水。',
+    '渠里的水是浑的，有蜻蜓贴着水面飞。远处有人在抽水，柴油机突突突地响。',
+    '过了桥，果然看见那棵树。',
+    '树很大，比金庄小学的房子还高。叶子密，底下铺着一层落叶，扫过又落。',
+    '戴洼小学是两排平房，比金庄还旧些。墙根的砖缝里长着草。',
+    '操场就是一块泥地，没有乒乓球台。教室门口挂一只铁铃，绳子垂下来，谁值日谁摇。',
+    '我被领到三年级。教室里的桌子矮，桌面被削得坑坑洼洼，正中间刻着一个“早”字，不知是谁刻的。',
+    '老师让我做个自我介绍。我站起来，说了名字，声音小得自己都听不见。',
+    '底下没人笑，也没人说话。等我坐下，前排一个女孩回头看了我一眼。',
+    '第一节课我什么也没听进去。窗外的梧桐叶被风翻过来，露出灰白的背面，一片一片，像有人在招手。',
+    '中午放学，我去外婆家。',
+    '外婆家在庄东头，三间瓦房，门口一块菜地。她正在灶房里忙，看见我，先把手在围裙上擦干净。',
+    '她掀开锅里看了看，从灶台边摸出一个煮鸡蛋，塞到我手里。',
+    '鸡蛋还烫，我在两只手里倒来倒去。外婆说，剥了吃，趁热。',
+    '我蹲在门槛上剥鸡蛋。蛋壳一片一片落在青石板上。蛋黄有点干，噎人，可香。',
+    '外婆家的灶房里排着几个坛子，腌萝卜、腌菜、豆瓣酱，坛沿上扣着碗。',
+    '那股酸咸味常年不散，一进门就扑过来。我后来一闻到腌菜味，就知道到外婆家了。',
+    '腌菜是秋天新下的。萝卜切成条，晒到半干，拌上盐和辣椒，一层一层码进坛子，用拳头压实。',
+    '秋天还有秋老虎。吃完饭，外婆拿蒲扇给我扇，扇着扇着自己打盹。',
+    '蒲扇边上缝了布条，扇起来呼呼响，风里带着她身上的汗味和灶灰味。',
+    '她扇着扇着，蒲扇就停在半空，头一点一点。我不敢动，等她醒。',
+    '下午我趴在桌上写作业，写着写着就想起金庄。想起钱老师，想起门口那张水泥乒乓球台，想起于旺。',
+    '有一回放学，我特意绕到金庄小学门口站了一会儿。',
+    '门锁着。操场上有几个孩子在跑。我没进去，看了一会儿，往回走。',
+    '走到半路，天开始暗。稻田里的水反着最后一点光，青蛙叫起来。',
+    '我忽然明白，转学这件事，不是换一间教室。是把你从一群人里拿出来，再放进另一群人里。',
+    '戴洼的孩子们不坏。过了一两个月，就有人喊我一起去抬水、跳房子。',
+    '可我心里一直揣着那个旧地方。像揣着一块糖，舍不得吃，也舍不得扔。'
+  ],
+  reflection:
+    '那是我第一次转学，也是第一次知道，人是会被从一个地方挪到另一个地方的。后来我还被挪过几次：从乡里到淮安，从学校到城市。每回都得重新学着在陌生的教室里坐下，先坐最后一排，再慢慢往前挪。'
+};

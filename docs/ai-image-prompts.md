@@ -1,0 +1,742 @@
+# 《走过来的人生》AI 插画提示词包
+
+> 说明：当前站点使用的是原创纸刻风矢量静物插画（占位版本）。Qoder 图像生成接口返回 403（账户额度/套餐限制），暂时无法生成真实 AI 位图。本文件保存了全部替换用提示词，额度恢复后按此清单生成，即可逐张替换。
+
+## 替换方法
+
+1. 生成图片，保存为 `raw-images/generated/<name>.png`（例如 `story-01.png`、`chapter-1.png`、`hero-home.png`、`character-father.png`）。
+2. 运行 `npm run images`，自动转为 WebP 并写入 `public/images/`。
+3. 运行 `npm run build` 并预览检查。
+
+图片管线优先使用 PNG，因此新增 PNG 会覆盖同名 SVG 占位图，不需要改代码。
+
+## 统一风格
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style,
+soft golden natural light, richly detailed lived-in environment, gentle expressive faces,
+restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood,
+no text, no letters, no watermark.
+```
+
+参考风格：`joye-k2s1` 的暖水彩绘本插画（真实的 AI 生成位图）。不复制其人物与场景，只借鉴媒介、光线与质感。
+输出统一为 4:3（故事卡）或对应比例；文件命名与存放位置见每节末尾。
+
+## 人物外观锁定
+
+- **于鑫**：三十出头，中国男性，短发，细框眼镜，清瘦，深色外套；童年圆脸平头；少年清瘦。
+- **父亲于长宝**：五十多岁，短寸头，皮肤偏黑，深色旧夹克，裤腿常卷起，右小腿有烫伤疤（多数画面不露）。
+- **母亲刘国琴**：五十多岁，低马尾夹杂灰发，深色外套，系围裙，手背有皲裂。
+- **大奶奶杨兰云**：八十岁上下，灰白发髻，蓝布围裙，温和。
+- **曹沛沛**：三十出头，及肩黑发，浅色开衫/连衣裙，笑眼。
+- **佳宜**：六岁，黑色齐肩发，黄色星星发卡，鹅黄色背带裙/棉袄，圆脸。
+- **欧阳希**：五十多岁，短发，眼镜，衬衫，常端一只玻璃茶杯。
+- **李恒君**：六十岁上下，蓝色工装，手背粗糙，站在机床旁。
+
+
+## 首页大图 · hero
+
+文件名：`raw-images/generated/hero-home.png` → `public/images/hero/hero.webp`（1792×1024）
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark. A wide 16:9 panorama at dawn: a dirt road begins in a small northern Jiangsu village in the 1990s (red-brick houses, a smoking brick kiln, a canal with reeds, poplars, power lines), winds through rice fields, and reaches a faint modern city skyline on the right horizon. A young man with a suitcase walks away down the road, small in the landscape; magpies cross the pale morning sky. Cinematic, quiet, restrained.
+```
+
+
+## 七部封面
+
+尺寸 1536×1024。每张提示词前缀使用“统一风格”段落，随后追加下列场景描述。
+
+### 第 1 部 · 小沈庄的孩子
+```
+A young Chinese couple in their early twenties outside a half-built red-brick house in a northern Jiangsu village, 1998, hot summer; the father on a wooden ladder laying bricks, trousers rolled up, the mother in an apron passing two bricks up with both hands; a brick kiln smoking behind them, a four-year-old boy playing with loose bricks, a red enamel basin in the yard, golden afternoon light, warm watercolor, gentle faces, lived-in rural details, no text.
+```
+
+### 第 2 部 · 教室与小吃部
+```
+Dawn at a small township breakfast shop in northern Jiangsu, 2003: steam rising from a pan of tofu pudding and fried pancakes, the mother in an apron at the stove, the father carrying a tray of bowls, a schoolboy in a corner doing homework under a warm bare bulb, bicycles passing on the blue early-morning street, oil-stained walls, stacked bowls, warm watercolor, gentle faces, no text.
+```
+
+### 第 3 部 · 眼镜后的青春
+```
+An evening study classroom in a Chinese high school around 2011: rows of students bent over desks, stacks of exam papers, a thin teenage boy with thin-rimmed glasses looking up toward the dark blue window, white fluorescent lights, chalk dust in the air, quiet pressure, warm watercolor with cool light, gentle faces, no text.
+```
+
+### 第 4 部 · 在迷路中寻找方向
+```
+Night in a Kunshan industrial district around 2017: a young Chinese man in a work jacket pulling a suitcase under a streetlight, factory buildings and a pale moon behind, cold blue shadows and one warm lamp, a bus stop and power lines, quiet loneliness, warm watercolor, gentle faces, no text.
+```
+
+### 第 5 部 · 北上的列车
+```
+Winter night in Beijing, 2018: a six-story red-brick old residential building, one window glowing with the light of a computer screen, a bicycle and a breakfast cart below, bare trees and thin snow, a young man's silhouette at the window, warm interior against cold blue night, warm watercolor, quiet and restrained, no text.
+```
+
+### 第 6 部 · 从外包工位到正式员工
+```
+Autumn dusk at a Suzhou industrial park in 2022: a young Chinese man in a dark jacket holding a white employee badge, phone at his ear, osmanthus trees dropping tiny pale blossoms, streams of commuters walking home, warm streetlights coming on, glass office buildings behind, warm watercolor, gentle faces, quietly hopeful, no text.
+```
+
+### 第 7 部 · 家门口的婚礼
+```
+A winter village wedding in northern Jiangsu, 2019: a red canopy set up at the gate of a two-story house, round tables with steam rising, red couplets on the door, confetti and firecracker paper on the ground, the bride and groom in the crowd, parents busy serving guests, warm winter light, warm watercolor, gentle faces, no text.
+```
+
+
+## 八位人物肖像
+
+尺寸 900×1200，半身，暖水彩，背景保留其标志性环境元素，面部温和具体但不追求照片写实。
+
+### 于鑫
+```
+A half-body portrait of a Chinese man in his early thirties, short black hair, thin-rimmed glasses, calm eyes, dark jacket, standing before a night desk with a glowing laptop and city lights beyond the window, warm watercolor and gouache with fine pencil linework, gentle expressive face, restrained earthy palette, quiet memoir mood, no text.
+```
+
+### 父亲 于长宝
+```
+A half-body portrait of a Chinese father in his fifties, short crew cut, weathered sun-darkened face, deep quiet eyes, dark old jacket, standing before a red-brick wall with a straw hat, trowel, enamel mug and work gloves on a wooden stool beside him, warm watercolor, gentle expressive face, restrained earthy palette, no text.
+```
+
+### 母亲 刘国琴
+```
+A half-body portrait of a Chinese mother in her fifties, low ponytail with strands of gray, kind tired eyes, dark sweater and apron, standing beside a bamboo steamer with rising steam, a tin money box and dumplings on a wooden board, warm watercolor, gentle expressive face, no text.
+```
+
+### 大奶奶 杨兰云
+```
+A half-body portrait of a Chinese grandmother in her eighties, gray hair in a bun, blue cotton apron, deeply lined gentle face, standing in a rural courtyard beside a large red enamel wash basin, a few wrapped candies in her apron pocket, date tree behind, warm watercolor, soft afternoon light, no text.
+```
+
+### 曹沛沛
+```
+A half-body portrait of a Chinese woman in her early thirties, shoulder-length black hair, light cardigan, smiling eyes, two cups of tea and a sprig of osmanthus on the table beside her, warm home interior, warm watercolor, gentle expressive face, quiet happiness, no text.
+```
+
+### 佳宜
+```
+A half-body portrait of a six-year-old Chinese girl, shoulder-length black hair with a small yellow star hairpin, round face, bright eyes, yellow pinafore over a white shirt, holding a picture book, soft morning light, warm watercolor, gentle expressive face, no text.
+```
+
+### 欧阳希
+```
+A half-body portrait of a Chinese man in his fifties, short hair, glasses, calm slow-speaking expression, light shirt, holding a glass tea cup with green tea, a pencil and notebook on the desk, office window with soft daylight behind, warm watercolor, gentle expressive face, no text.
+```
+
+### 李恒君
+```
+A half-body portrait of a Chinese machinist in his sixties, short graying hair, weathered hands, blue work uniform, standing beside a CNC machine, calipers and worn work gloves on the bench, cool workshop light with one warm lamp, warm watercolor, gentle expressive face, no text.
+```
+
+
+## 61 篇故事插画
+
+### 01｜六月初八（1994 年 7 月）
+
+- 文件：`story-01.png` → `public/images/stories/01.webp`
+- 画面：1994 年夏天的小沈庄：土屋的窗里透出暖黄灯光，年轻父亲坐在门槛上，手里捏着一顶草帽，院子里的枣树和远处的稻田浸在夜色里。
+- ALT：九十年代苏北夏夜的农舍院子，年轻父亲坐在门槛上，屋里亮着暖黄的灯
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A humble brick-and-earth farmhouse in northern Jiangsu on a hot summer night in 1994, warm yellow light spilling from the window, a young Chinese father in a dark vest and rolled trousers sitting on the doorstep holding a straw hat, a single bare bulb above the door, date tree and rice fields fading into deep blue night, fireflies, frogs implied, seen from a respectful distance, faces gentle and softly detailed, tender and restrained.
+```
+
+### 02｜名字里有三块金子（1994 年秋）
+
+- 文件：`story-02.png` → `public/images/stories/02.webp`
+- 画面：1994 年秋夜的小沈庄：十五瓦灯泡挂在梁上，父亲一手托着襁褓，一手压在摊开的字典上，桌角放着一张拆平的烟盒纸和一支圆珠笔，窗外是黑下来的院子和一垛稻草。
+- ALT：秋天夜里，年轻父亲抱着婴儿坐在灯下翻一本旧字典，桌上摊着一张烟盒纸
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A dim farmhouse room in northern Jiangsu on an autumn night in 1994, a single fifteen-watt bulb hanging from a beam, a young Chinese father in a dark worn jacket sitting at a wooden square table, holding a swaddled infant against his chest while turning the thin pages of an old dictionary, a flattened cigarette packet and a pen on the table, straw stack and dark yard beyond the window, faces gentle and softly detailed, tender and restrained.
+```
+
+### 03｜媒人牵线那天（1990—1991）
+
+- 文件：`story-03.png` → `public/images/stories/03.webp`
+- 画面：1991 年早春的苏北堂屋：八仙桌铺着一块旧塑料布，竹壳暖水瓶立在桌边，搪瓷杯里冒着热气，一盘瓜子摊在瓢里，两个年轻人坐在条凳上，谁也不先开口，门开着，院子里的泥地化了一半冻。
+- ALT：九十年代初苏北农家堂屋，两个年轻人隔着一张八仙桌坐着，暖水瓶和瓜子摆在桌上
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Early spring 1991 in a northern Jiangsu farmhouse main room: an old square wooden table with a bamboo-cased thermos and two enamel mugs, a gourd scoop of sunflower seeds, a young woman with a low ponytail in a borrowed pale blue jacket sitting on a bench, a young man in a dark green jacket across from her looking down at his hands, elders partly out of frame, open door showing thawing muddy yard, faces gentle and softly detailed, shy and restrained.
+```
+
+### 04｜辽阳的两年（1991—1993）
+
+- 文件：`story-04.png` → `public/images/stories/04.webp`
+- 画面：1992 年初冬的辽阳山地：石场裸露的岩壁，散落的碎石和撬棍，年轻父亲弓着背抱起一块石头，帆布手套磨破，呼出的白气停在脸前，山下的工棚冒着一点烟，天色灰白。
+- ALT：东北冬天的山上，一个年轻工人弯腰搬起石头，远处山坡上有一座低矮的工棚
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cold quarry hillside in Liaoning, northeast China, early 1990s winter: a young Chinese migrant worker in a padded dark coat bending to lift a rock, worn canvas gloves, a steel pry bar and scattered stones, breath visible in the cold air, a low shed with a thin thread of smoke far down the slope, grey white sky, sparse dry grass, figures small and seen from behind, faces gentle and softly detailed, bleak yet quiet.
+```
+
+### 05｜一封加急电报（1993 年冬）
+
+- 文件：`story-05.png` → `public/images/stories/05.webp`
+- 画面：1993 年冬的小沈庄小卖部：旧解放帽、蓝布棉袄的老人站在玻璃柜台后，手里捏着一张折过的电报纸，柜台上摆着算盘和一次秤，玻璃下面压着几颗水果糖，门外的土路上有一道自行车的影子。
+- ALT：冬天的小卖部柜台，老人捏着一张薄薄的电报纸站着，玻璃柜里摆着糖块
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small village shop in northern Jiangsu in the winter of 1993: an elderly Chinese farmer in an old liberation cap and blue padded jacket standing behind a glass counter, holding a thin folded telegram slip in both hands, an abacus and an old scale on the counter, a few wrapped fruit candies under the glass, soy sauce jars on a shelf behind him, a bicycle shadow passing on the dirt road outside the door, faces gentle and softly detailed, anxious and restrained.
+```
+
+### 06｜大雪里的归途（1994 年春节后）
+
+- 文件：`story-06.png` → `public/images/stories/06.webp`
+- 画面：1994 年早春的大雪天：土路被雪盖住，只剩两道车辙，拖拉机后斗上坐着裹军大衣的孕妇，旁边是两只编织袋，一个男人背对着画面挡风，远处村庄低矮，村口一棵老槐树立在雪里。
+- ALT：大雪中的苏北土路，一台拖拉机载着人和行李往村里开，远处是村庄和一棵老树
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A heavy snowfall on a northern Jiangsu dirt road in early 1994: a small farm tractor with a wooden trailer carrying two woven nylon bags, a pregnant young woman wrapped in an old military overcoat sitting on straw, a young man in a dark padded jacket turning his back to the wind beside her, snow covering the fields, two wheel ruts the only road, a low village and a bare old locust tree far ahead, figures seen from behind, faces gentle and softly detailed, cold and quiet.
+```
+
+### 07｜庄东第三户（1994—1996）
+
+- 文件：`story-07.png` → `public/images/stories/07.webp`
+- 画面：1995 年春的小沈庄：从田埂望过去，庄子只有二三十户人家，土屋和红砖房挨着，门前一条土路，屋后水渠边立着去年的芦苇，几缕炊烟升起来，一个很小的孩子在院门口。
+- ALT：苏北平原上的小村庄，几间低矮的土屋和红砖房，一条土路穿过，屋后是水渠和芦苇
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small northern Jiangsu village in spring 1995 seen from a field path: about twenty low farmhouses of earth and red brick with grey tiles, a dirt road running between them, a narrow irrigation ditch with dry reeds and brush behind the houses, willow and locust trees, thin cooking smoke, vegetable plots and a concrete bridge in the distance, one tiny child standing at a doorway, figures small, faces gentle and softly detailed, calm and plain.
+```
+
+### 08｜红澡盆（1994—1996）
+
+- 文件：`story-08.png` → `public/images/stories/08.webp`
+- 画面：1995 年夏的小沈庄院子：红塑料澡盆摆在枣树影子里，里面坐着一个圆脸平头的幼儿，蓝布围裙的老人蹲在盆边，手里拿着一颗糖，脚边放着芭蕉扇，屋里的灶膛透着一点火光。
+- ALT：夏天的农家院子，一只红色大澡盆放在地上，幼儿坐在里面，老人蹲在旁边
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer courtyard in northern Jiangsu 1995: a large red plastic washtub placed in the shade of an old date tree, a chubby round-faced toddler with a flat crew cut sitting inside it, an elderly woman with a grey hair bun and blue cloth apron squatting beside the tub holding a wrapped candy, a palm-leaf fan and a small stool nearby, water jar and low kitchen door behind, warm late afternoon light, figures small, faces gentle and softly detailed, gentle and quiet.
+```
+
+### 09｜砖窑与梯子（1998 年夏）
+
+- 文件：`story-09.png` → `public/images/stories/09.webp`
+- 画面：1998 年夏的小沈庄：新墙砌到一人多高，红砖上还带着窑灰，父亲穿着旧背心站在木梯上，裤腿卷到膝盖，母亲双手托着两块砖往上递，地上摊着泥浆和一堆砖，远处一个小孩蹲着码砖。
+- ALT：盛夏的砌墙现场，父亲站在梯子上码砖，母亲在下面递砖，四岁的孩子在远处玩砖头
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hot summer building site in a northern Jiangsu village, 1998: a half-built red brick wall, a young father in a worn undershirt and rolled trousers standing on a wooden ladder laying bricks, a young mother in an apron below handing two bricks up with both hands, a bucket of grey mortar and stacked bricks on the ground, dust and heat in the air, a small four-year-old boy squatting far away playing with loose bricks, faces gentle and softly detailed, plain and earnest.
+```
+
+### 10｜过年的样子（1999 年春节）
+
+- 文件：`story-10.png` → `public/images/stories/10.webp`
+- 画面：1999 年春节的小沈庄院子：大蒸笼架在灶上，白气一直冲到屋檐，门框上的红纸春联还带着浆糊的湿印，地上散着红色的鞭炮屑，穿新棉袄的孩子站在台阶上，双手捂着耳朵。
+- ALT：苏北过年的院子，蒸笼冒着白气，门上贴着红春联，一个孩子捂着耳朵看鞭炮
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A rural courtyard in northern Jiangsu during Spring Festival 1999: a big bamboo steamer over an outdoor stove with thick white steam rising to the eaves, red paper couplets pasted on both sides of a wooden door still wet with paste, scattered red firecracker paper on the packed earth, a small child in a new padded cotton jacket standing on the doorstep covering both ears, an adult crouching to light a string of firecrackers, low brick house and bare date tree, faces gentle and softly detailed, warm and restrained.
+```
+
+### 11｜教室门口的冬天（2000 年 12 月）
+
+- 文件：`story-11.png` → `public/images/stories/11.webp`
+- 画面：2000 年 12 月的苏北村小：天刚亮，铁栅栏门还锁着，男孩蹲在墙根，霜把土路和草叶盖成一片白，奶奶裹着蓝头巾从远处走来，窗户上糊着塑料膜。
+- ALT：冬日清晨的村小门口，一个穿厚棉袄的男孩蹲在红砖墙根，地上铺着白霜，远处奶奶正走来
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cold winter dawn at a small village primary school in northern Jiangsu, 2000: two rows of low red-brick classrooms with plastic sheeting over wooden windows, a locked iron gate, a small round-faced boy with a flat crop haircut in a thick padded cotton jacket squatting against the brick wall with his hands tucked into his sleeves, white frost on the dirt road and dry grass, an old woman with grey hair and a blue headscarf walking toward him far down the road, pale grey-blue sky, faint cooking smoke, faces gentle and softly detailed, tender and restrained.
+```
+
+### 12｜钱老师的橘子糖（2001 年春）
+
+- 文件：`story-12.png` → `public/images/stories/12.webp`
+- 画面：2001 年春天的金庄小学教室：木框窗外油菜花开，老师穿着洗得发白的蓝布外套弯下腰，男孩低着头接糖，水泥地和旧课桌被午后的光斜照。
+- ALT：春天的村小教室里，老师弯下腰把一颗糖递给站在讲台边的男孩，窗外一片新绿
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Spring 2001 in a village primary school classroom in northern Jiangsu: a woman teacher in a faded blue cotton jacket bending down beside the blackboard, holding out a small orange candy to a round-faced boy in a padded jacket who stands with his head slightly lowered, worn wooden desks, cement floor, chalk dust in the afternoon light, wooden-framed window open to yellow rapeseed fields and a young willow, quiet tenderness, faces gentle and softly detailed, restrained.
+```
+
+### 13｜于旺的那一嗓子（2002 年）
+
+- 文件：`story-13.png` → `public/images/stories/13.webp`
+- 画面：2002 年夏天的小沈庄：土路边一棵老槐树的影子里，泥地上用碎砖画出三个同心圆，几个孩子光着脚站在圈里，远处麦秸垛和红砖房。
+- ALT：夏天的村口空地上，几个孩子围着画好的三个同心圆，一个壮实的男孩扬起手臂在喊
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer late afternoon in a northern Jiangsu village, 2002: three concentric circles scratched into the bare earth with a piece of broken brick, four or five village children in shorts and tank tops standing inside the rings, one sturdy older boy with his arm raised calling out, a big haystack and red-brick farmhouses behind, willow shade, gnats in the low sunlight, dust, bicycles leaning by the road, faces gentle and softly detailed, lively and tender.
+```
+
+### 14｜转学戴洼（2002 年秋）
+
+- 文件：`story-14.png` → `public/images/stories/14.webp`
+- 画面：2002 年秋天的戴洼小学：两排平房围着一块空地，一棵高大的梧桐树叶子半黄，落叶铺在泥地上，男孩背着布书包从校门走进去，远处教室后墙贴着红纸奖状。
+- ALT：秋天的小学校门口，一个背书包的男孩往里走，门内一棵大梧桐落叶铺地
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2002 at a small village primary school in northern Jiangsu: two rows of low brick classrooms facing a dirt yard, one tall plane tree with half-yellow leaves dropping onto the ground, a boy with a cloth schoolbag seen from behind walking in through the open gate, red paper award notices on the classroom wall, harvested rice fields beyond the wall, thin morning light, faces gentle and softly detailed, quiet and slightly wistful.
+```
+
+### 15｜小于小吃部（2003 年）
+
+- 文件：`story-15.png` → `public/images/stories/15.webp`
+- 画面：2003 年杨口乡街面的一间小吃部：天刚亮，门口支着油锅，母亲围着围裙在摊鸡蛋饼，父亲在后厨端出一盆豆腐脑，靠墙的小方桌上摊着作业本，墙面被油烟熏黄。
+- ALT：乡镇小吃部的清晨，门口油锅冒着热气，父母在灶前忙碌，男孩在角落小桌写作业
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Early morning at a tiny street food shop in a northern Jiangsu township, 2003: one narrow storefront with a smoking oil griddle at the door, a woman in an apron spreading egg batter, a man carrying a basin of doufunao from the back kitchen, steam and warm haze, walls yellowed by cooking smoke, a small wooden table against the wall where a boy does homework with a pencil, bicycles passing on the street outside, grey-blue dawn, faces gentle and softly detailed, warm and restrained.
+```
+
+### 16｜去淮安的那班车（2005 年秋）
+
+- 文件：`story-16.png` → `public/images/stories/16.webp`
+- 画面：2005 年秋天的路上：老式中巴车里坐着零散的乘客，男孩把脸贴近车窗，窗外先是收割后的稻田和水渠，远处城市的楼群在灰白的天空下渐渐出现。
+- ALT：一辆乡镇中巴行驶在秋天的公路上，男孩靠着车窗，窗外稻田渐渐变成楼房
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2005, an old minibus on a road from a northern Jiangsu township toward Huai'an city: a boy with a flat crop haircut seen from behind, face close to the window, worn plastic seats, hanging ticket punch, passengers with bags of vegetables, harvested rice fields and irrigation ditches outside giving way to low city buildings and utility poles in the distance, dusty afternoon light, faces gentle and softly detailed, quiet anticipation.
+```
+
+### 17｜淮安市一中（2006 年 9 月）
+
+- 文件：`story-17.png` → `public/images/stories/17.webp`
+- 画面：2006 年秋天的初中教室：两排日光灯管把课桌照得发白，窗玻璃上映出教室里的灯，窗外是黑的，黑板边写着课程表，学生们伏在桌上写作业。
+- ALT：初中晚自习的教室，日光灯亮着，窗外一片黑，学生们低头写字
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city school life 2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A junior high evening study hall in Huai'an, 2006: a long classroom lit by two rows of fluorescent tubes, students bent over desks writing, chalk dust in the cold white light, the blackboard and a wall clock, windows black with night and reflecting the lamps, ceiling fans still, a boy in the middle rows seen from behind, quiet and slightly lonely, faces gentle and softly detailed.
+```
+
+### 18｜清江中学（2009 年 9 月）
+
+- 文件：`story-18.png` → `public/images/stories/18.webp`
+- 画面：2009 年秋天的清江中学操场：夕阳把跑道照成暗红色，一队穿校服的学生正在跑操，队伍后面一个瘦男生独自跑着，看台和教学楼在暮色里。
+- ALT：黄昏的高中操场，一队学生跑过跑道，一个男生落在队伍后面
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city high school life 2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Dusk at a key high school track in Huai'an, 2009: a class of students in loose blue-and-white uniforms running in formation on a red cinder track, one thin boy trailing at the back of the line, long shadows, floodlight poles, the teaching building with lit windows in the background, dry grass at the track edge, faces gentle and softly detailed, restrained and slightly melancholy.
+```
+
+### 19｜鼻梁上的眼镜（2011 年）
+
+- 文件：`story-19.png` → `public/images/stories/19.webp`
+- 画面：2011 年秋天的眼镜店：玻璃柜台里摆着镜架，墙上挂着视力表，男孩侧身对着镜子，鼻梁上架着一副黑框眼镜，日光灯把他的侧影照得很清楚。
+- ALT：眼镜店里，一个男生对着镜子试戴黑框眼镜，镜子里是他清晰起来的脸
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city life 2000s–2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a small optical shop in Huai'an, 2011: glass display counters of eyeglass frames, an eye chart on the wall, a thin teenage boy in a school jacket standing before a mirror trying on black-framed glasses, seen from the side and slightly behind, the shopkeeper's hands adjusting the temple, fluorescent light, autumn afternoon through the shop window, faces gentle and softly detailed, quiet and tender.
+```
+
+### 20｜高考出分那天（2012 年 6 月）
+
+- 文件：`story-20.png` → `public/images/stories/20.webp`
+- 画面：2012 年 6 月的乡镇网吧：吊扇、成排的旧显示器和塑料椅，男生坐在屏幕前，手放在键盘上，屏幕的冷光照亮他半边脸，窗外是深蓝的夜色。
+- ALT：夏夜的乡镇网吧里，一个男生坐在电脑前，屏幕的光照着他的侧脸，身后站着几个同龄人
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese small-town life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small-town internet cafe in northern Jiangsu on a hot June night, 2012: rows of old CRT monitors glowing pale blue, plastic chairs, a ceiling fan, a thin eighteen-year-old boy with short hair sitting before a screen seen from behind and slightly to the side, screen light on his cheek, other students waiting behind him, cigarette haze and mosquito coil smoke, an open door letting in deep blue night and a street lamp, faces gentle and softly detailed, tense and quiet.
+```
+
+### 21｜一张志愿表（2012 年 7 月）
+
+- 文件：`story-21.png` → `public/images/stories/21.webp`
+- 画面：2012 年夏天的一张饭桌：志愿表摊在桌面上，格子里已经写了几个学校名字，一支圆珠笔压在纸角，旁边是冒着热气的茶杯和一副折起的老花镜。
+- ALT：饭桌上摊开一张志愿表，旁边放着一支笔、一副老花镜和一只搪瓷茶杯
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer evening around a family dinner table in a northern Jiangsu home, 2012: a printed application form spread flat on the table with faint grid lines (no readable text), a ballpoint pen resting on the corner, a glass cup of green tea steaming, a pair of folded reading glasses, a plate of watermelon rinds pushed aside, an electric fan blurred at the edge, warm lamplight, the hands of an older woman pointing at the paper, faces out of frame, faces gentle and softly detailed, quiet and thoughtful.
+```
+
+### 22｜财经学院的两年（2013—2015）
+
+- 文件：`story-22.png` → `public/images/stories/22.webp`
+- 画面：2014 年春末的会计实训教室：长条桌上摊着账页和算盘似的练习册，学生低头填写，窗户开着，梧桐叶的影子落在水泥地上，讲台上放着一沓练功券。
+- ALT：会计实训教室里，学生们伏在桌上做账，窗外是高大的梧桐树
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese vocational college life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A late spring accounting practice classroom in Huai'an, 2014: long desks covered with ledger sheets and practice books, students bent over writing, a stack of banknote-sized practice slips on the teacher's desk, tall plane trees outside the open windows casting leaf shadows on the cement floor, an old ceiling fan, afternoon light, a thin young man in the middle rows seen from behind, faces gentle and softly detailed, quiet and a little adrift.
+```
+
+### 23｜华道数据的工位（2014—2015）
+
+- 文件：`story-23.png` → `public/images/stories/23.webp`
+- 画面：2014 年秋天的呼叫中心：一排排灰色隔断，桌上摆着耳麦和水杯，年轻人低头对着屏幕说话，窗外是昆山厂区的灰白天色和厂房轮廓。
+- ALT：格子间里，一个年轻人戴着耳麦坐在电脑前，屏幕的冷光落在脸上，周围是一排排同样的隔断
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese workplace life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A call center floor in Kunshan, 2014: rows of low grey cubicle partitions, young workers wearing headsets seated at old monitors, pale blue screen light on their faces, water bottles and notebooks on desks, a supervisor standing far down the aisle, big windows showing flat factory buildings and grey sky, seen from behind and at a distance, faces gentle and softly detailed, restrained and slightly oppressive.
+```
+
+### 24｜第一份辞职信（2015 年 7 月）
+
+- 文件：`story-24.png` → `public/images/stories/24.webp`
+- 画面：2015 年 7 月的昆山：老小区的宿舍楼，阳台上晾着工服和床单，年轻人拖着深蓝色行李箱走在树影里，背影，上午的阳光把地面照得发白。
+- ALT：夏天的宿舍楼下，一个年轻人拖着行李箱往外走，身后是晾着衣服的阳台
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A July morning in Kunshan, 2015: an old residential building used as a worker dormitory, uniforms and sheets drying on balcony railings, a thin young man with short hair dragging a worn dark blue suitcase along a tree-shaded path, seen from behind, morning sun on pale concrete, bicycles parked by the wall, a glimpse of factory roofs and power lines, faces gentle and softly detailed, quiet and uncertain.
+```
+
+### 25｜行李箱与两千七百元（2015 年 7 月）
+
+- 文件：`story-25.png` → `public/images/stories/25.webp`
+- 画面：2015 年 7 月的苏州园区：烈日下的街道，年轻人拖着旧行李箱，站在一栋挂着招聘横幅的楼前，路面反着白光，远处梧桐树影很短。
+- ALT：盛夏的苏州街头，一个年轻人拖着行李箱站在人才市场门口，柏油路被晒得发白
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A hot July noon in Suzhou 2015: a thin young Chinese man in his early twenties with short hair, wearing a faded polo shirt and carrying a worn suitcase, stands at the entrance of a job market building with red banners (no readable text), white sunlight on asphalt, short tree shadows, heat haze, vending machine and bicycles, figures seen from behind, lonely and restrained.
+```
+
+### 26｜昌硕的大门（2015 年秋）
+
+- 文件：`story-26.png` → `public/images/stories/26.webp`
+- 画面：2015 年秋的上海昌硕厂区门口：铁栅栏内是望不到头的白色厂房，队伍在门口拐了几个弯，地上是被晒出的白光，白色大巴停在路边。
+- ALT：电子厂大门外排着长长队伍，年轻人拎着行李，一辆白色大巴停在路边
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese factory city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. The gate of a huge electronics factory near Shanghai in early autumn 2015: white multistory factory buildings behind tall iron fences, a long serpentine queue of young migrant workers holding bags and suitcases, a white coach bus parked at the curb, morning light, dust in the air, a distant security guard, seen from a respectful distance, faces gentle and softly detailed, restrained and quiet.
+```
+
+### 27｜流水线上的月亮（2016 年）
+
+- 文件：`story-27.png` → `public/images/stories/27.webp`
+- 画面：2016 年春天的昌硕厂区：凌晨下班时分，橘黄路灯光落在水泥地上，穿灰色工服的年轻人站在路边抬头，天边月亮很淡，远处厂房还亮着白灯。
+- ALT：夜班下班后的厂区，路灯亮成两排，一个穿工服的年轻人站在路边抬头看天
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese factory city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A factory district at dawn in 2016: rows of orange streetlamps still burning, a young worker in a gray uniform standing alone at the roadside looking up at a pale fading moon above the roof of a long white workshop, low concrete dormitory buildings, thin morning mist, electrical poles and wires, seen from behind, faces gentle and softly detailed, lonely and quiet.
+```
+
+### 28｜2016 年 11 月 9 日（2016 年 11 月）
+
+- 文件：`story-28.png` → `public/images/stories/28.webp`
+- 画面：2016 年 11 月的高铁车厢：窗边坐着穿深色外套的年轻人，手机屏幕的光映在脸上，窗外是灰黄的平原和一排排电线杆，车厢里灯很白。
+- ALT：高铁车窗旁，一个人低头看着手机，窗外是后退的华北田野
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese railway travel 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Interior of a Chinese high speed train in November 2016: a young man in a dark padded jacket sitting by the window, head lowered over a glowing phone, reflection of the pale screen on the glass, gray-brown northern farmland and bare poplar rows sliding past outside, a few other passengers blurred in the aisle, cold white ceiling lights, seen from behind and slightly above, faces gentle and softly detailed, restrained and still.
+```
+
+### 29｜链家的工牌（2016 年 12 月）
+
+- 文件：`story-29.png` → `public/images/stories/29.webp`
+- 画面：2016 年 12 月的昆山街头：玻璃门门店挂着绿色招牌，门口立着房源展板，穿藏青西装的年轻人抱着一沓单页站在街口，呼出的白气很淡。
+- ALT：冬天的街口，一个穿西装的年轻人抱着一沓传单站在房产门店外
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese small city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A street corner in Kunshan in December 2016: a small real estate shopfront with a green signboard (no readable letters), two listing boards standing outside, a young man in an overpriced navy suit holding a stack of flyers, breath faintly visible in the cold, gray sky, bicycles and scooters parked along the curb, bare plane trees, seen from behind, faces gentle and softly detailed, subdued and restrained.
+```
+
+### 30｜广兴的夜班（2017 年初）
+
+- 文件：`story-30.png` → `public/images/stories/30.webp`
+- 画面：2017 年初的广兴电子厂夜班：车间白灯下一条长长的流水线，托盘里排着散热风扇模组，几个穿工服的人低头作业，窗外是黑的。
+- ALT：夜里的电子厂车间，一条流水线上摆着风扇模组，工人低头作业
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese factory city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Night shift inside a small electronics factory in Kunshan, early 2017: a long assembly line under flat fluorescent light, trays of small computer cooling fan modules, a few workers in blue smocks standing at their stations with heads lowered, a window showing pure black outside, faint haze in the air, one worker seen from behind in the foreground, faces gentle and softly detailed, tired and quiet.
+```
+
+### 31｜飞轮（2017 年 3 月）
+
+- 文件：`story-31.png` → `public/images/stories/31.webp`
+- 画面：2017 年 3 月的机械厂车间：彩钢瓦顶、天窗落下的白光，年轻人站在车床旁，穿深色工装的师傅在另一侧，靠墙一台老冲床的飞轮很大，地上画着黄线。
+- ALT：机械加工车间里，一个年轻人站在数控车床前，远处是巨大的飞轮设备
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese small factory life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a small machine shop in Kunshan, spring 2017: corrugated steel roof with skylights casting pale shafts of light and dust, a young apprentice standing at a CNC lathe with his back to us, an older worker in dark work clothes farther along, a big old press with a heavy flywheel against the wall, yellow safety line painted on the oily concrete floor, coolant mist, faces gentle and softly detailed, tense but restrained.
+```
+
+### 32｜仓库里的一道光（2017—2018）
+
+- 文件：`story-32.png` → `public/images/stories/32.webp`
+- 画面：2017 年的花桥仓库：四五层高的货架排到看不见尽头，通道里一个穿马甲的年轻人握着扫码枪，手里纸箱上的标签反着光，顶灯很亮。
+- ALT：高大的仓库货架间，一个年轻人拿着扫码枪站在通道里，屏幕的光落在脸上
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese logistics warehouse life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a vast e-commerce warehouse in 2017: tall steel shelving racks receding into depth, a young worker in a gray-blue vest standing in the aisle holding a handheld barcode scanner, cardboard boxes with blank labels, a faint glow from the scanner screen on his face turned three quarters away, ceiling lights in rows, dust in the air, a distant forklift silhouette, faces gentle and softly detailed, calm and wondering.
+```
+
+### 33｜一个念头压了两年（2018 年秋）
+
+- 文件：`story-33.png` → `public/images/stories/33.webp`
+- 画面：2018 年秋的花桥物流园外：铁皮围墙和货车影子被夕阳拉长，年轻人坐在马路牙子上低头看手机，屏幕发着微光，路边草已经泛黄。
+- ALT：黄昏的物流园门口，一个年轻人坐在台阶上看手机，屏幕上是课程页面
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese industrial suburb life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A logistics park gate outside Kunshan at dusk in autumn 2018: long corrugated metal fence, parked trucks with dusty wheels, a young man in a dark jacket sitting on the curb looking down at a glowing phone, dry grass at the roadside, warm low sunlight and long shadows, a distant guard booth, seen from behind and to the side, faces gentle and softly detailed, hesitant and quiet.
+```
+
+### 34｜父亲的一万块钱（2018 年秋）
+
+- 文件：`story-34.png` → `public/images/stories/34.webp`
+- 画面：2018 年秋的小沈庄堂屋：深红色老柜子的门开着，父亲背对镜头伸手进去，母亲站在灶房门口，八仙桌上摊着一沓钱和一碗汤，灯泡昏黄。
+- ALT：秋天的堂屋里，父亲站在老柜子前取钱，母亲站在旁边，八仙桌上放着饭菜
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a northern Jiangsu farmhouse main room in autumn 2018: a dark red old wooden cabinet with its door open, a lean middle aged farmer in a dark jacket reaching deep inside, his back to us, a woman in an apron standing at the doorway with a cloth in her hand, an old square wooden table with four dishes and a stack of banknotes, a single warm bulb, whitewashed wall with faded posters, faces gentle and softly detailed, quiet and restrained.
+```
+
+### 35｜第一次到北京（2018 年 10 月）
+
+- 文件：`story-35.png` → `public/images/stories/35.webp`
+- 画面：2018 年 10 月的北京南站出站大厅：钢结构的拱顶一层层排开，光从玻璃上落下来，人潮在下面流动，一个拖着深蓝行李箱的年轻人停下脚步抬头看。
+- ALT：北京南站的巨大拱形穹顶下，一个拖着行李箱的年轻人仰头站着
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. The concourse of Beijing South Railway Station in October 2018: a vast arched steel-and-glass roof, pale daylight falling in long bands onto a polished floor, a crowd of travelers with luggage funneling toward exits, one young man with a dark blue suitcase standing still and looking up, small in the frame, seen from behind, faces gentle and softly detailed, awed and restrained.
+```
+
+### 36｜农光东里（2018 年 10 月）
+
+- 文件：`story-36.png` → `public/images/stories/36.webp`
+- 画面：2018 年秋的农光东里：红砖六层老楼排成一列，楼道口堆着自行车，一扇窗透出暖光，楼下的三轮车摊子还亮着一盏小灯，杨树很高。
+- ALT：夜色里的红砖老楼，六层，一扇窗亮着灯，楼下有个煎饼摊
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Beijing old neighborhood 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A Beijing old residential compound at night in October 2018: a row of six story red brick buildings with no elevators, narrow lane crowded with parked cars and bicycles, one window glowing warm on the fourth floor, a small three wheeled breakfast cart below with a single lamp, tall poplar trees, a lone figure walking in, seen from behind, faces gentle and softly detailed, quiet and slightly lonely.
+```
+
+### 37｜潘家园的课堂（2018 年 11 月）
+
+- 文件：`story-37.png` → `public/images/stories/37.webp`
+- 画面：2018 年 11 月的培训机房：一排排台式机摆在长桌上，屏幕亮着蓝白的光，十几个年轻人低着头，前排投影的白幕还没收起，窗外天已经黑了。
+- ALT：机房里一排排电脑亮着，年轻人低头敲代码，屏幕的光映在脸上
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city classroom life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A computer training classroom in Beijing in November 2018: rows of desktop monitors glowing pale blue along long desks, a dozen young adults typing with heads lowered, a projector screen pulled down at the front, a whiteboard with faint scribbles (unreadable), warm ceiling lights against dark windows, one student seen from behind in the foreground, faces gentle and softly detailed, focused and quiet.
+```
+
+### 38｜第一次运行成功（2018 年 11 月）
+
+- 文件：`story-38.png` → `public/images/stories/38.webp`
+- 画面：2018 年 11 月的机房深夜：只剩一两台机器亮着，年轻人凑近显示器，屏幕的光照在镜片和桌面上，旁边的本子上写满代码。
+- ALT：深夜的机房里，一个年轻人凑近屏幕，屏幕上是一行刚跑出来的字符
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city classroom life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A dark computer room at night in November 2018: only a few monitors still glowing, a young man leaning close to the screen with the pale light on his glasses and hands, an open notebook covered with handwritten code lines (illegible), a disposable cup, chairs pushed back, the rest of the room in deep blue shadow, seen from behind and to the side, faces gentle and softly detailed, quiet and hopeful.
+```
+
+### 39｜最难的一章（2019 年 1 月）
+
+- 文件：`story-39.png` → `public/images/stories/39.webp`
+- 画面：2019 年 1 月的宿舍小桌：摊开的笔记本上写满密密麻麻的字和代码行，几支笔，一杯泡面，笔记本屏幕的冷光照在纸页上，窗外是黑的。
+- ALT：桌上摊开的笔记本写满代码，旁边一杯泡面，屏幕亮着
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Beijing shared room 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cramped shared room desk at midnight in January 2019: an open notebook filled with dense illegible handwriting and code lines, several pens, a cup of instant noodles with faint steam, a laptop screen casting cool blue light over the paper, an iron bunk bed frame in the background, dark window, no people or only a shoulder of a figure at the edge, quiet and absorbed.
+```
+
+### 40｜春节后的进修（2019 年 3 月）
+
+- 文件：`story-40.png` → `public/images/stories/40.webp`
+- 画面：2019 年 3 月的北京街头：公交站牌下一个人穿着深色羽绒服等车，杨树还是光的，枝头有新芽，风把衣角吹得往一边斜，路面干净发白。
+- ALT：早春的公交站台，一个穿羽绒服的人站着，路边的树枝上刚冒出芽
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Beijing street life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A bus stop in Beijing in early March 2019: a young man in a dark down jacket standing alone with his hands in his pockets, bare poplar trees with tiny new buds, a clean pale sidewalk, a bus shelter with blank panels, cold clear light, wind bending his jacket hem, city buildings gray in the distance, seen from behind, faces gentle and softly detailed, quiet and expectant.
+```
+
+### 41｜留下，还是回去（2019 年 4 月）
+
+- 文件：`story-41.png` → `public/images/stories/41.webp`
+- 画面：2019 年 4 月的京沪高铁：靠窗的座位上放着一个旧行李箱，年轻人侧头看窗外，北方的灰黄平原渐渐换成绿色的麦田和水渠。
+- ALT：南下的高铁车厢里，一个年轻人靠着窗，窗外田野从灰黄变成绿色
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese railway travel 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a southbound high speed train in April 2019: a young man in a dark jacket leaning his forehead near the window, an old suitcase standing beside the seat, the landscape outside shifting from gray-yellow northern plains to green wheat fields and irrigation canals, soft afternoon light along the window frame, seen from behind and to the side, faces gentle and softly detailed, quiet resignation and relief.
+```
+
+### 42｜投简历的那个夏天（2019 年 4—5 月）
+
+- 文件：`story-42.png` → `public/images/stories/42.webp`
+- 画面：2019 年春天昆山的一间出租屋：折叠桌上放着笔记本电脑和几张打印的简历，屏幕的光映在年轻人脸上，一旁的手机亮起来，窗外是灰白的天和邻楼的墙。
+- ALT：出租屋的折叠桌前，一个年轻人对着笔记本电脑，桌上摊着打印的简历，手机屏亮着
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A small rented room in Kunshan in spring 2019: a thin young Chinese man in his mid twenties with short hair and thin-rimmed glasses, dark jacket off, sits at a folding table with an old laptop, printed resume sheets spread beside it, a phone glowing on the table edge, cool screen light on his face, one bare bulb, outside a narrow gap between old apartment blocks and a grey sky, figure small and seen from behind, faces gentle and softly detailed, quiet and restrained.
+```
+
+### 43｜臻和的面试（2019 年 5 月）
+
+- 文件：`story-43.png` → `public/images/stories/43.webp`
+- 画面：2019 年 5 月，苏州一间小公司的会议室：浅色桌面上摊着一份打印的简历，两只纸杯，一支笔；靠窗坐着穿格子衬衫的面试官，对面是那个清瘦的年轻人，玻璃隔断外是走廊。
+- ALT：小公司会议室里，两个人隔着桌子对坐，桌上摊着简历和两只一次性纸杯
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese office life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A small meeting room in a Suzhou office building in May 2019: light wooden table with printed resume sheets, two paper cups and a pen, a middle-aged interviewer in a checked shirt with rolled sleeves on one side, the thin young applicant with short hair and thin-rimmed glasses on the other, glass partition and corridor beyond, afternoon light through half-closed blinds, both figures small and partly seen from behind, faces gentle and softly detailed, quiet and restrained.
+```
+
+### 44｜博世的第一天（2019 年 5 月）
+
+- 文件：`story-44.png` → `public/images/stories/44.webp`
+- 画面：2019 年 5 月的一个早晨：厂区门口排着刷卡进门的上班人流，一个清瘦的年轻人脖子上挂着浅色工牌，刚过闸机，身后是修剪过的草坪、低矮的围墙和停着班车的路面。
+- ALT：清晨的厂区门口，一个年轻人挂着工牌走过闸机，身后是上班的人流和草坪
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese industrial park life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. Early morning at the gate of a German automotive plant in Suzhou, May 2019: a thin young Chinese man with short hair and thin-rimmed glasses, dark jacket, wearing a light blue visitor badge on a lanyard, just stepping through a turnstile, morning crowd of employees in muted clothes behind him, trimmed lawn, low perimeter wall, coaches parked along the road, cool early light, figures small and mostly seen from behind, faces gentle and softly detailed, quiet and restrained.
+```
+
+### 45｜工位上的项目（2019—2022）
+
+- 文件：`story-45.png` → `public/images/stories/45.webp`
+- 画面：2021 年前后的办公室工位：两块屏幕，一块是代码，一块是生产数据的表格；灰色隔板上贴着几张手写便签，桌角一个旧杯子、一叠打印的表结构，窗外是园区草坪。
+- ALT：办公室里一排工位，双屏上一边是代码一边是生产数据，隔板贴满便签
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese office life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. An office workstation in a Suzhou industrial company around 2021: two monitors, one showing abstract code lines, the other a grid of production data, grey partition with a few handwritten sticky notes, an old mug and a stack of printed table schemas, a thin young man with short hair and glasses seen from behind in a dark jacket, warm desk lamp against cool afternoon window light, lawn outside, quiet and restrained.
+```
+
+### 46｜欧阳希的茶（2021 年）
+
+- 文件：`story-46.png` → `public/images/stories/46.webp`
+- 画面：2021 年秋天的玻璃隔间办公室：桌上一只普通玻璃杯泡着绿茶，热气升起，一本翻开的笔记本上放着一支短铅笔；年长的领导坐在桌后，年轻的年轻人坐在对面，走廊的光透过玻璃。
+- ALT：玻璃隔间办公室里，年长的领导在桌后倒茶，年轻人坐在对面
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese office life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A glass-walled manager's office in a Suzhou industrial company in autumn 2021: an ordinary glass cup of green tea steaming on the desk, an open notebook with a short pencil, a calm older Chinese manager in a light shirt sitting behind the desk, a thin young man with short hair and thin-rimmed glasses sitting opposite, glass partition, corridor light, soft late afternoon sun, both figures small and partly seen from behind, faces gentle and softly detailed, quiet and restrained.
+```
+
+### 47｜那场谈话（2022 年 10 月底）
+
+- 文件：`story-47.png` → `public/images/stories/47.webp`
+- 画面：2022 年 10 月底的一间小会议室：玻璃墙外是秋天的园区，梧桐叶子发黄；桌上一只玻璃杯和一个纸杯，两人对坐，桌角放着笔记本和一支铅笔，光从侧面照进来。
+- ALT：秋天下午的会议室，两个人隔着桌子对坐，窗外是园区的树和草地
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese office life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A small glass-walled meeting room in a Suzhou industrial park in late October 2022: two people sitting across a pale table, one older manager in a light shirt with a glass cup of tea, one thin young man with short hair and glasses with a paper cup, a notebook and pencil on the table, autumn trees with yellowing leaves and lawn visible through the glass, soft slanting afternoon light, long quiet shadows, both figures small and seen from behind or side, faces gentle and softly detailed, restrained.
+```
+
+### 48｜2022 年 11 月 1 日（2022 年 11 月）
+
+- 文件：`story-48.png` → `public/images/stories/48.webp`
+- 画面：2022 年 11 月 1 日傍晚：园区外的路上落了一层薄薄的桂花，一个清瘦的年轻人脖子上挂着白色工牌，一手把手机贴在耳边，一手提着包，远处是下班的人和路灯。
+- ALT：秋天傍晚的下班路上，一个年轻人手里拿着白色工牌，手机贴在耳边，路边桂花树开着
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese suburban industrial park life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. Dusk on the first of November 2022 outside a Suzhou industrial park: a thin young Chinese man with short hair and thin-rimmed glasses in a dark jacket walks home, a white employee badge hanging at his chest, phone held to his ear, a bag in the other hand, osmanthus trees with tiny pale blossoms along the road, a thin scatter of fallen petals on the pavement, other employees walking in the distance, warm streetlights just coming on, figure small and seen from behind, faces gentle and softly detailed, quiet and restrained.
+```
+
+### 49｜祝阿姨牵的线（2019 年 7 月）
+
+- 文件：`story-49.png` → `public/images/stories/49.webp`
+- 画面：2019 年夏天的昆山美华东村：老小区的客厅里，吊扇在头顶转，桌上是四菜一汤，系围裙的阿姨在给年轻人夹菜，穿浅色连衣裙的姑娘侧坐着，窗外是密密的香樟树。
+- ALT：夏天傍晚的老小区客厅，一顿家常晚饭，吊扇慢慢转着
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer evening in 2019 in an old Kunshan residential apartment, small living room with a slowly turning ceiling fan, a modest dinner table with four dishes and a soup, an aunt in an apron leaning over to serve food, a young woman in a pale dress seen from the side, a thin young man with glasses in a dark short-sleeve shirt sitting shyly, warm tungsten light, open window with camphor leaves outside, gentle humid mood, faces gentle and softly detailed, tender and restrained.
+```
+
+### 50｜西山岛的国庆（2019 年 10 月）
+
+- 文件：`story-50.png` → `public/images/stories/50.webp`
+- 画面：2019 年国庆的太湖西山岛：黄昏的湖岸，芦苇被风吹向一边，两个人的背影站在石阶上，湖面灰蓝，很远处一盏船灯亮着，岸边民宿院子里一棵橘子树。
+- ALT：黄昏的太湖边，两个人站在岸边看湖，远处有一盏船灯
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural and lakeside life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Dusk on Taihu lake at Xishan island in early October 2019, wind bending tall reeds, grey-blue water with a single distant fishing boat light, two small figures seen from behind standing on stone steps by the shore, a whitewashed guesthouse yard with an orange tree behind them, soft cloud bands, faint orange and ink blue sky, faces gentle and softly detailed, tender and restrained.
+```
+
+### 51｜两道杠（2019 年 10 月）
+
+- 文件：`story-51.png` → `public/images/stories/51.webp`
+- 画面：2019 年深秋的出租屋：夜里的小卫生间，白瓷砖有些旧，一支验孕棒搁在洗手台边缘，门开着一条缝，客厅的暖光从缝里透进来，门口站着一个模糊的身影。
+- ALT：夜里卫生间的洗手台，一支验孕棒放在台边，门外透进灯光
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban apartment life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small old bathroom at night in autumn 2019, pale tiles, a small pregnancy test stick resting on the edge of the sink, a toothbrush cup, a thin line of warm light coming through the half-open door, a young man's silhouette standing outside in the hallway, seen from behind, dim and quiet, tense but restrained, faces gentle and softly detailed.
+```
+
+### 52｜岳母那一关（2019 年 11 月）
+
+- 文件：`story-52.png` → `public/images/stories/52.webp`
+- 画面：2019 年 11 月的昆山美华东村：不大的客厅里，茶几上摆着几只玻璃杯和一个红色暖壶，两家的长辈坐着说话，年轻人坐在一侧，窗外是初冬的天光。
+- ALT：冬天的老小区客厅，两家人围着茶几说话，桌上有茶杯和暖壶
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small old apartment living room in late autumn 2019, early winter afternoon light through the window, two sets of parents sitting around a low tea table with glass cups and a red thermos, a young couple sitting at the side slightly apart, coats still on, quiet formal atmosphere, seen from a slight distance, faces gentle and softly detailed, restrained and human.
+```
+
+### 53｜十二月二十六日（2019 年 12 月）
+
+- 文件：`story-53.png` → `public/images/stories/53.webp`
+- 画面：2019 年 12 月的苏北杨口乡：临街的两层小楼门口搭起红布棚子，棚边一口大锅正冒着白汽，几张圆桌坐满人，鞭炮屑落在水泥地上，新娘的婚纱外披着红棉袄。
+- ALT：冬天乡村房屋门口的红色婚礼棚子，蒸笼冒着热气，地上落着鞭炮屑
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural town life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cold winter wedding in a small town street in northern Jiangsu, 2019: a red cloth canopy tent set up in front of a two-storey shopfront house, a big steaming wok and bamboo steamer baskets at the side, round tables with guests, scattered red firecracker paper on the concrete ground, a bride in a white dress with a red padded jacket over it seen from behind, bare branches, pale winter light, warm steam and red cloth, faces gentle and softly detailed, tender and restrained.
+```
+
+### 54｜封控里的春天（2020 年 1—6 月）
+
+- 文件：`story-54.png` → `public/images/stories/54.webp`
+- 画面：2020 年春的昆山美华东村：老人房的一角改成办公桌，笔记本电脑屏幕亮着，背后是一面白墙；窗外的小区路上没有人，只有几辆停着的车和刚发芽的树。
+- ALT：安静的午后，一个人在家里的桌前对着电脑开会，窗外的小区空无一人
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban domestic life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Spring 2020 in a small Kunshan apartment: a plain white wall, a laptop glowing on a makeshift desk in the corner, a young man seen from behind wearing headphones, a cup of tea, a window showing an empty residential lane with parked cars and budding trees, quiet afternoon light, restrained solitary mood, faces gentle and softly detailed.
+```
+
+### 55｜五月二十的夜（2020 年 7 月）
+
+- 文件：`story-55.png` → `public/images/stories/55.webp`
+- 画面：2020 年 7 月深夜的医院产科走廊：白得发冷的顶灯，浅绿色的墙，一排塑料椅，一个戴眼镜的年轻男人坐在椅子上又站起身，走廊尽头是手术室的红灯，窗外的天还是黑的。
+- ALT：深夜医院的走廊，白灯下一个人坐着又站起来，尽头是产房的门
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban hospital life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hospital maternity ward corridor late at night in July 2020: cold white ceiling lights, pale green walls, a row of plastic chairs, a thin young Chinese man with glasses in a short-sleeve shirt sitting at the edge of a chair then standing, a paper cup and a phone in his hand, a distant door with a dim red lamp, dark window at the far end, empty, tense, restrained, faces gentle and softly detailed.
+```
+
+### 56｜第一次抱她（2020 年 7 月）
+
+- 文件：`story-56.png` → `public/images/stories/56.webp`
+- 画面：2020 年 7 月的医院病房清晨：浅蓝色的晨光从窗户进来，年轻父亲侧身抱着一个裹在薄毯里的婴儿，动作僵硬小心，床上的妻子闭着眼睛，床头柜上放着奶瓶和一杯水。
+- ALT：清晨的病房，父亲抱着襁褓坐在窗边，妻子在床上睡着
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban hospital life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hospital ward at dawn in July 2020: pale blue morning light through the window, a thin young father in a plain shirt sitting on the edge of the bed holding a swaddled newborn in a thin blanket, his posture stiff and careful, seen from the side, the mother asleep in the bed, a bottle and a glass of water on the bedside table, a curtain, quiet and tender, faces gentle and softly detailed.
+```
+
+### 57｜深夜的奶瓶（2021 年）
+
+- 文件：`story-57.png` → `public/images/stories/57.webp`
+- 画面：2021 年的昆山夜里：客厅只亮着一盏米色灯罩的小灯，父亲站在餐边柜前，手里握着奶瓶，恒温壶的指示灯亮着，婴儿床靠墙，阳台的玻璃上有一层雾气，楼下路灯照着空街。
+- ALT：深夜的客厅只开一盏小灯，父亲在餐边柜前冲奶粉，沙发上放着奶瓶
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban domestic life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Late night in a small Kunshan apartment, 2021: the living room lit only by one small lamp with a beige shade, a young father seen from behind standing at a side cabinet mixing formula, a thermos kettle with a tiny indicator light, a baby bottle and a tin of formula, a crib against the wall, a balcony window with faint condensation, a street lamp lighting an empty road outside, deep blue night, quiet and worn tenderness, faces gentle and softly detailed.
+```
+
+### 58｜星鹊（2024 年 3 月）
+
+- 文件：`story-58.png` → `public/images/stories/58.webp`
+- 画面：2024 年的昆山夜里：阳台上搭着一张折叠桌和一台旧笔记本，屏幕的光照在年轻人的侧脸上，窗外是城市零星的灯，栏杆上停着一只黑白分明的喜鹊。
+- ALT：夜晚的阳台书桌，电脑屏幕亮着，栏杆上停着一只喜鹊
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban domestic life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A narrow apartment balcony at night in 2024, a folding table with an old laptop glowing, a young man with glasses seen from behind typing, a mug, a stack of printed papers, city lights scattered in the dark outside, a black-and-white magpie perched on the balcony railing, laundry hanging at one side, quiet and determined mood, faces gentle and softly detailed.
+```
+
+### 59｜第一款产品（2024 年秋）
+
+- 文件：`story-59.png` → `public/images/stories/59.webp`
+- 画面：2024 年秋天杨口乡的一家小店：柜台是老式玻璃柜，上面摆着几个玻璃罐，店主拿着手机在记一笔账，柜台上还压着一张烟盒纸，午后的阳光从门口斜进来。
+- ALT：小店里，店主拿着手机记账，柜台上的玻璃罐装着糖果，午后阳光照进来
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu small-town shop life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a small grocery shop in a northern Jiangsu township, autumn 2024: an old glass display counter with glass jars of candy, a middle-aged shopkeeper seen from the side holding a phone and tapping on it, a flattened cigarette-pack card and a ballpoint pen on the counter, wooden shelves of goods, afternoon sunlight slanting in from the door, dust in the light, warm and calm, faces gentle and softly detailed.
+```
+
+### 60｜最担心的风险（2025 年）
+
+- 文件：`story-60.png` → `public/images/stories/60.webp`
+- 画面：2025 年的昆山深夜：餐桌上摊着笔记本电脑、一个记账的本子、一个计算器，几张便签贴在旁边的墙上，窗外路灯照着安静的马路，一个人坐在桌前算账。
+- ALT：深夜的餐桌，电脑和账本摊开，便签贴满墙
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban domestic life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A dining table late at night in 2025, a laptop open with a spreadsheet glow, a paper ledger, a calculator, a cold cup of tea, sticky notes stuck on the wall beside, a young man with glasses seen from behind sitting and calculating, a street lamp outside the window lighting an empty road, quiet and tired mood, faces gentle and softly detailed.
+```
+
+### 61｜尾声：路还没有走完（2026 年 12 月）
+
+- 文件：`story-61.png` → `public/images/stories/61.webp`
+- 画面：2026 年冬末的一个路口：天色将暗，一个男人牵着一个背书包的小女孩往前走，脚下的一条路通向远处的村庄，另一条通向城市的灯光，路边有光秃秃的树。
+- ALT：冬天的路口，一个大人牵着小女孩往前走，远处是村路和城市的路交汇
+
+```
+Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A winter dusk at a road junction in 2026: a man in a dark coat holding the hand of a small girl with a schoolbag, both seen from behind walking away, one road leading to a distant village with low houses and bare trees, the other toward faint city lights, cold blue sky with a thin band of warm orange near the horizon, quiet and open mood, faces gentle and softly detailed.
+```
+

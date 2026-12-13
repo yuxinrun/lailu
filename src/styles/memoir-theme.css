@@ -1,0 +1,548 @@
+/* ==========================================================================
+   《走过来的人生》— 回忆录主题覆盖层
+   旧纸、墨色、砖红；克制、安静、有年代感。
+   ========================================================================== */
+
+:root {
+  --cream: #f6f1e6;
+  --cream-deep: #ede4d2;
+  --paper: #fbf8f1;
+  --sky: #dde5e2;
+  --sky-deep: #ccd8d4;
+  --yellow: #d9c08a;
+  --yellow-soft: #f1e8d3;
+  --green: #6f7d66;
+  --green-soft: #e7ebdd;
+  --pink: #e3ccc3;
+  --pink-soft: #f1e4de;
+  --brown: #6e6152;
+  --brown-deep: #4f463b;
+  --brick: #9c4e33;
+  --brick-deep: #7f3d2b;
+  --ink: #2f2b24;
+  --ink-soft: #6b6357;
+  --ink-faint: #9a9084;
+  --line: rgba(92, 82, 68, 0.16);
+  --line-strong: rgba(92, 82, 68, 0.32);
+  --shadow-sm: 0 1px 3px rgba(62, 54, 44, 0.05);
+  --shadow-md: 0 14px 34px -22px rgba(62, 54, 44, 0.35);
+  --shadow-lg: 0 26px 60px -34px rgba(62, 54, 44, 0.4);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+  --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", Georgia, serif;
+}
+
+body {
+  background-color: var(--cream);
+  background-image:
+    radial-gradient(1200px 680px at 10% -10%, rgba(237, 228, 210, 0.9), transparent 60%),
+    radial-gradient(900px 560px at 100% 0%, rgba(221, 229, 226, 0.5), transparent 58%),
+    radial-gradient(800px 520px at 50% 110%, rgba(227, 204, 195, 0.22), transparent 65%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(156, 78, 51, 0.22);
+  color: var(--ink);
+}
+
+.site-header {
+  background: rgba(246, 241, 230, 0.92);
+  border-bottom: 1px solid rgba(92, 82, 68, 0.14);
+}
+
+.brand__mark {
+  border-radius: 4px;
+  background: var(--ink);
+  color: #f6f1e6;
+  box-shadow: 0 6px 14px -9px rgba(47, 43, 36, 0.9);
+}
+
+.brand:hover .brand__mark {
+  transform: rotate(-3deg) scale(1.02);
+}
+
+.brand__text strong {
+  letter-spacing: 0.08em;
+}
+
+.brand__text small {
+  letter-spacing: 0.14em;
+  text-transform: none;
+  font-family: var(--font-serif);
+}
+
+.site-nav__link {
+  letter-spacing: 0.04em;
+}
+
+.site-nav__link.is-active {
+  color: var(--ink);
+}
+
+.button {
+  border-radius: 3px;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.button--primary {
+  background: var(--ink);
+  color: #f6f1e6;
+  box-shadow: 0 10px 22px -16px rgba(47, 43, 36, 0.8);
+}
+
+.button--primary:hover {
+  background: #443d32;
+  box-shadow: 0 16px 30px -18px rgba(47, 43, 36, 0.85);
+}
+
+.button--ghost {
+  background: rgba(251, 248, 241, 0.75);
+  border-color: var(--line-strong);
+  color: var(--brown-deep);
+}
+
+.button--ghost:hover {
+  background: var(--paper);
+  border-color: var(--brown);
+}
+
+.button--tiny {
+  background: var(--brown-deep);
+  color: #f6f1e6;
+}
+
+.eyebrow {
+  letter-spacing: 0.18em;
+  color: var(--ink-faint);
+}
+
+.eyebrow__line {
+  background: var(--line-strong);
+}
+
+.hero__title {
+  font-size: clamp(2.6rem, 5.4vw, 4.2rem);
+  letter-spacing: 0.06em;
+  line-height: 1.22;
+}
+
+.hero__name {
+  display: inline-block;
+  margin-top: 0.35rem;
+  color: var(--ink-soft);
+  font-size: 0.34em;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.06em;
+  background: none;
+}
+
+.hero__subtitle {
+  line-height: 2;
+}
+
+.hero__image-wrap img {
+  border-radius: var(--radius-sm);
+  filter: saturate(0.86) contrast(0.98);
+}
+
+.hero__quote {
+  border-color: var(--line);
+}
+
+.hero__sticker {
+  border-radius: 2px;
+  letter-spacing: 0.08em;
+}
+
+.hero__stats strong {
+  font-family: var(--font-serif);
+  font-weight: 600;
+}
+
+.hero__progress .progress-bar,
+.progress-bar {
+  background: linear-gradient(90deg, #9c4e33, #8a6e4b);
+}
+
+.section-heading h2 {
+  letter-spacing: 0.04em;
+}
+
+.story-card,
+.chapter-card,
+.character-card,
+.recommend-card,
+.world-card,
+.principle-card,
+.profile,
+.grownup-card,
+.faq-item,
+.site-facts__item,
+.about-footer-card {
+  border-radius: var(--radius-md);
+}
+
+.story-card {
+  background: var(--paper);
+  border: 1px solid rgba(92, 82, 68, 0.14);
+  box-shadow: none;
+}
+
+.story-card:hover {
+  border-color: rgba(92, 82, 68, 0.28);
+  box-shadow: 0 18px 38px -30px rgba(62, 54, 44, 0.45);
+}
+
+.story-card__cover img,
+.chapter-card__cover img,
+.recommend-card__image img,
+.world-card__image img {
+  filter: saturate(0.84) contrast(0.98) sepia(0.06);
+}
+
+.story-card__number {
+  border-radius: 2px;
+  letter-spacing: 0.08em;
+}
+
+.story-card__title {
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.story-card__summary {
+  color: var(--ink-soft);
+}
+
+.story-card__meta {
+  letter-spacing: 0.04em;
+}
+
+.mini-story {
+  border-radius: 3px;
+}
+
+.mini-story__num {
+  font-family: var(--font-serif);
+}
+
+.story-wall .mini-story {
+  border-color: rgba(92, 82, 68, 0.13);
+}
+
+.chapter-card {
+  background: var(--paper);
+  border: 1px solid rgba(92, 82, 68, 0.14);
+  box-shadow: none;
+}
+
+.chapter-card:hover {
+  box-shadow: 0 20px 40px -32px rgba(62, 54, 44, 0.5);
+}
+
+.chapter-card__body h3 {
+  letter-spacing: 0.05em;
+}
+
+.character-card {
+  background: var(--paper);
+  border: 1px solid rgba(92, 82, 68, 0.14);
+}
+
+.character-card__image img {
+  filter: saturate(0.82) contrast(0.97) sepia(0.05);
+}
+
+.timeline__dot {
+  font-family: var(--font-serif);
+}
+
+.story-hero h1 {
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  letter-spacing: 0.05em;
+}
+
+.story-hero__summary {
+  line-height: 2;
+}
+
+.story-hero__avatar {
+  background: var(--brown-deep);
+}
+
+.story-cover img {
+  border-radius: var(--radius-sm);
+  filter: saturate(0.86) contrast(0.98) sepia(0.05);
+}
+
+.story-body {
+  max-width: 37rem;
+  font-size: calc(1.1rem * var(--reading-scale));
+  line-height: 2.12;
+  color: #332e26;
+}
+
+.story-body p {
+  text-indent: 2em;
+}
+
+.story-body p + p {
+  margin-top: 0.62em;
+}
+
+.story-body p:first-child {
+  text-indent: 0;
+  color: #2b261f;
+  font-size: 1.05em;
+}
+
+.story-body p:first-child::first-letter {
+  float: none;
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.reflection {
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, rgba(237, 228, 210, 0.55), rgba(251, 248, 241, 0.8));
+}
+
+.reflection__icon {
+  color: #9c4e33;
+}
+
+.reflection h2::after {
+  content: "· 成年以后";
+  margin-left: 0.5em;
+  color: var(--ink-faint);
+  font-size: 0.62em;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+
+.dossier {
+  border-radius: var(--radius-sm);
+}
+
+.dossier__icon {
+  color: #9c4e33;
+}
+
+.aside-chapter__card {
+  border-radius: var(--radius-sm);
+}
+
+.qr-section,
+.qa-section {
+  border-color: var(--line);
+}
+
+.qa-section h2 {
+  letter-spacing: 0.05em;
+}
+
+.fact-note {
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  line-height: 2;
+}
+
+.story-tag {
+  border-radius: 2px;
+}
+
+.site-footer {
+  background: #332f28;
+  border-top: 1px solid rgba(246, 241, 230, 0.12);
+  color: rgba(246, 241, 230, 0.78);
+}
+
+.site-footer__mark {
+  border-radius: 4px;
+  background: rgba(246, 241, 230, 0.1);
+  color: #d9c08a;
+}
+
+.site-footer__dad-note img {
+  filter: saturate(0.8) contrast(0.97) sepia(0.06);
+}
+
+.chapter-hero__cover img {
+  border-radius: var(--radius-sm);
+  filter: saturate(0.86) contrast(0.98) sepia(0.05);
+}
+
+.chapter-switcher__item {
+  border-radius: 2px;
+}
+
+.profile__portrait img {
+  filter: saturate(0.82) contrast(0.97) sepia(0.05);
+}
+
+.clover-rules {
+  border-radius: var(--radius-md);
+}
+
+.about-quote {
+  border-left-color: #9c4e33;
+}
+
+.about-footer-card {
+  background: var(--paper);
+}
+
+.toast {
+  border-radius: 3px;
+}
+
+.count-badge {
+  background: rgba(156, 78, 51, 0.14);
+  color: #7d3f2a;
+}
+
+.hero__sticker {
+  background: rgba(251, 248, 241, 0.88);
+}
+
+.hero__quote p {
+  font-family: var(--font-serif);
+}
+
+.section-heading p,
+.characters-intro,
+.about-section__head p {
+  color: var(--ink-soft);
+}
+
+/* 让插画与纸面更贴合 */
+img {
+  image-rendering: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-card:hover,
+  .chapter-card:hover,
+  .button:hover {
+    transform: none;
+  }
+}
+
+/* 关于页英文书名与部切换条修订 */
+.about-hero__en {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--ink-soft);
+  font-size: 0.38em;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+}
+
+@media (min-width: 900px) {
+  .chapter-switcher {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
+
+/* 正文首段稍作强调，避免大段文字压抑 */
+.story-body p:first-child {
+  font-weight: 500;
+}
+
+/* 关于页“真实与重构”双栏 */
+.fact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+.fact-card {
+  padding: 1.5rem 1.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--paper);
+}
+.fact-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+.fact-card h3 .icon {
+  width: 18px;
+  height: 18px;
+}
+.fact-card--true h3 {
+  color: #6f5a45;
+}
+.fact-card--soft h3 {
+  color: #9c4e33;
+}
+.fact-card ul {
+  display: grid;
+  gap: 0.5rem;
+}
+.fact-card li {
+  position: relative;
+  padding-left: 1rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+.fact-card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.85em;
+  width: 6px;
+  height: 1px;
+  background: var(--brick);
+}
+@media (max-width: 760px) {
+  .fact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.hero__quote-mark {
+  display: block;
+  color: var(--brick);
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 0.7;
+  margin-bottom: 0.2rem;
+}
+
+/* 引号标记：覆盖 .hero__quote span 的通用样式 */
+.hero__quote .hero__quote-mark,
+.profile__quote .hero__quote-mark {
+  display: block;
+  width: auto;
+  height: auto;
+  margin: 0 0 0.15rem;
+  color: var(--brick);
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 0.7;
+  text-align: left;
+}
+.profile__quote .hero__quote-mark {
+  font-size: 1.8rem;
+  margin: 0 0.35rem 0 0;
+}

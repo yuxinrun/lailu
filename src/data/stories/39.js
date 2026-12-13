@@ -1,0 +1,60 @@
+export default {
+  id: 39,
+  title: '最难的一章',
+  period: '2019 年 1 月',
+  date: '2019-01-12',
+  chapter: 5,
+  category: 'code',
+  keywords: ['多线程', '集合', '教员', '笔记', '死锁'],
+  summary:
+    '课上到集合和多线程，我跟不上了。集合源码看不懂，锁的道理绕不过去，本子写满了一本又一本。教员用筷子在桌上摆了两个格子，才把我讲通。',
+  cover: {
+    src: 'images/stories/39.webp',
+    alt: '桌上摊开的笔记本写满代码，旁边一杯泡面，屏幕亮着',
+    description:
+      '2019 年 1 月的宿舍小桌：摊开的笔记本上写满密密麻麻的字和代码行，几支笔，一杯泡面，笔记本屏幕的冷光照在纸页上，窗外是黑的。',
+    prompt:
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Beijing shared room 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cramped shared room desk at midnight in January 2019: an open notebook filled with dense illegible handwriting and code lines, several pens, a cup of instant noodles with faint steam, a laptop screen casting cool blue light over the paper, an iron bunk bed frame in the background, dark window, no people or only a shoulder of a figure at the edge, quiet and absorbed."
+  },
+  body: [
+    '十二月的课上到集合和多线程，我就跟不上了。',
+    '集合那一章，教员讲 List、Set、Map。他说，ArrayList 底层是数组，LinkedList 底层是链表；HashMap 底层是数组加链表，JDK8 之后又加了红黑树。',
+    '我在本子上把这些词抄下来，抄完抬头，白板上已经换了一屏。那一节课，我记住了几个名字，没记住它们为什么这样。',
+    '晚自习我把例子敲了一遍：往 List 里加东西，删东西，遍历。敲完能跑，可我心里是空的，就像照着图纸搭了一个架子，不知道它承不承重。',
+    '多线程更难。',
+    '教员说，一个程序可以同时做几件事。他说，线程是操作系统调度的最小单位。',
+    '他在投影上写了两个类，一个继承 Thread，一个实现 Runnable，然后让两个线程同时打印数字。打出来的顺序是乱的。',
+    '他说，这就是并发。',
+    '我问，为什么乱才对。他说，因为谁先抢到 CPU，谁就先打。',
+    '我又问，那怎么保证不乱。他说，加锁。',
+    '锁。synchronized。这个词我抄在本子上，抄了三遍，还是不知道它长什么样。',
+    '那天晚上，我把生产者消费者的例子抄了三遍。第一遍照着投影抄，抄错两个括号；第二遍能跑通，但结果不对；第三遍我把每一行都读了，还是有一半不懂。',
+    '老赵学的是同一套课，他比我早明白一点。他给我画过一张图：一个池子，两个人在里面舀水。',
+    '他说，锁就是那把勺子，谁拿着谁舀，别人等。我说，那等的人不是浪费时间吗。他说，对，但不加锁，两个人一起舀，水就洒了。',
+    '我好像明白了一点，又好像只是记住了这个说法。',
+    '元旦前后，北京下了雪。雪不大，落在窗台上，一会儿就化了。早上出门，路面一层薄冰，走路得小心，先迈一步试试。',
+    '我每天六点半起床，七点出门，晚上十点半回宿舍。',
+    '笔记本一本接一本写满。第一本记语法，第二本记例子，第三本记我自己的错。',
+    '错题我抄得很详细：报的什么错，错在哪一行，怎么改的。有些问题我自己解决了，就在旁边画个勾；有些到结课也没解决，画一个圈。那些圈现在还在。',
+    '有一回中午在食堂吃饭，我端着盘子坐下，脑子里还在想锁。对面坐着两个同学，在聊游戏，我一句没听进去。',
+    '我忽然想到一个可能：如果两个线程各抢一把锁，谁也不放手，会怎么样。',
+    '我放下筷子，掏出本子记下来，回去问教员。',
+    '教员正在吃盒饭。他听我说完，说，那叫死锁。',
+    '他用筷子在桌上摆了两个格子，说，A 拿着锁一，等锁二；B 拿着锁二，等锁一。两个人都不放手，就卡住了。',
+    '我说，那怎么办。他说，别让它这么写。',
+    '他说得轻描淡写。我却觉得这句话里有东西：不是所有问题都有解法，有些问题只能绕开。',
+    '那之后我看书变了。以前我一行一行往下读，读完就忘；后来我先把例子的样子记住，再回头想它为什么这么写。',
+    '有个同学在课上问，老师，这些东西工作里用得上吗。教员说，用得上，但用的时候你不会想这么细。',
+    '他说，你们现在做的题，是把地基打深一点。房子盖起来看不见地基，可它在那儿。',
+    '教室里的暖气很足，靠窗那排位子最热。有人把外套搭在椅背上，有人趴在桌上睡着，投影的光在他背上晃。',
+    '一月十号前后，我开始抢回家的票。手机上的抢票软件一直开着，加速包买了一档。',
+    '同宿舍的人都在算日子，谁的票是哪天的，谁要留到年前最后一天。',
+    '有人问我，你回去还回来吗。我说回来。',
+    '现在想想，那时候说“回来”，心里是虚的。',
+    '票抢到的那天，我在宿舍楼下站了一会儿，风很冷，天很蓝。',
+    '快回家了，我却有点舍不得这间教室。'
+  ],
+  reflection:
+    '集合和多线程是我学编程时撞上的第一堵墙。后来我知道，这堵墙很多人一辈子都在爬。它难的地方不在语法，在于你要换一种想法：机器是同时做很多事的，而人习惯一件一件来。教员用筷子在桌上摆的那两个格子，我到现在都记得。',
+  note: '课程进度与在食堂想问题的状态来自回忆录；老赵、教员的点拨与雪天细节为文学性重构。'
+};

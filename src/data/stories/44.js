@@ -1,0 +1,62 @@
+export default {
+  id: 44,
+  title: '博世的第一天',
+  period: '2019 年 5 月',
+  date: '2019-05-13',
+  chapter: 6,
+  category: 'career',
+  keywords: ['外派', '工牌', '门禁', '食堂', '班车'],
+  summary:
+    '外派的第一天，我在门口办了张浅蓝色的访客卡。园区很大，食堂很干净，班车停在门口。也是在那一天，我第一次看清“外包”两个字的形状。',
+  cover: {
+    src: 'images/stories/44.webp',
+    alt: '清晨的厂区门口，一个年轻人挂着工牌走过闸机，身后是上班的人流和草坪',
+    description:
+      '2019 年 5 月的一个早晨：厂区门口排着刷卡进门的上班人流，一个清瘦的年轻人脖子上挂着浅色工牌，刚过闸机，身后是修剪过的草坪、低矮的围墙和停着班车的路面。',
+    prompt:
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese industrial park life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. Early morning at the gate of a German automotive plant in Suzhou, May 2019: a thin young Chinese man with short hair and thin-rimmed glasses, dark jacket, wearing a light blue visitor badge on a lanyard, just stepping through a turnstile, morning crowd of employees in muted clothes behind him, trimmed lawn, low perimeter wall, coaches parked along the road, cool early light, figures small and mostly seen from behind, faces gentle and softly detailed, quiet and restrained."
+  },
+  body: [
+    '五月十三号，我第一天去博世。',
+    '前一天，臻和的对接人发消息给我：早上八点半到，门口找前台，说找谁。我把它抄进了手机备忘录。',
+    '那天我五点多就醒了。天刚亮，窗外有人在扫地，竹扫帚擦着水泥地，一下一下。',
+    '我住的地方离园区远，要转两趟公交。算好了时间，还是提前一个小时出门。怕迟到这件事，我从小怕到大。',
+    '下车先看见的是一排树，然后才是厂区的围墙。围墙不高，里面是草坪。',
+    '门口有闸机，有保安。我报了名字，保安在平板上划了一下，说，去那边办证。',
+    '办证的小房间里，一个姑娘让我出示身份证，拍了照，打出一张卡。',
+    '卡是浅蓝色的，塑封的，上面是我的照片，还有两个字：访客。',
+    '她说，今天先用这个，正式的过几天给你。',
+    '我把卡挂在脖子上，绳带有点勒。刷卡的时候，闸机“滴”了一声，绿灯亮了。',
+    '进了园区才知道里面有多大。楼和楼之间隔着草坪，草坪上立着几棵修剪过的树。',
+    '路上的人都走得慢。有人端着咖啡，有人在路边站着说话。没有人跑。',
+    '对接人在楼下等我。他带我上三楼，一路跟人打招呼，说你好，说早。',
+    '进了办公区，他压低声音说，这里的节奏跟外面不一样，你别急。',
+    '工位在靠窗一排，隔板是灰的。桌上一台笔记本、一个显示器、一部电话。',
+    '他给我开了系统账号，说，先看文档。走的时候回头说了一句：有事找我，别自己扛。',
+    '我坐下，把笔记本打开。屏幕亮起来，桌角贴着一张便签，是上一个人留下的，写着几个英文缩写。',
+    '一上午我都在看文档。中间有人过来，自我介绍，说以后一起做事，伸出手。',
+    '我赶紧站起来。他笑，说，坐着握就行。',
+    '中午吃饭，食堂在另一栋楼。刷卡进门，餐盘是不锈钢的，菜是自选。',
+    '我跟着排队，前面的人拿了饭，又拿一盒酸奶，一个水果。我也拿了。',
+    '菜价比外面便宜不少。味道说不上多好，就是干净。角落里有个汤桶，有人拿碗自己盛。',
+    '我找了个靠边的位置坐下。周围的人说着听不懂的德语词，夹着中文，语速都很快。',
+    '下午我在文档里翻来翻去，把系统的模块名抄在笔记本上。抄到一半，发现抄错一行，划掉重抄。',
+    '五点半，走廊里有人陆续起身。有人拎包，有人去茶水间洗杯子。',
+    '园区门口停着几辆大巴。同事说那是班车，线路很多，覆盖大半个苏州。',
+    '他问我坐哪条线。我说我坐公交。他说，班车你也能坐，要去登记一下。',
+    '第二天我才看清一些不一样。',
+    '正式员工的工牌是白的，我的是浅蓝的访客牌。走廊里有人抬眼看一下牌子，就知道你是哪边的。',
+    '正式的卡能刷开所有的门，我的只能刷几道。食堂里有几个窗口，我的卡刷不了。',
+    '月底发东西，节假日发礼盒，团建出去玩，通知都发在内部的群里。我在的那个群，看不到。',
+    '有一次发节礼，同事把一盒点心放我桌上，说，拿着。我说不用。他说，拿着吧，多。',
+    '我拿了。盒子挺沉，回家的路上我一直提着，没有打开。',
+    '这些事没有人明说，也没有人故意为难。规矩就摆在那儿，像走廊尽头那扇我刷不开的门。',
+    '可那几天我心里还是高兴的。系统里有我的账号，桌上有我的显示器，班上有我的工位。',
+    '晚上回去，我把那张浅蓝色的卡放在桌上，看了两眼。卡片边上有一道压痕，是塑封时留下的。',
+    '我给父亲打电话，说上班了，是家德国企业。',
+    '他说，好，好好干。',
+    '他没问工资，也没问是不是正式的。那时候我自己也没往那上面想。'
+  ],
+  reflection:
+    '后来我在那里待了三年多，从浅蓝的访客牌换到蓝色牌，再换到白色的员工牌。第一天刷卡那声“滴”，我记了很久。它不响，也不隆重，只是一个系统认了你。可对当时的我来说，一个系统认了我，就等于有了一个每天都可以去的地方。'
+};

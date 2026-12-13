@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yuxinrun.github.io/the-life-i-walked-through/sitemap.xml

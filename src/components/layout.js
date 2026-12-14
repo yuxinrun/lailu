@@ -20,7 +20,7 @@ export const header = (routePath = '/') => `
   <header class="site-header" data-header>
     <div class="site-header__inner">
       <a class="brand" href="#/" aria-label="${site.title} · 回到首页">
-        <span class="brand__mark">${icon('route')}</span>
+        <span class="brand__mark"><img src="${asset('logo.svg')}" alt="" aria-hidden="true" /></span>
         <span class="brand__text">
           <strong>${site.title}</strong>
           <small>${site.english}</small>
@@ -57,7 +57,7 @@ export const footer = () => `
   <footer class="site-footer">
     <div class="site-footer__inner">
       <div class="site-footer__brand">
-        <span class="site-footer__mark">${icon('bird')}</span>
+        <span class="site-footer__mark"><img src="${asset('logo.svg')}" alt="" aria-hidden="true" /></span>
         <div>
           <strong>${site.title}</strong>
           <p>${site.english} · ${site.author} 著</p>

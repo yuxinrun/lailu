@@ -1,7 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="走过来的人生">
-  <rect width="64" height="64" rx="14" fill="#F6F1E6"/>
-  <path d="M10 44c8-2 12-7 15-14 2-5 4-8 7-8s5 3 6 8c2 7 5 12 8 14" fill="none" stroke="#9C4E33" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="32" cy="14" r="2.6" fill="#3F5A63"/>
-  <path d="M15 50h34" stroke="#56504A" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M25 27l4 3 6-7" fill="none" stroke="#8A6E4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="180" fill="#6e6152"/>
+  <path d="M987.428571 233.033143l-143.835428-141.165714h-297.106286V0h-130.742857v91.867429h-238.811429v275.748571h666.697143L987.428571 233.033143zM415.744 1024h130.742857v-275.748571h-130.742857V1024zM36.571429 561.225143l143.835428 134.582857h666.770286v-275.675429H180.406857L36.571429 561.225143z m763.794285-93.842286v181.174857H196.022857l-97.133714-87.332571L196.022857 467.382857h604.342857z" fill="#FFFFFF"/>
 </svg>

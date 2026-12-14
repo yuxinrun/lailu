@@ -395,9 +395,10 @@ ol {
   transform: rotate(-8deg) scale(1.04);
 }
 
-.brand__mark .icon {
-  width: 24px;
-  height: 24px;
+.brand__mark img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
 }
 
 .brand__text {
@@ -588,9 +589,10 @@ ol {
   color: var(--yellow);
 }
 
-.site-footer__mark .icon {
-  width: 27px;
-  height: 27px;
+.site-footer__mark img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
 }
 
 .site-footer__brand strong {

@@ -2,7 +2,7 @@ export default {
   id: 28,
   title: '合校那年',
   period: '三年级那年',
-  date: '2002-09-20',
+  date: '2003-09-20',
   chapter: 2,
   category: 'school',
   keywords: ['合校', '金庄小学', '戴洼小学', '搬课桌', '旧院子'],
@@ -12,9 +12,9 @@ export default {
     src: 'images/stories/28.webp',
     alt: '秋天的土路上，一辆板车装着木课桌，父子一前一后推着，远处是两排空了的红砖教室',
     description:
-      '2002 年秋天的苏北：土路上板车装着四五张旧木课桌，桌腿朝上，父亲在前头拉，男孩在后头扶着；路两边是快熟的稻田，远处两排红砖平房的门开着，院子里长了草。',
+      '2003 年秋天的苏北：土路上板车装着四五张旧木课桌，桌腿朝上，父亲在前头拉，男孩在后头扶着；路两边是快熟的稻田，远处两排红砖平房的门开着，院子里长了草。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2002 in northern Jiangsu: a wooden handcart loaded with several old school desks stacked upside down on a dirt lane between ripening rice fields, a lean Chinese man in a dark worn jacket pulling the shafts, a round-faced boy with a flat crop haircut walking behind holding the load, two rows of red-brick village classrooms in the distance with doors standing open and grass growing in the empty yard, dusty golden afternoon light, long shadows, faces gentle and softly detailed, quiet and slightly wistful."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2003 in northern Jiangsu: a wooden handcart loaded with several old school desks stacked upside down on a dirt lane between ripening rice fields, a lean Chinese man in a dark worn jacket pulling the shafts, a round-faced boy with a flat crop haircut walking behind holding the load, two rows of red-brick village classrooms in the distance with doors standing open and grass growing in the empty yard, dusty golden afternoon light, long shadows, faces gentle and softly detailed, quiet and slightly wistful."
   },
   body: [
     '暑假里，村里的大喇叭喊过几回，说要合校。',
@@ -64,5 +64,5 @@ export default {
   ],
   reflection:
     '合校在大人那里是一件事：老师怎么分，桌椅怎么凑，路远的孩子中午在哪吃。在孩子那里，是原来的院子忽然空了，黑板上的字再没人擦。我后来换过很多地方，每换一次，都有一处旧地方空下来。人就是这样，一边走，一边留下空房子。',
-  note: '合校与“三年级”这一节点依作者本次补充的回忆；与《转学戴洼》中三年级转学的年份表述略有出入。板车搬课桌、操场晒粮等细节为文学性重构。'
+  note: '合校与“三年级”这一节点依作者本次补充的回忆；转学戴洼同为 2003 年秋。板车搬课桌、操场晒粮等细节为文学性重构。'
 };

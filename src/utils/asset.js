@@ -5,6 +5,6 @@ export const asset = (path = '') => {
 };
 
 export const absoluteUrl = (path = '') => {
-  const base = 'https://www.yuxin.run/the-life-i-walked-through/';
+  const base = 'https://www.yuxin.run/lailu/';
   return `${base}${String(path).replace(/^\/+/, '')}`;
 };

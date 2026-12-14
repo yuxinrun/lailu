@@ -420,6 +420,13 @@ ol {
   text-transform: uppercase;
 }
 
+.brand__text .brand__subtitle {
+  margin-top: 0.15rem;
+  font-family: var(--font-serif);
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
@@ -607,6 +614,11 @@ ol {
   font-size: 0.88rem;
 }
 
+.site-footer__subtitle {
+  font-family: var(--font-serif);
+  letter-spacing: 0.06em;
+}
+
 .site-footer__links {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -732,18 +744,82 @@ ol {
   }
 }
 
-.hero__title {
-  font-size: clamp(2.7rem, 5.6vw, 4.4rem);
-  line-height: 1.16;
-  letter-spacing: 0.01em;
-}
-
 .hero__name {
   position: relative;
   display: inline-block;
   color: var(--brown-deep);
   background-image: linear-gradient(transparent 64%, rgba(243, 217, 155, 0.85) 64%, rgba(243, 217, 155, 0.85) 90%, transparent 90%);
   background-repeat: no-repeat;
+}
+
+/* 首页品牌层级：书名 → 英文 → 中文副标题 → 英文副标题 → 品牌说明 */
+
+.hero__brand > * {
+  animation: rise 0.8s var(--ease) both;
+}
+
+.hero__brand > *:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.hero__brand > *:nth-child(3) {
+  animation-delay: 0.16s;
+}
+
+.hero__brand > *:nth-child(4) {
+  animation-delay: 0.22s;
+}
+
+.hero__brand > *:nth-child(5) {
+  animation-delay: 0.28s;
+}
+
+.hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(3.4rem, 7.2vw, 5.6rem);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: 0.14em;
+  color: var(--ink);
+}
+
+.hero__brand-en {
+  margin-top: 0.65rem;
+  color: var(--brown-deep);
+  font-family: var(--font-serif);
+  font-size: clamp(0.9rem, 1.5vw, 1.15rem);
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  line-height: 1.5;
+}
+
+.hero__brand-en--sub {
+  margin-top: 0.3rem;
+  color: var(--ink-soft);
+  font-size: clamp(0.66rem, 1vw, 0.78rem);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  opacity: 0.85;
+}
+
+.hero__subtitle--brand {
+  margin-top: 1.5rem;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+}
+
+.hero__slogan {
+  max-width: 32rem;
+  margin-top: 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line-strong);
+  color: var(--ink-soft);
+  font-size: clamp(0.9rem, 1.1vw, 0.98rem);
+  line-height: 1.9;
 }
 
 .hero__subtitle {
@@ -3749,8 +3825,26 @@ ol {
 }
 
 .about-hero__text h1 {
-  font-size: clamp(2.5rem, 4.8vw, 3.8rem);
-  line-height: 1.28;
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 5.2vw, 4.2rem);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.24;
+}
+
+.about-hero__en {
+  color: var(--brown-deep);
+  font-size: clamp(0.82rem, 1.3vw, 1rem);
+  letter-spacing: 0.24em;
+}
+
+.about-hero__subtitle {
+  margin-top: 0.8rem;
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  letter-spacing: 0.08em;
+  line-height: 1.7;
 }
 
 .about-hero__lead {
@@ -4872,7 +4966,20 @@ ol {
   }
 
   .hero__title {
-    font-size: clamp(2.25rem, 9.5vw, 3rem);
+    font-size: clamp(2.8rem, 12vw, 4rem);
+    letter-spacing: 0.1em;
+  }
+
+  .hero__brand-en {
+    letter-spacing: 0.18em;
+  }
+
+  .hero__brand-en--sub {
+    letter-spacing: 0.12em;
+  }
+
+  .hero__subtitle--brand {
+    font-size: clamp(1.05rem, 4.4vw, 1.3rem);
   }
 
   .hero__actions .button {

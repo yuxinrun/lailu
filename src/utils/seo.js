@@ -1,4 +1,4 @@
-import { site } from '../data/site.js';
+import { siteBrand, site } from '../data/site.js';
 
 const setMeta = (selector, attribute, value) => {
   let element = document.head.querySelector(selector);
@@ -22,7 +22,7 @@ const setLink = (rel, href) => {
 };
 
 export const updateSEO = ({ title, description, path = '/', image = 'images/hero/hero.webp', type = 'website', jsonLd = null }) => {
-  const fullTitle = title ? `${title} · ${site.title}` : `${site.title} · ${site.english}`;
+  const fullTitle = title ? `${title} | ${site.title}` : `${siteBrand.name} | ${siteBrand.subtitle}`;
   const fullDescription = description || site.description;
   const canonical = `${site.baseUrl}/#${path}`;
   const imageUrl = image.startsWith('http') ? image : `${site.baseUrl}/${image.replace(/^\/+/, '')}`;

@@ -2,7 +2,7 @@ export default {
   id: 65,
   title: '潘家园的课堂',
   period: '2018 年 11 月',
-  date: '2018-11-05',
+  date: '2018-11-20',
   chapter: 5,
   category: 'code',
   keywords: ['潘家园', '培训机构', '班主任', '教员', '晚自习'],

@@ -1,8 +1,8 @@
 export default {
   id: 64,
   title: '农光东里',
-  period: '2018 年 10 月',
-  date: '2018-10-10',
+  period: '2018 年 11 月',
+  date: '2018-11-15',
   chapter: 5,
   category: 'code',
   keywords: ['农光东里', '宿舍', '上下铺', '暖气', '煎饼'],

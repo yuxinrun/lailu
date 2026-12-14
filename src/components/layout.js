@@ -24,6 +24,7 @@ export const header = (routePath = '/') => `
         <span class="brand__text">
           <strong>${site.title}</strong>
           <small>${site.english}</small>
+          <small class="brand__subtitle">${site.brand.subtitle}</small>
         </span>
       </a>
 
@@ -61,6 +62,7 @@ export const footer = () => `
         <div>
           <strong>${site.title}</strong>
           <p>${site.english} · ${site.author} 著</p>
+          <p class="site-footer__subtitle">${site.brand.subtitle}</p>
         </div>
       </div>
 

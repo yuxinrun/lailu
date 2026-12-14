@@ -41,7 +41,7 @@ const profile = (person, index) => {
 
 export const charactersPage = {
   title: '人物志',
-  description: '认识《走过来的人生》里的父亲、母亲、大奶奶、妻子、女儿、领导与师傅，以及那些在作者生命里留下过一笔的人。',
+  description: `认识《${site.title}》里的父亲、母亲、大奶奶、妻子、女儿、领导与师傅，以及那些在作者生命里留下过一笔的人。`,
   render: () => `
     <div class="page page--characters">
       <section class="characters-hero">

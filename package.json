@@ -1,9 +1,9 @@
 {
-  "name": "the-life-i-walked-through",
+  "name": "lailu",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "《走过来的人生》The Life I Walked Through — 于鑫个人传记，60 篇文学化回忆",
+  "description": "来路 THE ROAD BEHIND — 于鑫个人传记，故乡之外，岁月之间",
   "scripts": {
     "dev": "vite",
     "build": "node scripts/generate-sitemap.mjs && vite build",

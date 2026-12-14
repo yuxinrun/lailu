@@ -1,7 +1,7 @@
 import { chapters } from '../data/chapters.js';
 import { friends } from '../data/characters.js';
 import { categories } from '../data/categories.js';
-import { site } from '../data/site.js';
+import { siteBrand, site } from '../data/site.js';
 import { stories, getStoryOfDay, storyMap } from '../data/stories/index.js';
 import { miniStoryCard, storyCard } from '../components/story-card.js';
 import { asset } from '../utils/asset.js';
@@ -13,8 +13,13 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>${site.author} 著 · ${site.partsLabel} ${site.storyCount} 篇 · ${site.span}</p>
-      <h1 class="hero__title">走过来的人生<br /><span class="hero__name">The Life I Walked Through</span></h1>
-      <p class="hero__subtitle">一个普通农村家庭的孩子，如何在家庭托举、个人摸索、职业转型、婚姻与育儿中，一步步走到今天。</p>
+      <div class="hero__brand">
+        <h1 class="hero__title">${siteBrand.name}</h1>
+        <p class="hero__brand-en">${siteBrand.englishName}</p>
+        <p class="hero__subtitle hero__subtitle--brand">${siteBrand.subtitle}</p>
+        <p class="hero__brand-en hero__brand-en--sub">${siteBrand.englishSubtitle}</p>
+        <p class="hero__slogan">${siteBrand.slogan}</p>
+      </div>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 从第 1 篇读起</a>
         <button class="button button--ghost" type="button" data-random-story>${icon('shuffle')} 随手翻一篇</button>

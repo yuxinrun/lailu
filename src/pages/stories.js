@@ -74,7 +74,7 @@ const renderResults = (state) => {
 
 export const storiesPage = {
   title: '全部篇章',
-  description: `《走过来的人生》全书 ${site.storyCount} 篇回忆，可按关键词、分类、部与阅读状态筛选，也可以查看你的收藏。`,
+  description: `《${site.title}》全书 ${site.storyCount} 篇回忆，可按关键词、分类、部与阅读状态筛选，也可以查看你的收藏。`,
   render: (route) => {
     const state = normalizeState(route.query);
     const { countHTML, gridHTML } = renderResults(state);

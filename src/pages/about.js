@@ -1,5 +1,5 @@
 import { chapters } from '../data/chapters.js';
-import { site } from '../data/site.js';
+import { siteBrand, site } from '../data/site.js';
 import { getStoriesByChapter } from '../data/stories/index.js';
 import { asset } from '../utils/asset.js';
 import { escapeHTML } from '../utils/dom.js';
@@ -101,7 +101,8 @@ export const aboutPage = {
         <div class="page-shell about-hero__inner">
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于本书</p>
-            <h1>走过来的人生<br /><span class="about-hero__en">The Life I Walked Through</span></h1>
+            <h1>${siteBrand.name}<br /><span class="about-hero__en">${siteBrand.englishName}</span></h1>
+            <p class="about-hero__subtitle">${siteBrand.subtitle} · ${siteBrand.englishSubtitle}</p>
             <p class="about-hero__lead">这是一本普通人的传记。写它不是为了证明什么，只是想在还记得的时候，把来路记下来。</p>
             <div class="about-hero__meta">
               <span>${icon('user')} 于鑫 著</span>

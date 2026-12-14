@@ -2,7 +2,7 @@ export default {
   id: 30,
   title: '外婆家的两年',
   period: '三、四年级',
-  date: '2002-10-20',
+  date: '2003-10-20',
   chapter: 2,
   category: 'family',
   keywords: ['外婆', '灶台', '腌菜', '走读', '聚少离多'],

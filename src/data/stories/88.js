@@ -17,7 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban hospital life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hospital maternity ward corridor late at night in July 2020: cold white ceiling lights, pale green walls, a row of plastic chairs, a thin young Chinese man with glasses in a short-sleeve shirt sitting at the edge of a chair then standing, a paper cup and a phone in his hand, a distant door with a dim red lamp, dark window at the far end, empty, tense, restrained, faces gentle and softly detailed."
   },
   body: [
-    '七月九号凌晨，她把我推醒，说肚子疼，一阵一阵的。',
+    '七月十号凌晨，她把我推醒，说肚子疼，一阵一阵的。',
     '我们早就把待产包放在门口。她穿鞋的时候弯不下腰，我蹲下去给她系。',
     '到医院是四点。天还没亮，急诊的灯白得刺眼。',
     '量体温，登记，做核酸。疫情期间，陪护只能一个人，还要办陪护证。',

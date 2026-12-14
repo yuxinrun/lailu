@@ -2,19 +2,19 @@ export default {
   id: 29,
   title: '转学戴洼',
   period: '三年级那年',
-  date: '2002-10-15',
+  date: '2003-10-15',
   chapter: 2,
   category: 'school',
   keywords: ['转学', '戴洼小学', '外婆', '梧桐', '走读'],
   summary:
-    '三年级开学，我从金庄小学转到外婆家庄上的戴洼小学。路近了，人换了，一棵大梧桐替掉了金庄的水泥操场。',
+    '三年级开学，我从金庄小学转到外婆家庄上的戴洼小学。路近了，人换了，一棵大梧桐替掉了金庄的泥操场，还有操场边那张水泥乒乓球台。',
   cover: {
     src: 'images/stories/29.webp',
     alt: '秋天的小学校门口，一个背书包的男孩往里走，门内一棵大梧桐落叶铺地',
     description:
-      '2002 年秋天的戴洼小学：两排平房围着一块空地，一棵高大的梧桐树叶子半黄，落叶铺在泥地上，男孩背着布书包从校门走进去，远处教室后墙贴着红纸奖状。',
+      '2003 年秋天的戴洼小学：两排平房围着一块空地，一棵高大的梧桐树叶子半黄，落叶铺在泥地上，男孩背着布书包从校门走进去，远处教室后墙贴着红纸奖状。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2002 at a small village primary school in northern Jiangsu: two rows of low brick classrooms facing a dirt yard, one tall plane tree with half-yellow leaves dropping onto the ground, a boy with a cloth schoolbag seen from behind walking in through the open gate, red paper award notices on the classroom wall, harvested rice fields beyond the wall, thin morning light, faces gentle and softly detailed, quiet and slightly wistful."
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2003 at a small village primary school in northern Jiangsu: two rows of low brick classrooms facing a dirt yard, one tall plane tree with half-yellow leaves dropping onto the ground, a boy with a cloth schoolbag seen from behind walking in through the open gate, red paper award notices on the classroom wall, harvested rice fields beyond the wall, thin morning light, faces gentle and softly detailed, quiet and slightly wistful."
   },
   body: [
     '二年级念完的那个暑假，母亲说，开学你去戴洼念。',

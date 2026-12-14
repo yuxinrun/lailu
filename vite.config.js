@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite';
 
-// GitHub Pages 项目站点地址：https://zideer.github.io/the-life-i-walked-through/
+// GitHub Pages 项目站点地址：https://yuxinrun.github.io/lailu/
 export default defineConfig({
-  base: '/the-life-i-walked-through/',
+  base: '/lailu/',
   server: {
     port: 5174,
     open: false

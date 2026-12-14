@@ -159,7 +159,7 @@ A half-body portrait of a Chinese grandmother in her late fifties, gray-streaked
 \`\`\`
 `;
 
-let body = `# 《走过来的人生》AI 插画提示词包
+let body = `# 《来路》AI 插画提示词包
 
 > 说明：当前站点使用的是原创纸刻风矢量静物插画（占位版本）。Qoder 图像生成接口返回 403（账户额度/套餐限制），暂时无法生成真实 AI 位图。本文件保存了全部替换用提示词，额度恢复后按此清单生成，即可逐张替换。
 

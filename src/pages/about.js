@@ -294,16 +294,6 @@ export const aboutPage = {
             </div>
           </div>
         </section>
-
-        <aside class="about-footer-card">
-          <span class="about-footer-card__mark">${icon('bird')}</span>
-          <div>
-            <h2>${site.title}</h2>
-            <p>${site.english} · ${site.author} 著 · ${site.span}</p>
-            <p class="about-footer-card__small">本书为文学化个人传记。部分场景、对话与心理描写为依据作者回忆的文学性重构。若书中人物读到与自己的记忆有所不同，请以当事人的记忆为准。</p>
-            <span>© ${site.copyrightYear} ${site.author} · ${site.storyCount} 篇 · ${site.partsLabel}</span>
-          </div>
-        </aside>
       </div>
     </div>
   `

@@ -17,7 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Deep inside an e-commerce warehouse at 2 a.m. on 11 November 2017, the Singles Day sale: tall steel racks fading into darkness, a young worker in a gray-blue vest raising a handheld scanner toward a shelf label, a thin red beam and pale blue screen glow on his face, a conveyor line in the distance piled with cardboard boxes above its guard rails, ceiling lamps in long rows, cold air and dust, other workers small in the background, faces gentle and softly detailed, exhausted but alert."
   },
   body: [
-    '十一月十号，仓库门口挂起了横幅，红底白字。风一吹，横幅鼓起来，又贴回去。',
+    '十一月十号，仓库门口挂起横幅，红底白字。风一吹，鼓起来，又贴回去。',
     '食堂的菜也变了。中午加一个鸡腿，晚上有红烧肉。组长说，吃饱，今晚是硬仗。',
     '我们退货组被拆开，四个人分到四个区。我去 B 区，跟着一个老员工拣货。',
     '老员工三十多岁，在这里干了三年。他给我一把扫码枪，一个腰包，一只手套，说，跟着单子走，别跟着人走。',
@@ -43,7 +43,7 @@ export default {
     '我跟着走了两趟，发现它是对的：我抄近路省下的那一段，回头还得补一趟。',
     '凌晨两点，人开始困。有人靠在货架上闭眼，十秒钟，睁开，接着干。',
     '食堂送来夜宵，包子和豆浆。包子是凉的，豆浆还是热的。',
-    '我蹲在通道边上吃。老员工在旁边，一边吃一边骂，说明年不干了，这个月干完就走。吃完他把纸袋一揉，扔进桶里，站起来说，走吧。',
+    '我蹲在通道边上吃。老员工在旁边，一边吃一边骂，说明年不干了，这个月干完就走。吃完，他把纸袋一揉，扔进桶里，站起来说，走吧。',
     '三点，系统卡了一次。屏幕全白，过了半分钟才回来。有人鼓掌，有人骂。',
     '那半分钟，整个仓库安静了一下。传送带还在转，叉车还在响，可所有人手里的活都停了。',
     '我站在那里，忽然觉得这套系统是有重量的：它停一下，几千个人就跟着停一下。',

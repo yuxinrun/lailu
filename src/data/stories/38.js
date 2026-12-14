@@ -17,7 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese city high school life 2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Dusk at a key high school track in Huai'an, 2009: a class of students in loose blue-and-white uniforms running in formation on a red cinder track, one thin boy trailing at the back of the line, long shadows, floodlight poles, the teaching building with lit windows in the background, dry grass at the track edge, faces gentle and softly detailed, restrained and slightly melancholy."
   },
   body: [
-    '中考出分那天，我在小吃部帮忙。分数是班主任打电话告诉母亲的，母亲听完，把手里的一摞碗放下，说，够了。',
+    '中考出分那天，我在小吃部帮忙。分数是班主任打电话告诉母亲的。听完，她把手里的一摞碗放下，说，够了。',
     '够什么，够清江中学的线。',
     '清江中学在淮安排名第二。在这之前，我只知道它门口有一对石狮子，放学的时候，接孩子的车能排一条街。',
     '八月底，录取通知书寄到杨口。信封是牛皮纸的，里面一张通知，一张缴费单。',
@@ -34,7 +34,7 @@ export default {
     '课讲得快。数学老师一节课能讲完一节半的内容，黑板擦了又写，写了又擦。',
     '我坐在中间偏后的位置。有一回低头捡笔，再抬头，黑板已经换了一整版。',
     '第一次月考，年级九百多人，我排四百多名。',
-    '成绩贴在走廊的玻璃橱窗里，一张大表。下课的时候，橱窗前挤得水泄不通。',
+    '成绩贴在走廊的玻璃橱窗里，一张大表。一下课，橱窗前挤满了人。',
     '我挤进去，从下往上找。找到自己的名字，站了一会儿，又挤出来。',
     '四百多名，班里中等偏下。',
     '那之后，排名榜成了一件大事。每次考完，一个星期之内出成绩，橱窗前就围一圈人。',

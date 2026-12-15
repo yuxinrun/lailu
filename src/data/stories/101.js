@@ -10,11 +10,11 @@ export default {
     '二〇二一年夏天，妈妈骑车去上夜班，在雨里被后面的电瓶车撞倒，后背骨折。撞她的人没有停。后来她辞了工，在家养背，血糖一点一点高起来。',
   cover: {
     src: 'images/stories/101.webp',
-    alt: '雨天路边倒着一辆自行车，饭盒散在积水里，一个撑伞的人蹲下查看',
+    alt: '雨天路边，穿深蓝雨衣的妈妈独自仰面躺在积水里，旁边是倒下的自行车和洒出的米饭，远处骑车人离开',
     description:
-      '2021 年夏天的一场大雨：积水的路边，一辆女式自行车横倒着，车筐瘪了，布袋和饭盒摔在雨里，米饭泡在浅水里；一个撑伞的路人蹲着，远处一个骑电瓶车的背影正在离开，路面反着灰白的天光。',
+      '2021 年夏天的一场大雨：积水的马路上，穿深蓝雨衣、扎着低马尾的中年妈妈独自仰面躺在地上，旁边没有人；女式自行车横倒在她身侧，车筐变形，布袋和敞开的饭盒摔在一旁，米饭泡在浅水里；远处几个穿深色雨衣的人骑车离开，路面反着灰白的天光，落着几片湿叶。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Heavy summer rain on an urban road in Kunshan, 2021: a women's bicycle fallen sideways in shallow flood water, a bent basket, a cloth bag and an open lunch box with rice spilling into the water, a person holding an umbrella crouching to help, a figure in a dark raincoat riding an electric scooter away in the blurred distance, grey-white sky reflected on the wet asphalt, roadside plane trees, faces gentle and softly detailed, somber and restrained."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft overcast light, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark. Heavy summer rain on an urban road in Kunshan, 2021: a middle-aged Chinese mother around fifty with a weathered gentle face and wet hair in a low ponytail, wearing a dark navy blue raincoat over dark trousers, lies alone on her back on the flooded wet asphalt after being knocked down, eyes half open, rain streaming down her face, one hand resting on the wet ground, unable to get up; her women's bicycle has fallen beside her with its frame across her lower legs, front basket bent, a cloth bag and an open lunch box with white rice spilled into the shallow water next to her; completely alone with nobody beside her, no helper, no umbrella; far away in the blurred distance a figure in a dark raincoat rides an electric scooter away down the wet road; rain streaks, grey-white sky reflected on wet asphalt, roadside plane trees and low buildings, somber and restrained, no blood."
   },
   body: [
     '二〇二一年七月，那场雨下了三天。',

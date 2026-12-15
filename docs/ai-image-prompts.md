@@ -835,11 +835,11 @@ Warm watercolor and gouache illustration with fine pencil linework, Chinese indu
 ### 70｜父亲的一万块钱（2018 年秋）
 
 - 文件：`story-70.png` → `public/images/stories/70.webp`
-- 画面：2018 年秋昆山一间出租屋：深红色旧衣柜的门开着，父亲背对镜头伸手进去，母亲系着围裙站在门边，折叠桌上摊着一沓钱和几碗菜，二十四岁的年轻人穿着黑色卫衣站在桌旁，灯泡昏黄，墙上挂着工牌和厂服。
-- ALT：昆山出租屋里，父亲从旧衣柜里取钱，母亲站在门边，二十四岁的年轻人站在折叠桌旁
+- 画面：2018 年秋昆山一间很小的出租屋：白灰斑驳的墙，屋里只有一张床、一个白色两门旧衣柜、一张木桌和两把凳子；父亲背对镜头伸手进白色衣柜里翻找，母亲扎着马尾系着围裙，端着一碗饭站在桌边；二十四岁的儿子戴细框眼镜、穿黑色卫衣，坐在凳子上；桌上四碗菜和一小沓钱，头顶灯泡昏黄，小窗外是傍晚的民房，屋里没有电视。
+- ALT：昆山狭小的出租屋里，父亲从白色旧衣柜里取钱，母亲系着围裙站在桌边，二十四岁戴眼镜的年轻人穿着黑卫衣坐在木桌旁
 
 ```
-Warm watercolor and gouache illustration with fine pencil linework, Chinese factory-town rental life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small rented single-story room in a Kunshan factory village in autumn 2018: a middle-aged father with a high receding hairline and bald temples in a dark jacket reaching deep inside an old dark-red wooden wardrobe, his back partly to us; a mother with a ponytail in an apron standing by the doorway holding a cloth; a slim 24-year-old son in a plain black hoodie standing beside a small folding table with four home-cooked dishes and a stack of banknotes; a dim warm bulb, a cloth curtain dividing the room, a blue work badge and factory uniforms hanging on the wall, a rice cooker in the corner, humble but tidy, faces gentle and softly detailed, quiet and restrained.
+Warm watercolor and gouache illustration with fine pencil linework, Chinese factory-town rental life 2010s nostalgic Chinese picture-book memoir style, soft golden evening light, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A very small cramped rented single-story room behind village houses near a factory in Kunshan, autumn 2018: bare whitewashed walls and concrete floor, the room contains only a simple wooden bed with an old woven mat and folded quilt in the corner, a white-painted wooden two-door wardrobe, clearly white, a small plain wooden table and two wooden stools, nothing else, no television, no sideboard, no shelves, no plants; a middle-aged father with a high receding hairline and bald temples in a dark jacket stands at the open white wardrobe reaching inside toward a white plastic bag; a mother with a low ponytail in a plain apron stands beside the table holding a bowl and a dishcloth; a slim 24-year-old son with short hair and thin-framed glasses in a plain black hoodie sits on one stool at the small table laid with four home-cooked dishes, stir-fried luffa with egg, braised fish, salted duck eggs and peanuts, with a neat stack of banknotes beside the dishes; one dim warm bare bulb overhead, dusk light from a small window, cramped and humble, quiet and restrained, faces gentle and softly detailed.
 ```
 
 ### 71｜第一次到北京（2018 年 10 月）
@@ -1145,11 +1145,11 @@ Warm watercolor and gouache illustration with fine pencil linework, nostalgic Ch
 ### 101｜大雨那天（2021 年夏）
 
 - 文件：`story-101.png` → `public/images/stories/101.webp`
-- 画面：2021 年夏天的一场大雨：积水的路边，一辆女式自行车横倒着，车筐瘪了，布袋和饭盒摔在雨里，米饭泡在浅水里；一个撑伞的路人蹲着，远处一个骑电瓶车的背影正在离开，路面反着灰白的天光。
-- ALT：雨天路边倒着一辆自行车，饭盒散在积水里，一个撑伞的人蹲下查看
+- 画面：2021 年夏天的一场大雨：积水的马路上，穿深蓝雨衣、扎着低马尾的中年妈妈独自仰面躺在地上，旁边没有人；女式自行车横倒在她身侧，车筐变形，布袋和敞开的饭盒摔在一旁，米饭泡在浅水里；远处几个穿深色雨衣的人骑车离开，路面反着灰白的天光，落着几片湿叶。
+- ALT：雨天路边，穿深蓝雨衣的妈妈独自仰面躺在积水里，旁边是倒下的自行车和洒出的米饭，远处骑车人离开
 
 ```
-Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Heavy summer rain on an urban road in Kunshan, 2021: a women's bicycle fallen sideways in shallow flood water, a bent basket, a cloth bag and an open lunch box with rice spilling into the water, a person holding an umbrella crouching to help, a figure in a dark raincoat riding an electric scooter away in the blurred distance, grey-white sky reflected on the wet asphalt, roadside plane trees, faces gentle and softly detailed, somber and restrained.
+Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft overcast light, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark. Heavy summer rain on an urban road in Kunshan, 2021: a middle-aged Chinese mother around fifty with a weathered gentle face and wet hair in a low ponytail, wearing a dark navy blue raincoat over dark trousers, lies alone on her back on the flooded wet asphalt after being knocked down, eyes half open, rain streaming down her face, one hand resting on the wet ground, unable to get up; her women's bicycle has fallen beside her with its frame across her lower legs, front basket bent, a cloth bag and an open lunch box with white rice spilled into the shallow water next to her; completely alone with nobody beside her, no helper, no umbrella; far away in the blurred distance a figure in a dark raincoat rides an electric scooter away down the wet road; rain streaks, grey-white sky reflected on wet asphalt, roadside plane trees and low buildings, somber and restrained, no blood.
 ```
 
 ### 102｜一条连廊（2022—2023）

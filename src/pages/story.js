@@ -4,6 +4,7 @@ import { site } from '../data/site.js';
 import { getAdjacentStories, getRelatedStories, getStoryById } from '../data/stories/index.js';
 import { storyCard, favoriteButton } from '../components/story-card.js';
 import { asset } from '../utils/asset.js';
+import { coverMarkup, storyImagePath } from '../utils/cover.js';
 import { escapeHTML, readingMinutes, clamp } from '../utils/dom.js';
 import { icon } from '../utils/icons.js';
 import { markRead, fontScaleLabel } from '../utils/storage.js';
@@ -92,7 +93,7 @@ export const storyPage = {
         <div class="story-layout page-shell">
           <div class="story-main">
             <figure class="story-cover">
-              <img src="${asset(story.cover.src)}" alt="${escapeHTML(story.cover.alt)}" width="1024" height="768" fetchpriority="high" />
+              ${coverMarkup(story, { loading: 'eager', fetchpriority: 'high' })}
               <figcaption>${escapeHTML(story.period || '')} · ${category.label} · 第 ${String(story.id).padStart(2, '0')} 篇</figcaption>
             </figure>
 
@@ -192,7 +193,7 @@ export const storyPage = {
       title: `第 ${story.id} 篇 · ${story.title}`,
       description: story.summary,
       path: `/stories/${story.id}`,
-      image: story.cover.src,
+      image: storyImagePath(story),
       type: 'article',
       jsonLd: storyJsonLd(story)
     };

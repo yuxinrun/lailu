@@ -1,4 +1,5 @@
 import { siteBrand, site } from '../data/site.js';
+import { storyImagePath } from './cover.js';
 
 const setMeta = (selector, attribute, value) => {
   let element = document.head.querySelector(selector);
@@ -67,5 +68,5 @@ export const storyJsonLd = (story) => ({
     name: site.title,
     numberOfPages: site.storyCount
   },
-  image: `${site.baseUrl}/${story.cover.src.replace(/^\/+/, '')}`
+  image: `${site.baseUrl}/${storyImagePath(story).replace(/^\/+/, '')}`
 });

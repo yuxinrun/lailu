@@ -43,8 +43,10 @@ for (const story of stories) {
   if (!Number.isInteger(story.chapter) || story.chapter < 1 || story.chapter > 7) errors.push('部编号无效');
   if (!categories.has(story.category)) errors.push('分类无效');
   if (!Array.isArray(story.keywords) || story.keywords.length < 3) errors.push('关键词少于 3 个');
-  if (!story.cover || !story.cover.src || !story.cover.alt || !story.cover.description || !story.cover.prompt)
-    errors.push('插画信息不完整');
+  if (!story.cover || !story.cover.alt || !story.cover.description || !story.cover.prompt)
+    errors.push('插画信息不完整（alt/description/prompt）');
+  if (story.cover && story.cover.src && !/^images\/stories\/\d{2,3}\.webp$/.test(story.cover.src))
+    errors.push('插画 src 格式应为 images/stories/NN.webp');
   if (!Array.isArray(story.body) || story.body.length < 8) errors.push('正文段落过少');
   if (!story.reflection) errors.push('缺少回望');
 
@@ -68,8 +70,8 @@ for (const story of stories) {
   );
 }
 
-if (stories.length !== 100) {
-  console.log(`\n共 ${stories.length} 篇（目标 100 篇）`);
+if (stories.length !== 108) {
+  console.log(`\n共 ${stories.length} 篇（目标 108 篇）`);
   hasWarning = true;
 }
 
@@ -84,7 +86,7 @@ for (const story of stories) {
 }
 
 const missingCovers = stories.filter((story) => !story.cover?.src).map((story) => story.id);
-if (missingCovers.length) console.log(`缺少封面字段：${missingCovers.join(', ')}`);
+if (missingCovers.length) console.log(`待补插图（现为占位渲染）：${missingCovers.join(', ')}`);
 
 console.log(`\n共 ${stories.length} 篇，${errorsSummary(stories)}`);
 process.exitCode = hasError ? 1 : 0;

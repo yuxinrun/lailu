@@ -179,7 +179,7 @@ ${chapters}
 
 ${portraits}
 
-## 100 篇故事插画
+## ${stories.length} 篇故事插画
 
 `;
 

@@ -1,6 +1,6 @@
 import { categories } from '../data/categories.js';
 import { getChapterOfStory } from '../data/chapters.js';
-import { asset } from '../utils/asset.js';
+import { coverMarkup } from '../utils/cover.js';
 import { escapeHTML, readingMinutes } from '../utils/dom.js';
 import { icon } from '../utils/icons.js';
 import { isFavorite, isRead } from '../utils/storage.js';
@@ -20,7 +20,7 @@ export const storyCard = (story) => {
   return `
     <article class="story-card ${read ? 'is-read' : ''}" style="--card-accent:${category.color};--card-soft:${category.soft}">
       <a class="story-card__cover" href="#/stories/${story.id}" aria-label="阅读第 ${story.id} 篇《${escapeHTML(story.title)}》">
-        <img src="${asset(story.cover.src)}" alt="${escapeHTML(story.cover.alt)}" width="1024" height="768" loading="lazy" decoding="async" />
+        ${coverMarkup(story)}
         <span class="story-card__number">第 ${String(story.id).padStart(2, '0')} 篇</span>
         ${read ? `<span class="story-card__read">${icon('check')} 已读</span>` : ''}
       </a>

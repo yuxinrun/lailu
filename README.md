@@ -2,7 +2,7 @@
 
 故乡之外，岁月之间。
 
-于鑫的个人传记网站。第一人称、文学化叙事，七部 100 篇，时间跨度 1994—2026。记录来时的路，也记录尚未写完的人生。
+于鑫的个人传记网站。第一人称、文学化叙事，七部 108 篇，时间跨度 1994—2026。记录来时的路，也记录尚未写完的人生。
 
 ## 本地开发
 
@@ -16,10 +16,10 @@ npm run preview   # 预览生产构建（http://localhost:4174）
 ## 内容结构
 
 - `docs/`：作者原始资料（回忆录、写作指南、润色稿），作为事实依据，不参与构建。
-- `src/data/story-bible/bible.md`：创作圣经。事实时间线、人物表、地点表、文学性重构细节、文风规则、100 篇大纲。
-- `src/data/stories/NN.js`：100 篇文章数据。字段：
+- `src/data/story-bible/bible.md`：创作圣经。事实时间线、人物表、地点表、文学性重构细节、文风规则、108 篇大纲。
+- `src/data/stories/NN.js`：108 篇文章数据。字段：
   - `id/title/period/date/chapter/category/keywords/summary`
-  - `cover{src,alt,description,prompt}`（`prompt` 为英文 AI 插画提示词）
+  - `cover{src,alt,description,prompt}`（`prompt` 为英文 AI 插画提示词；`src` 可为空，此时页面渲染“插图待补”占位）
   - `body[]`（正文段落）、`reflection`（成年回望）、可选 `note`（写作校注）
 - `src/data/chapters.js`：七部结构与封面。
 - `src/data/characters.js`：人物志（10 位主要人物 + 14 位路上的人）。
@@ -27,9 +27,9 @@ npm run preview   # 预览生产构建（http://localhost:4174）
 
 ## 插画
 
-当前插画为原创纸刻风矢量静物（WebP 已随仓库提交），作为占位版本。Qoder 图像生成接口当前返回 403（账户额度/套餐限制），真实 AI 位图暂未生成。
+当前插画为原创纸刻风矢量静物（WebP 已随仓库提交），作为占位版本。Qoder 图像生成接口当前返回 403（账户额度/套餐限制），真实 AI 位图暂未生成。2026 年 12 月新增的八篇插图尚未绘制，`cover.src` 留空，前端以“插图待补”占位渲染。
 
-完整的替换提示词（首页、七部封面、十位人物、100 篇故事）已整理在 [`docs/ai-image-prompts.md`](docs/ai-image-prompts.md)，风格参考 `joye-k2s1` 的暖水彩绘本插画。
+完整的替换提示词（首页、七部封面、十位人物、108 篇故事）已整理在 [`docs/ai-image-prompts.md`](docs/ai-image-prompts.md)，风格参考 `joye-k2s1` 的暖水彩绘本插画。
 
 ```bash
 npm run images   # 将 raw-images/generated 中的 PNG/SVG 转为 WebP（public/images）
@@ -40,7 +40,7 @@ npm run images   # 将 raw-images/generated 中的 PNG/SVG 转为 WebP（public/
 ## 校验与检查
 
 ```bash
-npm run validate      # 校验 100 篇的字段、字数、分类、时间线
+npm run validate      # 校验 108 篇的字段、字数、分类、时间线
 npm run screenshots   # 需先 npm run preview；桌面与移动端截图巡检
 ```
 

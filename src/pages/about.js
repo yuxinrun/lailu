@@ -55,14 +55,14 @@ const catalog = () => `
 `;
 
 const places = [
-  { src: 'images/stories/07.webp', label: '小沈庄', note: '从东往西数第三户，西边隔壁是爷爷家' },
-  { src: 'images/stories/33.webp', label: '小于小吃部', note: '杨口乡街面，灯亮到夜里十一二点' },
-  { src: 'images/stories/64.webp', label: '农光东里', note: '北京的老小区，六层红砖楼，暖气片' },
-  { src: 'images/stories/86.webp', label: '家门口的婚礼', note: '2019 年冬天，杨口乡那套房子的门口' },
-  { src: 'images/stories/59.webp', label: '京东仓库', note: '退件、货架和一套 WMS 系统' },
-  { src: 'images/stories/74.webp', label: '博世园区', note: '外包工牌戴了三年多的地方' },
-  { src: 'images/stories/63.webp', label: '北京南站', note: '二十五岁，第一次去那么远的地方' },
-  { src: 'images/stories/97.webp', label: '星鹊', note: '阳台上的书桌，和窗外的一只喜鹊' }
+  { src: 'images/stories/10.webp', label: '小沈庄', note: '从东往西数第三户，西边隔壁是爷爷家' },
+  { src: 'images/stories/38.webp', label: '小于小吃部', note: '杨口乡街面，灯亮到夜里十一二点' },
+  { src: 'images/stories/72.webp', label: '农光东里', note: '北京的老小区，六层红砖楼，暖气片' },
+  { src: 'images/stories/94.webp', label: '家门口的婚礼', note: '2019 年冬天，杨口乡那套房子的门口' },
+  { src: 'images/stories/67.webp', label: '京东仓库', note: '退件、货架和一套 WMS 系统' },
+  { src: 'images/stories/82.webp', label: '博世园区', note: '外包工牌戴了三年多的地方' },
+  { src: 'images/stories/71.webp', label: '北京南站', note: '二十四岁，第一次去那么远的地方' },
+  { src: 'images/stories/105.webp', label: '星鹊', note: '阳台上的书桌，和窗外的一只喜鹊' }
 ];
 
 const faqs = [
@@ -88,7 +88,7 @@ const faqs = [
   },
   {
     q: '现在的插画是 AI 生成的吗？',
-    a: '当前版本使用的是原创纸刻风矢量静物插画，作为阅读体验的占位版本；每一篇都已写好英文 AI 插画提示词，后续会逐张替换为水彩质感的 AI 版本，替换时不需要改动文章本身。'
+    a: '当前的插画分两种：先写的各篇是原创纸刻风矢量静物插画，作为阅读体验的占位版本；新写的几篇插图暂时留空，以“插图待补”的占位样式显示。每一篇都已写好英文 AI 插画提示词，后续会逐张替换为水彩质感的 AI 版本，替换时不需要改动文章本身。'
   }
 ];
 

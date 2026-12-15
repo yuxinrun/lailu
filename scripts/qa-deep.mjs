@@ -20,9 +20,9 @@ const settle = async () => {
   await page.waitForTimeout(120);
 };
 
-// 1) 遍历 100 篇
+// 1) 遍历 108 篇
 const storyReport = [];
-for (let id = 1; id <= 100; id += 1) {
+for (let id = 1; id <= 108; id += 1) {
   await page.goto(`${base}#/stories/${id}`, { waitUntil: 'networkidle' });
   await page.evaluate(() => {
     for (const img of document.images) img.loading = 'eager';

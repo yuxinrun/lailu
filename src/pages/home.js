@@ -5,6 +5,7 @@ import { siteBrand, site } from '../data/site.js';
 import { stories, getStoryOfDay, storyMap } from '../data/stories/index.js';
 import { miniStoryCard, storyCard } from '../components/story-card.js';
 import { asset } from '../utils/asset.js';
+import { coverMarkup } from '../utils/cover.js';
 import { escapeHTML } from '../utils/dom.js';
 import { icon } from '../utils/icons.js';
 import { readCount } from '../utils/storage.js';
@@ -202,7 +203,7 @@ const recommendation = () => {
       </div>
       <article class="recommend-card" style="--recommend-color:${category.color};--recommend-soft:${category.soft}">
         <a class="recommend-card__image" href="#/stories/${story.id}">
-          <img src="${asset(story.cover.src)}" alt="${escapeHTML(story.cover.alt)}" width="1024" height="768" loading="lazy" />
+          ${coverMarkup(story)}
         </a>
         <div class="recommend-card__body">
           <div class="recommend-card__meta">

@@ -19,7 +19,7 @@ export const site = {
   author: '于鑫',
   authorNote: '于鑫，1994 年生于江苏涟水，现居昆山，在博世工作，业余经营星鹊软件工作室。',
   partsLabel: '七部',
-  storyCount: 100,
+  storyCount: 108,
   chapterCount: 7,
   span: '1994 — 2026',
   baseUrl: 'https://www.yuxin.run/lailu',
@@ -31,7 +31,7 @@ export const site = {
 };
 
 export const stats = [
-  { value: '100', label: '篇回忆' },
+  { value: '108', label: '篇回忆' },
   { value: '7', label: '个人生阶段' },
   { value: '32', label: '年（1994—2026）' },
   { value: '6', label: '个反复出现的意象' }

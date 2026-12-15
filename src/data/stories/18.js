@@ -7,7 +7,7 @@ export default {
   category: 'family',
   keywords: ['铜钱', '脱臼', '大雨', '周集医院', '大奶奶'],
   summary:
-    '六岁那年暑假，我踩着凳子去够电视柜顶上的铜钱，凳子滑了。右胳膊脱了臼，母亲撂下农活，冒雨骑两三公里把我送到周集医院。',
+    '六岁那年夏天，我踩着凳子去够电视柜顶上的铜钱，凳子滑了。右胳膊脱了臼，母亲撂下农活，冒雨骑两三公里把我送到周集医院。',
   cover: {
     src: 'images/stories/18.webp',
     alt: '大雨中的乡间土路，一位母亲弓着身子骑二八自行车，后座用塑料布裹着一个孩子',
@@ -17,9 +17,9 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese northern Jiangsu countryside 2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Heavy summer rain on a muddy dirt road in northern Jiangsu in 1999: a Chinese mother in her thirties bent low over an old black roadster bicycle, trousers rolled to the knee, a small boy wrapped in clear plastic sheeting on the rear rack with only a narrow gap for air, her shoes caked in mud, water standing in the wheel ruts, low whitewashed single-storey clinic buildings far ahead, slanting rain, grey-green fields, faces gentle and softly detailed, urgent and tender."
   },
   body: [
-    '一九九九年暑假，我六岁。',
+    '一九九九年夏天，我六岁，还没上学。',
     '那天中午很热，蝉在树上叫得凶。',
-    '母亲在地里。放暑假的孩子都野，我一个人在堂屋。',
+    '母亲在地里。村里上学的孩子放了假，都在外头野，我一个人在堂屋。',
     '电视柜顶上铺着一块白纱，白纱上摆着三枚铜钱。',
     '我认定那是钱。攒够了，可以去小卖部换糖。',
     '铜钱放得高，我够不着，就去端了小板凳。',

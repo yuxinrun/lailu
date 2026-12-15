@@ -1,25 +1,26 @@
 export default {
   id: 21,
   title: '钱老师的橘子糖',
-  period: '2001 年春',
-  date: '2001-03-16',
+  period: '2000 年春',
+  date: '2000-03-16',
   chapter: 2,
   category: 'school',
   keywords: ['钱老师', '橘子糖', '小卖部', '金庄小学', '奶奶'],
   summary:
-    '幼儿园下学期的春天，我还是不肯进教室，钱老师把我抱在怀里，从口袋里摸出一颗橘子糖。那一年，奶奶终于能回家了。',
+    '幼儿园下学期的春天，我在门口又犯了怵，钱老师把我抱进教室，从口袋里摸出一颗橘子糖。这个学期，奶奶不用再陪了。',
   cover: {
     src: 'images/stories/21.webp',
     alt: '春天的村小教室里，老师弯下腰把一颗糖递给站在讲台边的男孩，窗外一片新绿',
     description:
-      '2001 年春天的金庄小学教室：木框窗外油菜花开，老师穿着洗得发白的蓝布外套弯下腰，男孩低着头接糖，水泥地和旧课桌被午后的光斜照。',
+      '2000 年春天的金庄小学教室：木框窗外油菜花开，老师穿着洗得发白的蓝布外套弯下腰，男孩低着头接糖，水泥地和旧课桌被午后的光斜照。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Spring 2001 in a village primary school classroom in northern Jiangsu: a woman teacher in a faded blue cotton jacket bending down beside the blackboard, holding out a small orange candy to a round-faced boy in a padded jacket who stands with his head slightly lowered, worn wooden desks, cement floor, chalk dust in the afternoon light, wooden-framed window open to yellow rapeseed fields and a young willow, quiet tenderness, faces gentle and softly detailed, restrained."
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Spring 2000 in a village primary school classroom in northern Jiangsu: a woman teacher in a faded blue cotton jacket bending down beside the blackboard, holding out a small orange candy to a round-faced boy in a padded jacket who stands with his head slightly lowered, worn wooden desks, cement floor, chalk dust in the afternoon light, wooden-framed window open to yellow rapeseed fields and a young willow, quiet tenderness, faces gentle and softly detailed, restrained."
   },
   body: [
+    '开春的田埂上，草刚冒头，颜色浅浅的。教室门口的杨树还没有叶子，枝条在风里晃。',
     '寒假过完，我又开始哭了。',
     '一个年过下来，好不容易忘了学校的样子。开学那天走到村后，闻见教室里那股潮气，眼泪自己就下来了。',
-    '奶奶照旧跟来，坐在最后一排。她的蓝头巾洗得发灰，边上起了毛。',
+    '奶奶把我送到坡底下。上学期她陪了一个月，起先坐最后一排，后来挪到门口，再后来送到廊下就走。她的蓝头巾洗得发灰，边上起了毛。',
     '那阵子钱老师不上课的时候，会走到我旁边，弯下腰问一句：今天还怕不怕。',
     '我点头，又摇头。她也不问究竟，伸手在我头上摸一下，就回讲台去了。',
     '她的手上有股肥皂味。不是香皂，是那种黄颜色的洗衣皂，洗过衣裳，又在粉笔灰里站了一上午，混成一种干净的味道。',
@@ -44,12 +45,11 @@ export default {
     '“别含着写字。”她说完就走。',
     '我把糖纸抹平，夹在课本里。夹得多了，课本一翻，哗啦响。',
     '慢慢我就敢自己进教室了。',
-    '先是让奶奶送到廊下，我进去，她不进。后来让奶奶送到校门口。再后来，送到坡底下就行。',
-    '奶奶回家的那天，我记得是个晴天。她说，那我走了。我说，嗯。',
-    '她走了几步，回头。我抬手摆了一下，就低头翻书。',
-    '那天的课我一句也没听进去。手心一直攥着，攥出一层汗。',
-    '放学的时候，钱老师在门口站着，看见我出来，说，今天不错。',
-    '我说，我奶奶回家了。',
+    '那一个月也是这么过去的：先是送到廊下，我进去，她不进；后来送到校门口；再后来，送到坡底下就行。她的手一松，我就自己往下走。',
+    '有一回她站在坡上没动，我走出去十几步，回头看了一眼，她还在。我抬手摆了一下，她也抬手，慢慢往回走。',
+    '那天的课我一句也没听进去。手心一直握着，握出一层汗。',
+    '放学的时候，钱老师在门口站着，看见我出来，说，今天不错，没哭。',
+    '我说，我奶奶送到坡底下就回去了。',
     '她哦了一声，说，那你中午还在学校吃？我说，在。',
     '她点点头，说，我知道。她又从口袋里摸出一颗糖。',
     '那颗糖我在路上吃了一半，另一半用糖纸包好，带回家给我妈看。',

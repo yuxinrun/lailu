@@ -17,7 +17,8 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A factory dormitory yard in Kunshan, 2016: a middle-aged Chinese woman in a dark padded jacket standing on concrete, looking down at a plain blue ID badge on a lanyard around her neck and turning it over with her fingers, a scratched transparent badge holder, laundry lines with uniforms, scooters parked in a row, a low factory building and grey sky behind, no readable characters anywhere, faces gentle and softly detailed, quiet and restrained."
   },
   body: [
-    '二〇一六年春天，二姑从昆山打电话回来。她说峰实电子厂在招人，食堂要一个厨师，车间要一批工人，让我爸妈去试试。',
+    '二〇一六年的春天来得早。昆山城郊的村道两边，油菜花开成一片黄，厂区宿舍楼下的晾衣绳上也挂出了工服，风一吹，袖子一下一下地摆。',
+    '那年春天，二姑从昆山打电话回来。她说峰实电子厂在招人，食堂要一个厨师，车间要一批工人，让我爸妈去试试。',
     '那年我爸四十六，我妈也四十六。我爸一九七〇年二月生，我妈一九六九年九月生。',
     '招工启事上写着：四十五岁以内。食堂那边松一些，要的是手艺；车间卡得死，要的是年轻、能站。',
     '我妈把身份证拿出来看了半天，说，超了。',

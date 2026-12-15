@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Early spring 1991 in a northern Jiangsu farmhouse main room: an old square wooden table with a bamboo-cased thermos and two enamel mugs, a gourd scoop of sunflower seeds, a young woman with a low ponytail in a borrowed pale blue jacket sitting on a bench, a young man in a dark green jacket across from her looking down at his hands, elders partly out of frame, open door showing thawing muddy yard, faces gentle and softly detailed, shy and restrained."
   },
   body: [
+    '一九九一年的早春来得晚。地里的麦苗刚返青，埂上的残雪化到一半，土路一踩一个泥窝。风还是硬的，吹在脸上像小刀子，可吹过麦田的时候，已经带一点湿土的气味。',
     '这桩事我没有赶上。父母定亲那年，世上还没有我。',
     '后来的很多年里，这个故事被反复讲起。母亲讲一遍，父亲在旁边听着，偶尔补一句“不是那样的”。可等母亲讲到某一段，他就不说话了。',
     '他们本来是同学。小学一年级，一个班，土坯墙的教室，木桌子中间划一道线。',

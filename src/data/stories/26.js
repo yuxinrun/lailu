@@ -1,8 +1,8 @@
 export default {
   id: 26,
   title: '于旺的那一嗓子',
-  period: '2002 年',
-  date: '2002-06-10',
+  period: '2001 年',
+  date: '2001-06-10',
   chapter: 2,
   category: 'childhood',
   keywords: ['于旺', '海陆空', '童年玩伴', '小沈庄', '迟到'],
@@ -12,11 +12,12 @@ export default {
     src: 'images/stories/26.webp',
     alt: '夏天的村口空地上，几个孩子围着画好的三个同心圆，一个壮实的男孩扬起手臂在喊',
     description:
-      '2002 年夏天的小沈庄：土路边一棵老槐树的影子里，泥地上用碎砖画出三个同心圆，几个孩子光着脚站在圈里，远处麦秸垛和红砖房。',
+      '2001 年夏天的小沈庄：土路边一棵老槐树的影子里，泥地上用碎砖画出三个同心圆，几个孩子光着脚站在圈里，远处麦秸垛和红砖房。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer late afternoon in a northern Jiangsu village, 2002: three concentric circles scratched into the bare earth with a piece of broken brick, four or five village children in shorts and tank tops standing inside the rings, one sturdy older boy with his arm raised calling out, a big haystack and red-brick farmhouses behind, willow shade, gnats in the low sunlight, dust, bicycles leaning by the road, faces gentle and softly detailed, lively and tender."
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer late afternoon in a northern Jiangsu village, 2001: three concentric circles scratched into the bare earth with a piece of broken brick, four or five village children in shorts and tank tops standing inside the rings, one sturdy older boy with his arm raised calling out, a big haystack and red-brick farmhouses behind, willow shade, gnats in the low sunlight, dust, bicycles leaning by the road, faces gentle and softly detailed, lively and tender."
   },
   body: [
+    '夏天的中午，庄上静。大人都在屋里歇晌，狗趴在墙根的阴凉里，舌头伸着。土路被太阳晒得发白，一脚踩上去，浮土没过鞋面。',
     '于旺住在我家附近，比我高一头，肩膀宽，胳膊晒得黑亮。',
     '他嗓门大。隔着一道院墙喊人，屋里的人都要出来看看。',
     '那年我上一年级，中午回家吃饭。饭碗刚放下，就听见门外有人拖着长腔喊：',

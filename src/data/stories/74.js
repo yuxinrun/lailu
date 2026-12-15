@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese city classroom life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A dark computer room at night in November 2018: only a few monitors still glowing, a young man leaning close to the screen with the pale light on his glasses and hands, an open notebook covered with handwritten code lines (illegible), a disposable cup, chairs pushed back, the rest of the room in deep blue shadow, seen from behind and to the side, faces gentle and softly detailed, quiet and hopeful."
   },
   body: [
+    '十一月，北京的宿舍里已经供了暖气。窗玻璃上蒙着一层水雾，台灯照着桌上那台旧笔记本，键盘缝里落着灰。',
     '装 JDK 花了我一个晚上。',
     '先下载，再配环境变量。教员在白板上写过两行：JAVA_HOME，Path。我在宿舍的小桌上照着写。写完打开命令行，敲 javac。屏幕上跳出一行字：不是内部或外部命令，也不是可运行的程序。',
     '我把安装包删了，重新下一次，再配一遍。老赵在旁边看着，说，你那个路径后面别加分号。',

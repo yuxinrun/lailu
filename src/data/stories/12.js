@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A spring village lane in northern Jiangsu, 1998: a young father in a dark worn jacket riding a tall heavy black 28-inch bicycle, a small round-faced boy with a flat crew cut sitting sideways on the top tube in front of him, one hand on the handlebar, a folded cloth cushion tied to the frame, a bottle of soy sauce hanging from the handlebar, packed earth road with deep wheel ruts, young wheat fields and poplars, a young mother in an apron standing at a red-brick courtyard gate with her hand shading her eyes, a haystack in the distance, late afternoon light, faces gentle and softly detailed, quiet and tender."
   },
   body: [
+    '从我们庄到爷爷家，是一条土路。路面被牛车和板车轧出两道沟，晴天一层浮土，雨天一汪泥水。路两边是田，夏天稻子绿得发黑，秋天稻穗压下来，路都显得窄了。',
     '父亲有一辆二八大杠。',
     '车是黑的，车架高。我站在旁边，车把比头顶还高。',
     '后架用布条缠过，怕磨掉漆。缠得不好，骑起来，布头一路翘着抖。',

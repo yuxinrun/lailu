@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese railway travel 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Interior of a Chinese high speed train in November 2016: a young man in a dark padded jacket sitting by the window, head lowered over a glowing phone, reflection of the pale screen on the glass, gray-brown northern farmland and bare poplar rows sliding past outside, a few other passengers blurred in the aisle, cold white ceiling lights, seen from behind and slightly above, faces gentle and softly detailed, restrained and still."
   },
   body: [
+    '十一月的上海，天亮得晚了。去厂区的路上，路灯还亮着，骑电动车的人缩着脖子，路边早点摊的白汽一团一团往上冒，散得比夏天慢。',
     '2016 年 11 月 9 日，我在昌硕上白班。',
     '那天早上进车间前，我在更衣室刷手机。屏幕上全是同一条新闻：美国大选，特朗普赢了。',
     '我不关心美国。可那条新闻像水一样从每个应用里往外冒：浏览器推送，微博，朋友圈，连招工群里都有人在发。',

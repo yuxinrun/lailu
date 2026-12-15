@@ -2,7 +2,7 @@ export default {
   id: 22,
   title: '小卖部的糖',
   period: '2000—2003',
-  date: '2001-06-10',
+  date: '2000-06-10',
   chapter: 2,
   category: 'family',
   keywords: ['小卖部', '糖', '换牙', '爷爷', '戴宇'],
@@ -12,9 +12,9 @@ export default {
     src: 'images/stories/22.webp',
     alt: '昏暗的小卖部里，戴解放帽的老人隔着玻璃柜台，把一颗糖递向踮脚的男孩',
     description:
-      '2001 年夏天的小卖部：木板门卸下来靠在墙边，屋里比外面暗，木头货架上摆着酱油瓶、盐袋和火柴，砖砌柜台上铺一块玻璃，玻璃底下码着一排糖，老人弯下腰把糖递出来，男孩踮着脚，下巴刚够着柜台边。',
+      '2000 年夏天的小卖部：木板门卸下来靠在墙边，屋里比外面暗，木头货架上摆着酱油瓶、盐袋和火柴，砖砌柜台上铺一块玻璃，玻璃底下码着一排糖，老人弯下腰把糖递出来，男孩踮着脚，下巴刚够着柜台边。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Summer 2001 in a tiny village shop in northern Jiangsu: a wooden plank door taken off its hinges and leaning against the wall, the interior dim and cool compared with the bright yard outside, three tiers of wooden shelves with soy sauce bottles, salt packets, matches and exercise books, a brick counter topped with a sheet of glass, a row of wrapped candies lined up under the glass, a ledger with pencil marks, an elderly shopkeeper in a blue Mao cap and grey cloth jacket bending to hand a candy across the counter, a round-faced boy with a flat crew cut standing on tiptoe with his chin at the counter edge, dust in a slab of light from the doorway, warm and intimate, faces gentle and softly detailed."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Summer 2000 in a tiny village shop in northern Jiangsu: a wooden plank door taken off its hinges and leaning against the wall, the interior dim and cool compared with the bright yard outside, three tiers of wooden shelves with soy sauce bottles, salt packets, matches and exercise books, a brick counter topped with a sheet of glass, a row of wrapped candies lined up under the glass, a ledger with pencil marks, an elderly shopkeeper in a blue Mao cap and grey cloth jacket bending to hand a candy across the counter, a round-faced boy with a flat crew cut standing on tiptoe with his chin at the counter edge, dust in a slab of light from the doorway, warm and intimate, faces gentle and softly detailed."
   },
   body: [
     '爷爷的小卖部在大门西边的一间屋里，开了一个门洞，装一扇木板门，白天卸下来靠在墙上。',
@@ -34,7 +34,7 @@ export default {
     '爷爷说，就一颗。',
     '母亲说，一颗一颗，一天就十颗。',
     '爷爷笑，把算盘珠子拨得响。',
-    '那是二〇〇一年夏天，我的门牙开始松。',
+    '那是二〇〇〇年夏天，我的门牙开始松。',
     '松牙那几天，我用舌头顶它，牙根发痒。吃饭不敢咬硬的，把饭含在嘴里慢慢磨。',
     '有一回喝粥，牙掉进了碗里。我用勺子捞出来，举给母亲看。她拿过去，用水冲干净，放在窗台上。',
     '后来牙掉了。说话漏风，喊“爷爷”喊成“耶耶”，他就笑，笑完又摸糖。',

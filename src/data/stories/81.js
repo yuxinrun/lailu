@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese office life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A small meeting room in a Suzhou office building in May 2019: light wooden table with printed resume sheets, two paper cups and a pen, a middle-aged interviewer in a checked shirt with rolled sleeves on one side, the thin young applicant with short hair and thin-rimmed glasses on the other, glass partition and corridor beyond, afternoon light through half-closed blinds, both figures small and partly seen from behind, faces gentle and softly detailed, quiet and restrained."
   },
   body: [
+    '五月，苏州的太阳已经有些辣。园区里的香樟刚换完叶，树荫一天比一天厚。',
     '五月六号，我去苏州面试。',
     '臻和信息科技在园区一栋写字楼里，楼层不高。电梯里贴着一张物业通知，纸角翘起来，没人撕。',
     '公司在八楼，玻璃门。推门进去，前台就是一张桌子，桌子后面没有人。',

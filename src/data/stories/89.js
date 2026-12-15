@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer evening in 2019 in an old Kunshan residential apartment, small living room with a slowly turning ceiling fan, a modest dinner table with four dishes and a soup, an aunt in an apron leaning over to serve food, a young woman in a pale dress seen from the side, a thin young man with glasses in a dark short-sleeve shirt sitting shyly, warm tungsten light, open window with camphor leaves outside, gentle humid mood, faces gentle and softly detailed, tender and restrained."
   },
   body: [
+    '七月的昆山，柏油路被晒得发软，蝉在香樟树上叫，从早上叫到天黑。',
     '二〇一九年七月，昆山最热的那几天，我爸打来电话。',
     '他在峰实电子厂上班，中午在食堂吃饭，认识一个食堂阿姨，姓祝。祝阿姨说，她家楼上有个姑娘，人不错，要不要见见。',
     '我说，行。',

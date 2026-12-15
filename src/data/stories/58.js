@@ -17,7 +17,8 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese factory city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. The gate of a huge electronics factory near Shanghai in early autumn 2015: white multistory factory buildings behind tall iron fences, a long serpentine queue of young migrant workers holding bags and suitcases, a white coach bus parked at the curb, morning light, dust in the air, a distant security guard, seen from a respectful distance, faces gentle and softly detailed, restrained and quiet."
   },
   body: [
-    '床位房在一条巷子里，一晚二十五。上下铺住八个人，我的铺在上铺，头顶是一盏坏了半边的日光灯。',
+    '苏州的秋天，巷子里的水汽到十点还散不掉。晾衣竹竿横在头顶，滴下来的水砸在水泥地上，砸出一小片深色。',
+    '床位房就在这样的巷子里，一晚二十五。上下铺住八个人，我的铺在上铺，头顶是一盏坏了半边的日光灯。',
     '钱剩得不多了。被骗走两千七以后我算过账：住一个月床位，剩下的钱够吃最便宜的饭，不够再买一张回淮安的车票。',
     '巷口有一家中介，玻璃门上贴满招工单。有天早上我看见一张新的：华硕电脑，包吃住，培训上岗，工作地点上海。',
     '我站在门口看了一会儿。里面的人招手，说进来问嘛，不收钱。',

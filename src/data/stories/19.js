@@ -2,7 +2,7 @@ export default {
   id: 19,
   title: '露天电影',
   period: '1999—2002',
-  date: '2000-08-16',
+  date: '1999-08-16',
   chapter: 2,
   category: 'childhood',
   keywords: ['露天电影', '打谷场', '父亲', '蚊烟', '瓜子'],
@@ -12,11 +12,12 @@ export default {
     src: 'images/stories/19.webp',
     alt: '夏夜的打谷场上，白幕挂在两棵杨树之间，父亲把小男孩扛在肩上看电影，幕布被放映机的光照亮',
     description:
-      '2000 年夏夜的苏北打谷场：一块四角用绳子拴在杨树上的白幕，天还没全黑，场上一排排长凳和矮凳，放映机的光柱从人群头顶穿过，光里有飞虫，父亲把圆脸的小男孩扛在肩上，母亲坐在长凳上，脚边一盘蚊香升起细烟，地上散着瓜子壳。',
+      '1999 年夏夜的苏北打谷场：一块四角用绳子拴在杨树上的白幕，天还没全黑，场上一排排长凳和矮凳，放映机的光柱从人群头顶穿过，光里有飞虫，父亲把圆脸的小男孩扛在肩上，母亲坐在长凳上，脚边一盘蚊香升起细烟，地上散着瓜子壳。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer evening open-air film screening in a northern Jiangsu village around 2000: a white cloth screen tied between two tall poplars at the edge of a threshing ground, the sky still light, rows of long wooden benches and small stools already placed, a 16mm projector on a school desk with a cable running along the ground, its beam cutting through the dusk with insects swirling in the light, a father in a dark worn jacket carrying a small round-faced boy on his shoulders, a mother sitting on a bench holding a palm fan with a burning mosquito coil at her feet, melon seed shells scattered on the packed earth, straw stacks behind, faces gentle and softly detailed, warm and quiet."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer evening open-air film screening in a northern Jiangsu village around 1999: a white cloth screen tied between two tall poplars at the edge of a threshing ground, the sky still light, rows of long wooden benches and small stools already placed, a 16mm projector on a school desk with a cable running along the ground, its beam cutting through the dusk with insects swirling in the light, a father in a dark worn jacket carrying a small round-faced boy on his shoulders, a mother sitting on a bench holding a palm fan with a burning mosquito coil at her feet, melon seed shells scattered on the packed earth, straw stacks behind, faces gentle and softly detailed, warm and quiet."
   },
   body: [
+    '夏天的打谷场，白天晒了一整天，到晚上还温着。月亮升起来，场上的人陆陆续续搬着凳子来，长凳、方凳、小竹椅，摆成一片。',
     '放电影的消息，是村部大喇叭喊出来的。',
     '那天下午喇叭响了两遍。母亲在灶房里停下手，冲院子里喊：小苏宁，晚上有电影。',
     '放映队一年来一两回，赶上夏天，场子就设在打谷场。',

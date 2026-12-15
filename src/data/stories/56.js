@@ -17,13 +17,14 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A July morning in Kunshan, 2015: an old residential building used as a worker dormitory, uniforms and sheets drying on balcony railings, a thin young man with short hair dragging a worn dark blue suitcase along a tree-shaded path, seen from behind, morning sun on pale concrete, bicycles parked by the wall, a glimpse of factory roofs and power lines, faces gentle and softly detailed, quiet and uncertain."
   },
   body: [
-    '辞职的念头，是六月里起来的。',
+    '六月里，昆山的天闷。写字楼的空调开得足，一出门，热浪扑脸。',
+    '辞职的念头，就是那时候起来的。',
     '那时候我每天打两百多个电话，耳朵上压着耳麦，下班摘下来，耳廓上有一道红印。',
     '有一天中午，我在食堂吃饭，听见隔壁桌的人说，谁谁跳槽去了另一家公司，工资涨了八百。',
     '我低头扒饭，忽然想，我在这里干到明年，还是这个样子。',
     '毕业证是六月下旬拿的。学校寄到公司，我签收的时候，纸袋有点皱。',
     '拿了毕业证，我就不是实习生了。转正的手续办下来，工资条上的数字没多大变化。',
-    '宿舍里的人陆续搬走，床板上剩一层灰，还有几个忘带的衣架。',
+    '宿舍里的人陆续搬走，我的箱子还塞在床底下，没动。',
     '那几天我下班回宿舍，不急着上楼，坐在楼下的花坛边上，看手机。',
     '手机里全是“互联网+”的新闻。打车软件的补贴大战，外卖平台的广告，谁谁做了个 App 拿了投资。',
     '我下载了几个 App，注册，试用。手指点几下，饭就送到门口，车就开到楼下。',

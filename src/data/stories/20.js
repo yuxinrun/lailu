@@ -1,27 +1,28 @@
 export default {
   id: 20,
   title: '教室门口的冬天',
-  period: '2000 年 12 月',
-  date: '2000-12-18',
+  period: '1999 年 12 月',
+  date: '1999-12-18',
   chapter: 2,
   category: 'school',
   keywords: ['金庄小学', '奶奶陪读', '怕迟到', '冬天', '村小'],
   summary:
-    '六岁那年我去金庄小学报名上幼儿园，怕上学，奶奶在教室最后一排陪我坐了很久。入冬以后，我天天摸着黑出门，蹲在校门口等那把锁打开。',
+    '报名上幼儿园那年，我妈把我的岁数多报了一岁，报成六岁。怕上学，奶奶在教室最后一排陪了我一个月。入冬以后，我天天摸着黑出门，蹲在校门口等那把锁打开。',
   cover: {
     src: 'images/stories/20.webp',
     alt: '冬日清晨的村小门口，一个穿厚棉袄的男孩蹲在红砖墙根，地上铺着白霜，远处奶奶正走来',
     description:
-      '2000 年 12 月的苏北村小：天刚亮，铁栅栏门还锁着，男孩蹲在墙根，霜把土路和草叶盖成一片白，奶奶裹着蓝头巾从远处走来，窗户上糊着塑料膜。',
+      '1999 年 12 月的苏北村小：天刚亮，铁栅栏门还锁着，男孩蹲在墙根，霜把土路和草叶盖成一片白，奶奶裹着蓝头巾从远处走来，窗户上糊着塑料膜。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cold winter dawn at a small village primary school in northern Jiangsu, 2000: two rows of low red-brick classrooms with plastic sheeting over wooden windows, a locked iron gate, a small round-faced boy with a flat crop haircut in a thick padded cotton jacket squatting against the brick wall with his hands tucked into his sleeves, white frost on the dirt road and dry grass, an old woman with grey hair and a blue headscarf walking toward him far down the road, pale grey-blue sky, faint cooking smoke, faces gentle and softly detailed, tender and restrained."
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A cold winter dawn at a small village primary school in northern Jiangsu, 1999: two rows of low red-brick classrooms with plastic sheeting over wooden windows, a locked iron gate, a small round-faced boy with a flat crop haircut in a thick padded cotton jacket squatting against the brick wall with his hands tucked into his sleeves, white frost on the dirt road and dry grass, an old woman with grey hair and a blue headscarf walking toward him far down the road, pale grey-blue sky, faint cooking smoke, faces gentle and softly detailed, tender and restrained."
   },
   body: [
-    '二〇〇〇年秋天，我去金庄小学报名上幼儿园。那年我六岁，幼儿园只读一年。',
+    '一九九九年秋天，我去金庄小学报名上幼儿园。报名的时候，我妈报我六岁——我的岁数，她多报了一岁。幼儿园只读一年。',
     '学校在村后，两排平房，红砖墙，走廊是水泥地。报名那天，院子里站满了大人孩子，空气里有新课本的油墨味。',
     '报名的老师姓钱，说话不快。她蹲下来问我，会写名字吗。我摇头。',
     '她在纸上写了“于鑫”两个字，把笔递给我，让我照着描。我手心出汗，笔杆直打滑，描出来的字歪得像刚学走路。',
     '她看了看，笑了一下，说，行，收下。',
+    '多报这一岁，是我妈的主意。地里的活多，两口子天天忙，除了大奶奶，没人看我。送去学校，好歹有人照看，还有一群同学陪着玩。她后来跟人说过，就是想让我早点上学。',
     '从那天起，我就开始怕。',
     '怕什么，说不清。怕人多，怕铃声，怕那些比我高半个头的孩子，也怕母亲松开我的手。',
     '开学头一个星期，我天天哭。走到校门口就往回缩，布鞋底在土路上蹭出两道印子。',
@@ -32,6 +33,7 @@ export default {
     '奶奶就在最后一排坐下，坐在长板凳的头上，挨着我。',
     '她坐得笔直，两只手压在膝盖上，蓝头巾也不摘。她一个字不认识，黑板上的字在她眼里只是一片白。',
     '可她坐在那儿，我就不哭了。',
+    '这样坐了一个月。一个月里，她先挨着我坐，后来挪到长板凳的头上，再后来，坐到门口。等我肯自己往座位上走了，她送到廊下就转身回去。',
     '钱老师上课时会看我一眼，笑一下，接着往下讲。她的声音软，念课文像在说家常。',
     '教室里冷。窗户是木框的，冬天在外面糊一层塑料膜，风一吹，膜就鼓一下，瘪一下，响得像有人叹气。',
     '我穿的棉袄是母亲絮的，厚，胳膊弯不过来，穿上像个圆桶。袖口被鼻涕和饭渍磨得发亮。',
@@ -50,9 +52,9 @@ export default {
     '我不说话，等他开了门，先进教室把书包放好，再出来站在走廊上。',
     '教室里有股潮气，混着粉笔灰。我把手按在桌面上，等那块凉木头一点点被焐热。',
     '上课的铃是手摇的，铁皮铃，老师站在廊下摇，哐啷哐啷，能传到操场那头。',
-    '有一回霜下得重，我的睫毛上都挂了白。奶奶不放心，一路找到学校。',
+    '有一回霜下得重，我的睫毛上都挂了白。奶奶早不陪读了，可那天不放心，摸着黑一路找到学校。',
     '她看见我蹲在墙根，把我拉起来，弯腰给我拍身上的霜。她的手也凉，拍着拍着，我就暖了。',
-    '那天她又在小板凳上坐了一天。',
+    '那天她没进教室，在门口看了一会儿，等看门的老头来开了锁，才转身回去。',
     '很多年里我都记得那个冬天。铁门，白霜，红砖墙，和一个蹲在墙根的小人。',
     '我在等门开。好像门一开，这一天就有了着落。'
   ],

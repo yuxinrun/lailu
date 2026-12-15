@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu small-town shop life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a small grocery shop in a northern Jiangsu township, summer 2026: an old glass display counter with glass jars of candy, a middle-aged shopkeeper seen from the side holding a phone and tapping on it, a flattened cigarette-pack card and a ballpoint pen on the counter, wooden shelves of goods, afternoon sunlight slanting in from the door, dust in the light, warm and calm, faces gentle and softly detailed."
   },
   body: [
+    '昆山的夏天，雨一阵一阵来。窗户开着，雨声和键盘声混在一起的时候，屋里显得特别静。',
     '夏天我一直在写一个小东西，到七月，能用了。',
     '我给它起名叫“星鹊台账”。',
     '这个名字是从我爸那儿来的。小时候在杨口，小吃部的柜台上压着几张烟盒纸。',

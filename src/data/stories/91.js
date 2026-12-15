@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban apartment life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small old bathroom at night in autumn 2019, pale tiles, a small pregnancy test stick resting on the edge of the sink, a toothbrush cup, a thin line of warm light coming through the half-open door, a young man's silhouette standing outside in the hallway, seen from behind, dim and quiet, tense but restrained, faces gentle and softly detailed."
   },
   body: [
+    '十月底的早上，小区里的银杏黄了一半，风一吹，叶子落在电动车的座位上，没人擦。',
     '十月底的一个早上，她发消息说，胃不舒服。',
     '前几天她就说过恶心，闻不得油烟。我以为是换季的肠胃病。',
     '那天中午我下班赶过去。她坐在沙发上，脸色白，桌上一杯温水，没喝几口。',

@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A pediatric infusion room at night in Kunshan, May 2021: cold white-green ceiling lights, a row of plastic chairs, a young mother holding a sleeping baby wrapped in an adult jacket, a small patch of tape at the baby's temple, a tired father with glasses standing beside them in a dark jacket, a cloth bag over his shoulder, a payment slip in his hand, an IV stand with a slow drip, a dark window, other blurred parents and children in the background, quiet exhaustion, faces gentle and softly detailed, restrained."
   },
   body: [
+    '五月末的昆山，夜里已经有了夏天的意思。窗开着一道缝，楼下偶尔有电动车过去，声音从远到近，又远了。',
     '五月二十号，夜里十一点多，我们刚躺下，她哭醒了。',
     '哭声和平时不一样，短，急，带一点哑。',
     '妻子把她抱起来，手贴在她额头上，说，烫。',
@@ -27,7 +28,7 @@ export default {
     '温水在盆里，毛巾拧到不滴水。我擦她的脖子、腋下、胳膊弯、腿弯。',
     '她哭，挣，脸涨得通红，身上的热气一阵一阵往外冒。',
     '擦了十几分钟，再量，三十八度七。',
-    '妻子抱着她在客厅里走。我在旁边收拾东西：医保卡、就诊卡、病历本、奶粉、尿不湿、一件薄外套。',
+    '妻子抱着她在客厅里来回走。我在旁边收拾东西：医保卡、就诊卡、病历本、奶粉、尿不湿、一件薄外套。',
     '装进一个布袋，想了想，又把充电宝塞进去。',
     '一点十分，出门。小区里很静，路灯下倒着一辆共享单车。',
     '我把安全座椅扣好，扣了两遍，怕没扣紧。妻子坐在后排抱着她。',

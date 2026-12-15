@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese railway travel 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a southbound high speed train in April 2019: a young man in a dark jacket leaning his forehead near the window, an old suitcase standing beside the seat, the landscape outside shifting from gray-yellow northern plains to green wheat fields and irrigation canals, soft afternoon light along the window frame, seen from behind and to the side, faces gentle and softly detailed, quiet resignation and relief."
   },
   body: [
+    '四月的北京，杨絮开始飘了，一团一团挂在绿化带的枝条上，风一来，又浮起来，粘在人的袖口上。',
     '四月，班里的同学陆续走了。',
     '有人留在北京，进了一家小公司；有人回了老家，说先歇一阵；有人去了杭州、深圳。',
     '我也该定了。',

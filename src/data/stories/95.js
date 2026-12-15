@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban domestic life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Spring 2020 in a small Kunshan apartment: a plain white wall, a laptop glowing on a makeshift desk in the corner, a young man seen from behind wearing headphones, a cup of tea, a window showing an empty residential lane with parked cars and budding trees, quiet afternoon light, restrained solitary mood, faces gentle and softly detailed."
   },
   body: [
+    '那年的冬天不冷，麦苗一直是青的。村里没有风，羊在田埂上啃草，看上去和往年没什么两样。',
     '婚礼后没几天，新闻里的那种病有了名字。',
     '起初没人在意。我们还在算礼金，算哪天回昆山，算她产检的日子。',
     '腊月二十九，武汉封城的消息出来。那天晚上，家族群里第一次安静了很久。',

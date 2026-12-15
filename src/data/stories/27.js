@@ -1,8 +1,8 @@
 export default {
   id: 27,
   title: '赞美诗',
-  period: '2000—2002',
-  date: '2002-06-16',
+  period: '1999—2001',
+  date: '2001-06-16',
   chapter: 2,
   category: 'family',
   keywords: ['奶奶', '赞美诗', '礼拜', '肺结核', '针线篮'],
@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A winter night inside a northern Jiangsu farmhouse around 2001: a single warm bare bulb hanging from a beam, an elderly Chinese woman with grey hair pinned back and a blue headscarf sitting by a small wooden table, a half-finished cloth shoe sole in her hands with a needle stuck in it, a ball of hemp twine and an enamel mug on the table, a round-faced boy leaning on the table edge watching her, earthen wall, wooden wardrobe behind, muted browns and blues, faces gentle and softly detailed, quiet and tender."
   },
   body: [
+    '礼拜天的早上，天亮得早。鸡叫过三遍，东边的天先是灰的，慢慢透出一点红，田里的雾气还没散尽。',
     '我奶奶信耶稣。',
     '庄上信的人不多。她自己算一个，东头还有一个老太太，两个人做个伴，谁也离不开谁。',
     '礼拜天她换衣裳。洗得发白的蓝褂子，头发用黑卡子别好，再包上蓝头巾。',

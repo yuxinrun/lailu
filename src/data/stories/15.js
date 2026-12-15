@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A rural courtyard in northern Jiangsu during Spring Festival 1999: a big bamboo steamer over an outdoor stove with thick white steam rising to the eaves, red paper couplets pasted on both sides of a wooden door still wet with paste, scattered red firecracker paper on the packed earth, a small child in a new padded cotton jacket standing on the doorstep covering both ears, an adult crouching to light a string of firecrackers, low brick house and bare date tree, faces gentle and softly detailed, warm and restrained."
   },
   body: [
+    '腊月的风，是干冷干冷的。田里空了，稻草垛立在村头，顶上落着霜。家家户户的烟囱开始冒烟，一冒就是一整天，空气里混着柴火味和蒸馒头的甜气。',
     '一九九九年那个年，是我记得最完整的一个年。',
     '我四岁半，个子刚够着八仙桌的边。那阵子我天天数日子，因为母亲说，过了二十四，每天都有事情做。',
     '腊月二十四，扫尘。',

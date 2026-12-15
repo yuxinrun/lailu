@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese factory city life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Night shift inside a small electronics factory in Kunshan, early 2017: a long assembly line under flat fluorescent light, trays of small computer cooling fan modules, a few workers in blue smocks standing at their stations with heads lowered, a window showing pure black outside, faint haze in the air, one worker seen from behind in the foreground, faces gentle and softly detailed, tired and quiet."
   },
   body: [
+    '一月的昆山，连着几天是阴的。风从河道上过来，带着湿冷，钻进领口就不出来。出租屋的雨棚被雨点敲得很响，我一整天没出门。',
     '离开链家以后，我在昆山待了几天，没敢跟家里说。',
     '后来是我二姑打的电话。她在昆山待了很多年，认识的人多。',
     '她说，广兴电子厂在招人，做散热风扇的，你去不去。我说去。',

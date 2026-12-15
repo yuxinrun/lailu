@@ -17,7 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A first night in a junior high boarding dormitory in Huai'an, September 2006: a narrow room with iron bunk beds, an upper bunk by the window neatly made with a straw mat and a folded quilt, a white mosquito net tied to hooks, a red thermos and plastic basins under the bed, a mother in a dark jacket pausing in the doorway and looking back with one hand on the frame, a thin boy sitting on the upper bunk, a small radio on a nearby pillow, the corridor light falling through the small door window in a yellow stripe, city lights and a faint reddish glow beyond the window, faces gentle and softly detailed, quiet and tender."
   },
   body: [
-    '二〇〇六年九月，淮安市第一中学，初一。宿舍在二楼，八个人一间。',
+    '二〇〇六年九月，淮安市第一中学，初一。八个人一间的宿舍，在二楼。',
     '我妈送我来，把被褥抱上二楼。我的床靠窗，上铺。',
     '床板上先铺一层报纸，再铺席子。报纸是她从家里带来的，说床板糙，怕硌。',
     '她把褥子抻平，四个角往里掖。掖不进去，就问隔壁床的家长借了针线，在角上缝了两针。',

@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hot summer building site in a northern Jiangsu village, 1998: a half-built red brick wall, a young father in a worn undershirt and rolled trousers standing on a wooden ladder laying bricks, a young mother in an apron below handing two bricks up with both hands, a bucket of grey mortar and stacked bricks on the ground, dust and heat in the air, a small four-year-old boy squatting far away playing with loose bricks, faces gentle and softly detailed, plain and earnest."
   },
   body: [
+    '一九九八年的夏天，日头毒。场院上的土晒得开裂，光脚踩上去烫。田里的稻子刚抽穗，风一吹，一层一层地翻白。',
     '分家的时候，父母只分到一处宅基地和一间破土房。',
     '那间土房我住过。屋顶低，墙皮一抠就掉，下雨的时候，母亲把盆盆罐罐摆一地接水。',
     '到了一九九八年，他们决定盖房。',

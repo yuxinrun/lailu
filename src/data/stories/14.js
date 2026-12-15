@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese northern Jiangsu village 1990s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A dim inner bedroom in a northern Jiangsu farmhouse in the late 1990s, lit by a single fifteen-watt bulb: a Chinese mother in her thirties sitting on the edge of the bed, a thin iron crochet hook in her hand, a half-finished white scallop-pattern baby bonnet on her knees, a plastic bag of white yarn beside her, her long shadow thrown on the wall; a small boy of four or five lying under a quilt with a damp cloth on his forehead, watching her, faces gentle and softly detailed, warm and quiet, night outside the window."
   },
   body: [
+    '我四五岁那两年的冬天，屋里总是冷的。早上起来，窗户玻璃上结着冰花，呼出的气在被头上凝成一小片潮。',
     '我四五岁那两年，身体很不好。',
     '一个月里有半个月在咳，剩下半个月在等下一次咳。',
     '感冒，发烧，扁桃体肿。',

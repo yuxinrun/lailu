@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer courtyard in northern Jiangsu 1995: a large red plastic washtub placed in the shade of an old date tree, a chubby round-faced toddler with a flat crew cut sitting inside it, an elderly woman with a grey hair bun and blue cloth apron squatting beside the tub holding a wrapped candy, a palm-leaf fan and a small stool nearby, water jar and low kitchen door behind, warm late afternoon light, figures small, faces gentle and softly detailed, gentle and quiet."
   },
   body: [
+    '夏天的午后，院子里的地晒得发白。知了在树上叫一阵歇一阵，鸡在墙根刨土，风把晾在绳上的小衣裳吹得一鼓一鼓。',
     '我小时候，是被一只红色的澡盆看大的。',
     '那盆是塑料的，深红色，盆沿有点毛，盆底磨出了白印。放在院子里的时候，远远一看像一小块红布落在地上。',
     '父母下地，就把我送到大奶奶那儿。',

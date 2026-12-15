@@ -2,7 +2,7 @@ export default {
   id: 9,
   title: '千手观音',
   period: '1994 年春',
-  date: '1994-04-07',
+  date: '1994-10-06',
   chapter: 1,
   category: 'family',
   keywords: ['千手观音', '辽阳', '饭店老板', '老屋', '大扫除'],
@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese northern Jiangsu rural home 1990s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A corner of an old village sitting room in northern Jiangsu in the 1990s: a one-foot-tall white porcelain statue of the thousand-armed Guanyin standing at the centre of a black-lacquered side table with flaking paint, many small arms fanning out behind her like an opened folding fan, a chipped enamel mug with rice at the bottom and a half-burnt incense stick beside her, a faded New Year print on the wall, thin light entering from the doorway, dust in the air, still and reverent, no figures."
   },
   body: [
+    '一九九四年开春，父亲从辽阳回来。老屋的堂屋不大，土坯墙上贴过旧年画，边角卷着；八仙桌靠北墙，桌上一层薄灰，是冬天烧灶落的。',
     '父亲从辽阳带回来的东西不多，除了两只编织袋，还有一尊千手观音。',
     '像不大，一尺来高。底座是深色的，观音立在上面，身后张开一圈手臂，一层一层往外排，像把一把折扇打开。',
     '是老板送的。',

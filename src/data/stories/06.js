@@ -2,7 +2,7 @@ export default {
   id: 6,
   title: '一封加急电报',
   period: '1993 年冬',
-  date: '1993-11-05',
+  date: '1994-10-03',
   chapter: 1,
   category: 'family',
   keywords: ['电报', '小卖部', '计生', '爷爷', '返乡'],
@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small village shop in northern Jiangsu in the winter of 1993: an elderly Chinese farmer in an old liberation cap and blue padded jacket standing behind a glass counter, holding a thin folded telegram slip in both hands, an abacus and an old scale on the counter, a few wrapped fruit candies under the glass, soy sauce jars on a shelf behind him, a bicycle shadow passing on the dirt road outside the door, faces gentle and softly detailed, anxious and restrained."
   },
   body: [
+    '一九九三年的冬天来得早。十一月初就下了头一场霜，村口的杨树落光了叶子，枝条上挂着一层白。风从田野上过来，把场院边的稻草垛吹得沙沙响。',
     '那件事发生的时候，我还在母亲肚子里，刚满三个月。',
     '所以我记住的，是别人讲给我听的版本：爷爷讲的，奶奶讲的，还有母亲从辽阳回来以后，听庄上人补上的那几段。',
     '一九九三年的冬天，老家的计划生育管得紧。',

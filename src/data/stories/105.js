@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban domestic life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A narrow apartment balcony at night in 2026, a folding table with an old laptop glowing, a young man with glasses seen from behind typing, a mug, a stack of printed papers, city lights scattered in the dark outside, a black-and-white magpie perched on the balcony railing, laundry hanging at one side, quiet and determined mood, faces gentle and softly detailed."
   },
   body: [
+    '四月的昆山，柳絮和梧桐絮一起飘，落在地上滚成小球，风一来又散开。',
     '二〇二六年四月，我在网上提交了个体工商户的注册申请，名字想了很久，最后定下三个字：星鹊。',
     '注册那天是周五，我在公司请了半天假，去政务大厅。大厅里人不多，机器吐号，窗口叫号。窗口是个年轻姑娘，问我经营范围怎么写。',
     '我说，软件开发，技术服务。她念了一遍，说，一个人做啊。我说，先一个人。',

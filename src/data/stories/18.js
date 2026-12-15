@@ -1,8 +1,8 @@
 export default {
   id: 18,
   title: '一枚铜钱',
-  period: '2000 年夏',
-  date: '2000-08-06',
+  period: '1999 年夏',
+  date: '1999-08-06',
   chapter: 2,
   category: 'family',
   keywords: ['铜钱', '脱臼', '大雨', '周集医院', '大奶奶'],
@@ -12,12 +12,12 @@ export default {
     src: 'images/stories/18.webp',
     alt: '大雨中的乡间土路，一位母亲弓着身子骑二八自行车，后座用塑料布裹着一个孩子',
     description:
-      '2000 年夏天的苏北乡间：大雨把土路浇成泥浆，一位三十多岁的母亲弓着腰骑一辆二八大杠，裤腿卷到膝盖，后座上用一块塑料布裹住一个男孩，只留一条透气的缝；路的尽头是几间白墙平房和一截围墙，雨线斜斜地压下来。',
+      '1999 年夏天的苏北乡间：大雨把土路浇成泥浆，一位三十多岁的母亲弓着腰骑一辆二八大杠，裤腿卷到膝盖，后座上用一块塑料布裹住一个男孩，只留一条透气的缝；路的尽头是几间白墙平房和一截围墙，雨线斜斜地压下来。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, Chinese northern Jiangsu countryside 2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Heavy summer rain on a muddy dirt road in northern Jiangsu in 2000: a Chinese mother in her thirties bent low over an old black roadster bicycle, trousers rolled to the knee, a small boy wrapped in clear plastic sheeting on the rear rack with only a narrow gap for air, her shoes caked in mud, water standing in the wheel ruts, low whitewashed single-storey clinic buildings far ahead, slanting rain, grey-green fields, faces gentle and softly detailed, urgent and tender."
+      "Warm watercolor and gouache illustration with fine pencil linework, Chinese northern Jiangsu countryside 2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Heavy summer rain on a muddy dirt road in northern Jiangsu in 1999: a Chinese mother in her thirties bent low over an old black roadster bicycle, trousers rolled to the knee, a small boy wrapped in clear plastic sheeting on the rear rack with only a narrow gap for air, her shoes caked in mud, water standing in the wheel ruts, low whitewashed single-storey clinic buildings far ahead, slanting rain, grey-green fields, faces gentle and softly detailed, urgent and tender."
   },
   body: [
-    '二〇〇〇年暑假，我六岁。',
+    '一九九九年暑假，我六岁。',
     '那天中午很热，蝉在树上叫得凶。',
     '母亲在地里。放暑假的孩子都野，我一个人在堂屋。',
     '电视柜顶上铺着一块白纱，白纱上摆着三枚铜钱。',

@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A summer evening around a family dinner table in a northern Jiangsu home, 2012: a printed application form spread flat on the table with faint grid lines (no readable text), a ballpoint pen resting on the corner, a glass cup of green tea steaming, a pair of folded reading glasses, a plate of watermelon rinds pushed aside, an electric fan blurred at the edge, warm lamplight, the hands of an older woman pointing at the paper, faces out of frame, faces gentle and softly detailed, quiet and thoughtful."
   },
   body: [
+    '七月的杨口，日头毒。街面上的柏油晒得发软，店门口的塑料门帘一动不动。',
     '分数出来以后，家里安静了两天。',
     '第三天晚上，父亲从二爷爷家回来，说，你大姑让你过去一趟，她懂这个。',
     '母亲在旁边问，要不要带点东西去。父亲说，带什么，自家亲戚。',

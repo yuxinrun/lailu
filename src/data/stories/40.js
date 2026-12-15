@@ -17,7 +17,8 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2005, an old minibus on a road from a northern Jiangsu township toward Huai'an city: a boy with a flat crop haircut seen from behind, face close to the window, worn plastic seats, hanging ticket punch, passengers with bags of vegetables, harvested rice fields and irrigation ditches outside giving way to low city buildings and utility poles in the distance, dusty afternoon light, faces gentle and softly detailed, quiet anticipation."
   },
   body: [
-    '五年级念完，乡里来了消息，说淮安的纪家楼小学到下面招生。',
+    '五年级念完的那个暑假，雨水多。场上的稻子摊了又收，收了又摊，总也晒不干。',
+    '乡里来了消息，说淮安的纪家楼小学到下面招生。',
     '班主任在班上念了一遍，问谁想考。举手的人不多。去淮安念书，吃住都要钱。',
     '我回家说了。父亲蹲在门口，抽了半支烟，说，考得上就去。',
     '考试在乡中心小学的教室里，来了不少孩子。题目比平时的难，语文有一篇作文，数学最后两道大题我空着交了。',

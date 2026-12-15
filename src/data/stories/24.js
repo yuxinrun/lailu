@@ -2,7 +2,7 @@ export default {
   id: 24,
   title: '猪菜与土霉素',
   period: '2000—2003',
-  date: '2001-10-12',
+  date: '2000-10-12',
   chapter: 2,
   category: 'family',
   keywords: ['猪菜', '土霉素', '鸡仔', '母亲', '杨口乡'],
@@ -12,11 +12,12 @@ export default {
     src: 'images/stories/24.webp',
     alt: '秋天的农家院子，母亲坐在小板凳上切猪菜，两只猪在圈里探头，一群鸡仔在脚边',
     description:
-      '2001 年秋的小沈庄院子：母亲搬一张小板凳坐在墙根，面前是旧砧板和一大盆山芋藤，刀正落在砧板上，脚边一圈鸡仔在啄食，西南角砖砌的猪圈里两头猪扒着栏杆，院角晒着玉米和干菜。',
+      '2000 年秋的小沈庄院子：母亲搬一张小板凳坐在墙根，面前是旧砧板和一大盆山芋藤，刀正落在砧板上，脚边一圈鸡仔在啄食，西南角砖砌的猪圈里两头猪扒着栏杆，院角晒着玉米和干菜。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2001 in a northern Jiangsu farmyard: a mother in a dark padded jacket and apron sitting on a low wooden stool against the brick wall, an old chopping board and a big basin of sweet potato vines in front of her, a worn cleaver mid-cut, green juice on her hands, a flock of yellowish young chickens pecking around a bamboo basket at her feet, two pigs leaning over the rail of a low brick pigsty in the corner, corn and drying vegetable bundles hung on the wall, warm hazy afternoon light, straw dust in the air, faces gentle and softly detailed."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Autumn 2000 in a northern Jiangsu farmyard: a mother in a dark padded jacket and apron sitting on a low wooden stool against the brick wall, an old chopping board and a big basin of sweet potato vines in front of her, a worn cleaver mid-cut, green juice on her hands, a flock of yellowish young chickens pecking around a bamboo basket at her feet, two pigs leaning over the rail of a low brick pigsty in the corner, corn and drying vegetable bundles hung on the wall, warm hazy afternoon light, straw dust in the air, faces gentle and softly detailed."
   },
   body: [
+    '院子西头是猪圈，矮墙，上头搭着几片石棉瓦。墙根的泥被猪拱得稀烂，晴天也潮。',
     '家里常年养两头猪。',
     '一头是黑的，一头白底带黑花。春天抓的猪仔，养到秋天就有半人高，听见桶响就叫。',
     '一头到年根卖了换钱，一头留着过年。',

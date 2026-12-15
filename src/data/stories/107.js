@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban domestic life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A dining table late at night in 2026, a laptop open with a spreadsheet glow, a paper ledger, a calculator, a cold cup of tea, sticky notes stuck on the wall beside, a young man with glasses seen from behind sitting and calculating, a street lamp outside the window lighting an empty road, quiet and tired mood, faces gentle and softly detailed."
   },
   body: [
+    '入秋以后，天黑得早了。我常在晚饭后下楼走一圈，小区外的那条街，路灯一亮，摆摊的就出来了。',
     '工作室做了小半年，账我算得很清。',
     '每个月进来的钱，少的几十，多的几百。服务器、域名、短信，加起来一百多，剩下的不多。要是算上我自己的时间，一直是亏的。',
     '这些我都不怕。我怕的是几件事。',

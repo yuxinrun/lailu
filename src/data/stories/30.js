@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Summer 2002 in a northern Jiangsu farmhouse: a worn cement windowsill with a hairline crack, a piece of old school paper spread on it with a row of washed black seeds drying in the sun, a round-faced boy with a flat crew cut lying with his chin on the sill and one hand cupped protectively over the seeds, weathered wooden window frame, laundry drying in the yard behind, a knitted bitter-melon vine climbing the wall corner, warm yellow afternoon light, dust motes, quiet and nostalgic, faces gentle and softly detailed."
   },
   body: [
+    '夏天，庄东戴家墙头上的赖葡萄熟了。藤爬过半面墙，叶子密，底下挂着几颗黄的，风一吹，晃。',
     '赖葡萄是庄东戴家的墙头上摘的，也可能是母亲从集上买的，我记不清了。',
     '我只记得它的样子：皮是黄的，疙疙瘩瘩，像一只缩小的苦瓜，熟透了会自己裂开一道口。',
     '掰开，里面一兜红的：一颗一颗裹着红膜的种子挤在一起，滑，亮。',

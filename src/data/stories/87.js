@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese office life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. A small glass-walled meeting room in a Suzhou industrial park in late October 2022: two people sitting across a pale table, one older manager in a light shirt with a glass cup of tea, one thin young man with short hair and glasses with a paper cup, a notebook and pencil on the table, autumn trees with yellowing leaves and lawn visible through the glass, soft slanting afternoon light, long quiet shadows, both figures small and seen from behind or side, faces gentle and softly detailed, restrained."
   },
   body: [
+    '十月底的园区，梧桐叶子黄了一半，风一过，落在草坪上，没有人扫。',
     '十月二十八号，星期五。上午十点，欧阳希发消息给我：下午三点，三号会议室，聊几句。',
     '我把这句话看了两遍，然后开始想，是哪个项目出了事。',
     '那天上午做事不专心。代码改到一半，又回头去翻需求文档，翻了两页就放下。',

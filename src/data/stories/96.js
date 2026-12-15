@@ -1,13 +1,13 @@
 export default {
   id: 96,
-  title: '五月二十的夜',
+  title: '七月十号的夜',
   period: '2020 年 7 月',
   date: '2020-07-10',
   chapter: 7,
   category: 'home',
   keywords: ['女儿', '出生', '顺转剖', '产房', '名字'],
   summary:
-    '农历五月二十，女儿在夜里出生。妻子疼了一天一夜，最后还是转了剖腹产。护士抱出来说，女孩，七斤二两。',
+    '七月十号，农历五月二十，女儿在夜里出生。妻子疼了一天一夜，最后还是转了剖腹产。护士抱出来说，女孩，七斤二两。',
   cover: {
     src: 'images/stories/96.webp',
     alt: '深夜医院的走廊，白灯下一个人坐着又站起来，尽头是产房的门',
@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu urban hospital life 2020s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hospital maternity ward corridor late at night in July 2020: cold white ceiling lights, pale green walls, a row of plastic chairs, a thin young Chinese man with glasses in a short-sleeve shirt sitting at the edge of a chair then standing, a paper cup and a phone in his hand, a distant door with a dim red lamp, dark window at the far end, empty, tense, restrained, faces gentle and softly detailed."
   },
   body: [
+    '七月的昆山，夜里也闷。窗子开了一条缝，楼下有虫叫，叫得又密又长久。',
     '七月十号凌晨，她把我推醒，说肚子疼，一阵一阵的。',
     '我们早就把待产包放在门口。她穿鞋的时候弯不下腰，我蹲下去给她系。',
     '到医院是四点。天还没亮，急诊的灯白得刺眼。',
@@ -51,7 +52,7 @@ export default {
     '推回病房，我用棉签沾水给她擦嘴唇。她说，渴。',
     '护士说不能喝，明天再说。我到现在还记得她说渴的样子，嘴唇上有一层白皮。',
     '那天夜里我没怎么睡。病房里两盏灯，一盏开着，一盏关着。走廊上的推车轮子响了好几回。',
-    '农历五月二十。我在手机日历上看了一眼，把这个日子记下了。',
+    '那天夜里，我在手机日历上看了一眼：七月十号，农历五月二十。',
     '我给两边的老人打电话。我妈在电话那头说，好，好。岳母说明天一早来。',
     '挂了电话，我坐在床边看孩子的小床。她睡着了，胸口一起一伏。',
     '名字是那天夜里定下来的。',
@@ -59,6 +60,8 @@ export default {
     '我说，这名字太苦了。她问，那你想一个。',
     '我想了半天，说，佳宜。美好顺遂，念起来也像 Joy。',
     '她念了两遍，佳宜，佳宜。念完说，行，就这个。',
+    '停了一下，她又说，你记得不，今天是农历五月二十。五二零，这日子好，让人心里暖。',
+    '我说，记得。就把这一天记住。',
     '她说完又睡了。我坐在那儿，把这两个字在纸上写了好几遍。',
     '窗外天快亮的时候，楼下的环卫工开始扫地，扫帚擦着地面，一下一下。我坐在床边，看着她，也看着小床。'
   ],

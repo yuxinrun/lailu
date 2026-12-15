@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Late night in a Suzhou office, June 2021: only a few desk lamps on, a thin young man with glasses leaning toward a monitor scrolling logs, a colleague pulling a keyboard closer, a young woman tester with two windows open on her screen, a calm older manager in a short-sleeve shirt holding a plain glass cup standing behind them, a printed release checklist and takeaway bowls on the desk, dark windows with one street lamp outside, tired but steady mood, figures naturally placed, faces gentle and softly detailed, restrained."
   },
   body: [
+    '六月里天亮得长，七点过了，西边的窗子上还挂着一点余晖。园区的路上，下班的电动车一辆一辆往外流。',
     '上线定在周五晚上。',
     '白天产线不停，系统不能动。只有等下了班，人才敢碰。',
     '发布单是我打印的，两页，一条一条列着：备份、停服务、换包、起服务、验接口、看报表。',

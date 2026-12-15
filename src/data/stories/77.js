@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Beijing street life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A bus stop in Beijing in early March 2019: a young man in a dark down jacket standing alone with his hands in his pockets, bare poplar trees with tiny new buds, a clean pale sidewalk, a bus shelter with blank panels, cold clear light, wind bending his jacket hem, city buildings gray in the distance, seen from behind, faces gentle and softly detailed, quiet and expectant."
   },
   body: [
+    '老家的年过得快。年根底下几天冷，屋檐下挂着冰凌，中午化水，滴在檐下的石板上，一点一点地敲出浅窝。',
     '春节在家待了半个月。',
     '家里人问我在北京学什么，我说学电脑，学编程。他们点头，说，好。我知道他们没太听明白，也没再问。',
     '初六以后，我买了回北京的票。我妈照例给我装了鸡蛋和咸菜，满满一袋。她说，学完就回来，别在北京待着。我说，知道了。',
@@ -25,7 +26,7 @@ export default {
     '出了地铁，路边的杨树还是光的。仔细看，枝头有小指那么长的芽，硬硬的，颜色发暗。',
     '回到农光东里，楼道里的小广告又多了一层。声控灯还是要跺脚才亮。',
     '宿舍换了人。学 UI 的东北小伙回老家了，说是家里给找了个活；内蒙古的那个也走了。',
-    '老赵还在。他看见我，说，回来了。我说回来了。他说，票不好买吧。我说，站了两个小时。',
+    '老赵还在。他在床边坐着，看见我，把手机放下，说，回来了。我说回来了。他说，票不好买吧。我说，站了两个小时。',
     '新来两个人，一个是山东的，学前端；一个从天津来，之前做库管。',
     '床位还是那个上铺。我把行李箱塞回床底，箱面上多了几道春节往返的划痕。',
     '那一个月是收尾。课程剩下框架和项目实战。',

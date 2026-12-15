@@ -1,8 +1,8 @@
 export default {
   id: 17,
   title: '双抢',
-  period: '2000—2001',
-  date: '2000-07-28',
+  period: '1999—2000',
+  date: '1999-07-28',
   chapter: 2,
   category: 'childhood',
   keywords: ['双抢', '割稻', '晒谷', '雷雨', '母亲'],
@@ -12,14 +12,15 @@ export default {
     src: 'images/stories/17.webp',
     alt: '盛夏的稻田边，父亲弯腰割稻，母亲码稻把，一个幼儿坐在杨树荫下的塑料布上',
     description:
-      '2000 年 7 月的苏北稻田：稻穗压得低，父亲卷着裤腿弯腰割稻，镰刀停在半空，母亲在他身后把割下的稻码成小堆，田头杨树下铺着一块塑料布，六岁的小男孩坐在上面，旁边放一只磕了口子的搪瓷缸，远处打谷场上草垛和脱粒机模糊成一团。',
+      '1999 年 7 月的苏北稻田：稻穗压得低，父亲卷着裤腿弯腰割稻，镰刀停在半空，母亲在他身后把割下的稻码成小堆，田头杨树下铺着一块塑料布，六岁的小男孩坐在上面，旁边放一只磕了口子的搪瓷缸，远处打谷场上草垛和脱粒机模糊成一团。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hot July rice harvest in a northern Jiangsu village, 2000: ripe rice bending low in shallow muddy water, a young father in a worn shirt with trousers rolled to the knees bending to cut rice with a sickle, a young mother behind him stacking the cut sheaves, a six-year-old boy with a round face and flat crew cut sitting on a spread plastic sheet in the shade of a poplar at the field edge, an enamel mug with a chipped rim beside him, straw stacks, a wooden thresher and a small diesel engine faint in the distance, heat shimmer, sweat and dust, faces gentle and softly detailed, plain and tender."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A hot July rice harvest in a northern Jiangsu village, 1999: ripe rice bending low in shallow muddy water, a young father in a worn shirt with trousers rolled to the knees bending to cut rice with a sickle, a young mother behind him stacking the cut sheaves, a six-year-old boy with a round face and flat crew cut sitting on a spread plastic sheet in the shade of a poplar at the field edge, an enamel mug with a chipped rim beside him, straw stacks, a wooden thresher and a small diesel engine faint in the distance, heat shimmer, sweat and dust, faces gentle and softly detailed, plain and tender."
   },
   body: [
+    '七月的天亮得早。五点多，东边的天就泛白，田里的水映着光。稻子黄了，沉甸甸地压着，风一过，沙沙响成一片。',
     '双抢在七月。',
     '早稻要抢着割，晚稻要抢着插，前后十几天。误了时节，一年的收成就要打折。',
-    '那两年我还小。二〇〇〇年我六岁，第二年七岁。大人的事记不全，只记得热。',
+    '那两年我还小。一九九九年我六岁，第二年七岁。大人的事记不全，只记得热。',
     '天不亮父母就下田。灶上留一锅稀饭，母亲把我抱到田头的杨树底下。',
     '地上铺一块塑料布，四角压着土块。旁边放一只搪瓷缸，缸里是凉开水，缸口磕掉了一块瓷。',
     '她说，小苏宁，坐这儿，别往水沟边去。',
@@ -65,5 +66,5 @@ export default {
   ],
   reflection:
     '后来我在城里见过联合收割机，一天几十亩，谷子直接吐进编织袋，人站在田埂上看着，衣裳是干的。我却总想起那两个人：一个割，一个挑，中间隔着一整个正午的日头。那时候我不懂他们在赶什么。现在懂了，赶的是季节，季节不等人。',
-  note: '两岁时的地头记忆与抢场、换工的具体情状为文学性重构；双抢跨 2000、2001 两个夏天，占位日期取 2000 年 7 月 28 日。'
+  note: '两岁时的地头记忆与抢场、换工的具体情状为文学性重构；双抢跨 1999、2000 两个夏天，占位日期取 1999 年 7 月 28 日。'
 };

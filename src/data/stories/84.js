@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese office life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, no text, no letters, no watermark, 4:3 composition. An office workstation in a Suzhou industrial company around 2021: two monitors, one showing abstract code lines, the other a grid of production data, grey partition with a few handwritten sticky notes, an old mug and a stack of printed table schemas, a thin young man with short hair and glasses seen from behind in a dark jacket, warm desk lamp against cool afternoon window light, lawn outside, quiet and restrained."
   },
   body: [
+    '博世在园区的最西边，楼下一排广玉兰，春天开花的时候，白色的花朵比拳头大。',
     '我在博世的工位，三年里换过两次。',
     '第一次在三楼靠窗，第二次在四楼中间。桌上的东西一直是那几样：笔记本、显示器、一个用了很久的杯子、一叠打印的表结构。',
     '项目一个接一个。一个上线，另一个的需求就排上了。',

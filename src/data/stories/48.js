@@ -5,9 +5,9 @@ export default {
   date: '2011-10-12',
   chapter: 3,
   category: 'school',
-  keywords: ['近视', '配眼镜', '高二', '黑框', '看清'],
+  keywords: ['近视', '配眼镜', '高三', '黑框', '看清'],
   summary:
-    '高二那年，黑板上的字开始糊成一片。我去眼镜店验了光，戴上第一副黑框眼镜，走出店门，才发现树叶原来是一片一片的。',
+    '高三那年，黑板上的字开始糊成一片。我去眼镜店验了光，戴上第一副黑框眼镜，走出店门，才发现树叶原来是一片一片的。',
   cover: {
     src: 'images/stories/48.webp',
     alt: '眼镜店里，一个男生对着镜子试戴黑框眼镜，镜子里是他清晰起来的脸',
@@ -17,8 +17,9 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese city life 2000s–2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Inside a small optical shop in Huai'an, 2011: glass display counters of eyeglass frames, an eye chart on the wall, a thin teenage boy in a school jacket standing before a mirror trying on black-framed glasses, seen from the side and slightly behind, the shopkeeper's hands adjusting the temple, fluorescent light, autumn afternoon through the shop window, faces gentle and softly detailed, quiet and tender."
   },
   body: [
+    '秋天来得干，教室里总觉得有灰。风一过走廊，门上贴的课程表哗哗地响。',
     '一开始是黑板上的字。',
-    '高二那年秋天，我坐在教室第三排，黑板上的板书看得见，就是发虚，笔画套着笔画。',
+    '高三那年秋天，我坐在教室第三排，黑板上的板书看得见，就是发虚，笔画套着笔画。',
     '我以为是粉笔灰没擦干净。后来发现每一节课都这样，数学老师的板书，语文老师的板书，都一样。',
     '我开始往前倾。坐着看不清楚，就把上半身探出去，脖子伸得长长的。',
     '后排的同学拍我：你挡着了。我往回收一点，过一会儿又探出去。',

@@ -2,7 +2,7 @@ export default {
   id: 7,
   title: '大雪里的归途',
   period: '1994 年春节后',
-  date: '1994-01-15',
+  date: '1994-10-04',
   chapter: 1,
   category: 'family',
   keywords: ['大雪', '返乡', '编织袋', '拖拉机', '辽阳'],
@@ -17,7 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese Jiangsu rural life 1990s–2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A heavy snowfall on a northern Jiangsu dirt road in early 1994: a small farm tractor with a wooden trailer carrying two woven nylon bags, a pregnant young woman wrapped in an old military overcoat sitting on straw, a young man in a dark padded jacket turning his back to the wind beside her, snow covering the fields, two wheel ruts the only road, a low village and a bare old locust tree far ahead, figures seen from behind, faces gentle and softly detailed, cold and quiet."
   },
   body: [
-    '那个年，父母是在辽阳过的。',
+    '那个年，父母是在辽阳过的。腊月的雪一场接一场，饭店门口挂起红灯笼，玻璃上结着冰花，里头的人进进出出，带出一股热气。',
     '过完年没几天，他们就动身了。爷爷的电报早就到了，信也来了两封。父亲跟饭店的师傅说了，师傅抽了口烟，说，家里有事就回去吧。别让老人一个人扛。',
     '东西不多。两年攒下的家当，装进两只编织袋，一红一白，袋口用麻绳扎紧。另外还有一只旧帆布包，装着证件、几件换洗的衣裳，还有一沓信。',
     '那些信母亲一直带着。从辽阳到淮安，从淮安到小沈庄，后来搬了几回家，都还在。',

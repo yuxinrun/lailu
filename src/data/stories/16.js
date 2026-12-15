@@ -2,7 +2,7 @@ export default {
   id: 16,
   title: '骰子',
   period: '1999—2002',
-  date: '2000-02-05',
+  date: '1999-02-15',
   chapter: 2,
   category: 'family',
   keywords: ['爷爷', '骰子', '压岁钱', '羽毛球', '方糕'],
@@ -12,9 +12,9 @@ export default {
     src: 'images/stories/16.webp',
     alt: '冬夜堂屋里，老人和小男孩隔着八仙桌掷骰子，碗里两颗骰子，梁上一只灯泡',
     description:
-      '2000 年春节的小沈庄堂屋：一百瓦的灯泡把墙照得发白，八仙桌上铺着旧报纸，一只蓝边碗里躺着两颗牛骨骰子，戴解放帽的老人一手扶着桌沿，圆脸平头的男孩趴在桌边，桌上散着几张毛票。',
+      '1999 年春节的小沈庄堂屋：一百瓦的灯泡把墙照得发白，八仙桌上铺着旧报纸，一只蓝边碗里躺着两颗牛骨骰子，戴解放帽的老人一手扶着桌沿，圆脸平头的男孩趴在桌边，桌上散着几张毛票。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A winter night in a northern Jiangsu farmhouse during Spring Festival around 2000: a bare 100-watt bulb hanging from a beam throwing warm white light on whitewashed walls, an old square wooden table covered with newspaper, a blue-rimmed enamel bowl holding two bone dice, an elderly grandfather in a faded blue Mao cap and padded jacket leaning on the table, a round-faced boy with a flat crew cut lying half across the table edge watching the dice, a few small paper banknotes beside the bowl, a coal stove with a hissing kettle, calendar picture on the wall, warm and intimate, faces gentle and softly detailed."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A winter night in a northern Jiangsu farmhouse during Spring Festival around 1999: a bare 100-watt bulb hanging from a beam throwing warm white light on whitewashed walls, an old square wooden table covered with newspaper, a blue-rimmed enamel bowl holding two bone dice, an elderly grandfather in a faded blue Mao cap and padded jacket leaning on the table, a round-faced boy with a flat crew cut lying half across the table edge watching the dice, a few small paper banknotes beside the bowl, a coal stove with a hissing kettle, calendar picture on the wall, warm and intimate, faces gentle and softly detailed."
   },
   body: [
     '每年正月初一，吃过午饭，爷爷就把堂屋的灯拉亮。',

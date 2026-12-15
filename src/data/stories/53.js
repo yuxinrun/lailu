@@ -2,7 +2,7 @@ export default {
   id: 53,
   title: '凤凰城的夏天',
   period: '2013 年夏',
-  date: '2013-07-08',
+  date: '2013-07-20',
   chapter: 3,
   category: 'drift',
   keywords: ['暑假工', '保安', '凤凰城', '苏州', '体面'],
@@ -17,7 +17,8 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese suburban residential compound 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. The gate of a Chinese residential compound in Suzhou in the summer of 2013: a small white guard booth with notices taped inside the glass, a thin young security guard in a navy uniform and peaked cap standing at attention outside it, his right hand raised to the brim in a salute, a raised barrier and a dark sedan driving out, clipped hedges bleached by the sun, a plastic stool and an electric fan visible inside the booth, heat shimmer on the asphalt, faces gentle and softly detailed, quiet endurance."
   },
   body: [
-    '二〇一三年夏天，我放暑假。',
+    '二〇一三年的夏天，苏州热得像蒸笼。小区门口的柏油路被晒得发亮，站久了，鞋底都发粘。',
+    '那年夏天，我放暑假。',
     '课程考完，我从淮安坐车回杨口，在家待了三天。',
     '第四天早上，我跟母亲说，我想去苏州打工。',
     '她正在择菜，手停了一下，说，去那么远做什么。',

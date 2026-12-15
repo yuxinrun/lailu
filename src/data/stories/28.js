@@ -1,8 +1,8 @@
 export default {
   id: 28,
   title: '老虎鞋',
-  period: '1994—2002',
-  date: '2002-07-10',
+  period: '1994—2001',
+  date: '2001-07-10',
   chapter: 2,
   category: 'family',
   keywords: ['奶奶', '老虎鞋', '肚兜', '鞋底', '衣柜'],
@@ -12,12 +12,13 @@ export default {
     src: 'images/stories/28.webp',
     alt: '旧木桌上铺着一块蓝布，上面放着一双褪色的红布老虎鞋和一个绣虎头的肚兜，旁边是敞开的木衣柜',
     description:
-      '2002 年夏天的一间农舍：老木桌上铺一块蓝布，摆着一双小红布老虎鞋和一件暗红肚兜，虎头的黑线眼睛还清楚；旁边木衣柜开着一扇门，柜里叠着旧被褥，屋里有阳光和灰。',
+      '2001 年夏天的一间农舍：老木桌上铺一块蓝布，摆着一双小红布老虎鞋和一件暗红肚兜，虎头的黑线眼睛还清楚；旁边木衣柜开着一扇门，柜里叠着旧被褥，屋里有阳光和灰。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Summer 2002 inside an old northern Jiangsu farmhouse: a worn wooden table covered with a square of indigo cloth, on it a pair of small faded red cloth tiger-head baby shoes with black embroidered eyes and a little belly wrap with a tiger face, the fabric gently worn and one whisker missing, an old wooden wardrobe open beside it showing folded quilts, a woman's hands resting at the edge of the table, dust in a shaft of afternoon light, muted reds and blues, faces gentle and softly detailed, quiet and tender."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Summer 2001 inside an old northern Jiangsu farmhouse: a worn wooden table covered with a square of indigo cloth, on it a pair of small faded red cloth tiger-head baby shoes with black embroidered eyes and a little belly wrap with a tiger face, the fabric gently worn and one whisker missing, an old wooden wardrobe open beside it showing folded quilts, a woman's hands resting at the edge of the table, dust in a shaft of afternoon light, muted reds and blues, faces gentle and softly detailed, quiet and tender."
   },
   body: [
-    '我出生那年冬天，奶奶给我做了一双老虎鞋。',
+    '我出生那年冬天，雪下得大。屋檐下挂着冰凌，一冬天没化尽。堂屋里烧着灶，窗户上蒙一层水汽，抹开一小块，外头是白的。',
+    '奶奶给我做了一双老虎鞋。',
     '红布做鞋面，黄布做底衬，黑线绣眼睛。一小块一小块拼起来，剪得整整齐齐。红布是旧的，她一件褂子改的。',
     '先打袼褙。旧衣裳拆开剪成片，一层布刷一层浆糊，贴在门板上晒。',
     '晒干了揭下来，硬挺挺的，像一块薄板，掰一下会响。',
@@ -39,7 +40,7 @@ export default {
     '这些是我长大后听来的。我自己记得的，是后来柜子里那个布包。',
     '我四五岁上，脚长了，鞋塞不进去。母亲把它洗了洗，晾干，用一块蓝布包起来。',
     '布包成一个小方块，塞在衣柜最上头，压在被褥底下。',
-    '二〇〇二年夏天，奶奶走了。',
+    '二〇〇一年夏天，奶奶走了。',
     '过了些日子，母亲收拾她的东西，翻出一只针线篮。',
     '篮子是竹的，里头有顶针、锥子、两卷麻绳、一把豁了口的剪子，还有夹着鞋样子的旧书。',
     '她用过的那把锥子，木柄磨得凹下去一块，正好卡住手指。',

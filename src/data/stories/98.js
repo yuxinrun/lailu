@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A narrow rented apartment in Kunshan, 2020: a closed bedroom door with a strip of darkness beneath it, a young mother in a loose home shirt walking a crying baby back and forth in the small living room, a bottle and diapers on the sofa, a young man with glasses standing in the hallway between the two rooms not knowing which way to turn, afternoon light through a thin curtain, worn walls, faces gentle and softly detailed, tired and restrained."
   },
   body: [
+    '八月，昆山最闷的时候。家里的窗户整天开着，风扇从早转到晚，孩子睡着的时候，屋里才算安静。',
     '女儿是二〇二〇年七月生的。出了月子，家里商量过一件事：我妈要不要辞职，回来带孩子。',
     '那时候她和我爸都在峰实。她在车间，我爸在食堂，两个人一个厂，班次不一样。',
     '商量是在饭桌上说的。我爸不说话，扒饭。我妈说，再干两年。',

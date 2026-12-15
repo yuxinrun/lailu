@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. Night in a small new apartment in Kunshan, 2023: a coffee table with unopened parcels and a few crumpled shopping receipts, a young woman sitting at one end of the sofa hugging a cushion in silence, a thin man with glasses at the dining table with a phone and a pen, a small child peeking from behind a bedroom door, warm-white ceiling light, quiet tension without drama, faces gentle and softly detailed, restrained."
   },
   body: [
+    '新房的小区里种了不少树，夏天到了晚上，树底下坐满了人，说话声能飘到十几层。',
     '住进新房以后，我们吵架的次数多了。',
     '有时候为一个垃圾袋，有时候为一双没收的鞋，有时候只因为我回家晚说了句“忘了”。',
     '话从这些小东西开始，最后都会绕到同一件事上。',

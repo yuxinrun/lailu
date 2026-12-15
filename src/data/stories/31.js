@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A country road in northern Jiangsu in the early 2000s: an elderly shopkeeper wearing a faded blue Mao cap pedaling a rusty three-wheel cargo bicycle, his back bent forward, the open steel cargo box filled with cardboard cartons bound tightly with hemp rope, a small boy tucked into a hollow among the boxes with only his round face and one hand showing, a candy bag and a box of salt beside him, plastic sheeting folded under the cartons, harvested rice fields and a low concrete bridge behind, late afternoon light, dust on the road, faces gentle and softly detailed, plain and tender."
   },
   body: [
+    '从爷爷家到杨口，是一条土路。秋天收完稻子，路上落着一层稻粒，车轱辘碾过去，噼啪响。',
     '爷爷有一辆三轮车，脚踏的，后面一个铁皮车斗。',
     '车斗不高，我站在旁边，胸口刚过斗沿。',
     '车很旧，漆掉了大半，露出底下的铁。骑起来链盒哗啦哗啦响，像带着一串钥匙。',

@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A small noodle shop near a hospital entrance in Kunshan, June 2024: an old ceiling fan turning overhead, vinegar bottle and chili oil jar on the table, two bowls of noodles steaming, a Chinese man in his mid-fifties with short greying hair picking slices of beef from his bowl into the woman's bowl opposite him, the woman in a light jacket with sleeves rolled up, a younger man with glasses sitting beside them with an untouched bowl, midday light through the open shopfront, quiet and tender, faces gentle and softly detailed, restrained."
   },
   body: [
+    '六月的早上，天亮得早。小区里的树影还长，保安在门口洒水，把地扫了一遍。',
     '六月十二号，星期三，我带我爸妈去医院。我妈复查血糖。',
     '前一晚我在微信上跟她说，明早七点来接。她回了一个“好”，后面跟了一个笑脸。',
     '七点，他们已经在楼下等了。我爸拎着一个布袋，里面是病历本、检查单、保温杯，还有一小袋饼干。',

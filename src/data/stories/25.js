@@ -2,7 +2,7 @@ export default {
   id: 25,
   title: '两周一次',
   period: '2000—2003',
-  date: '2002-04-06',
+  date: '2001-04-06',
   chapter: 2,
   category: 'family',
   keywords: ['父亲', '杨口乡政府', '两周一次', '故事书', '香肠'],

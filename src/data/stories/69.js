@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese industrial suburb life 2010s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A logistics park gate outside Kunshan at dusk in autumn 2018: long corrugated metal fence, parked trucks with dusty wheels, a young man in a dark jacket sitting on the curb looking down at a glowing phone, dry grass at the roadside, warm low sunlight and long shadows, a distant guard booth, seen from behind and to the side, faces gentle and softly detailed, hesitant and quiet."
   },
   body: [
+    '花桥的物流园靠着公路，傍晚货车一辆接一辆往外开，扬起的灰落在路边的草叶上。秋天的太阳落得低，把铁皮围墙照成一片黄。',
     '在仓库的第二年，我算了一笔账。',
     '我二十四岁，做仓储管理员，一个月拿固定的钱，加一点点绩效。干得再熟，明年也还是这个数。',
     '组里有个老员工，干了六年，管着三个区。他的工资比我高一些，也就高一些。',

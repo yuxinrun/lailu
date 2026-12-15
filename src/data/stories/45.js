@@ -17,6 +17,7 @@ export default {
       "Warm watercolor and gouache illustration with fine pencil linework, Chinese small-town government office 2000s nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A corridor in a small township administrative office in northern Jiangsu in 2009: whitewashed walls with a green painted dado, a wooden bench along the wall, a high school boy in a loose blue-and-white tracksuit sitting with a photocopied sheet in his hand, the paper softened by sweat, a service window with frosted glass, a calendar and an enamel mug on the sill, bicycles parked outside the window, afternoon light falling in a long stripe, faces gentle and softly detailed, quiet hesitation."
   },
   body: [
+    '九月的清江中学，梧桐叶子刚开始黄。早上跑操，跑道边的草沾着露水，跑过去，裤脚湿一截。',
     '到清江中学的第一个月，班里点名。',
     '老师念到“于鑫”，我站起来说，到。',
     '念完，后排有人小声重复了一遍：于鑫。',

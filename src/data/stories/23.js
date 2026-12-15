@@ -1,8 +1,8 @@
 export default {
   id: 23,
   title: '课间十分钟',
-  period: '2001—2004',
-  date: '2001-09-10',
+  period: '2000—2004',
+  date: '2000-09-10',
   chapter: 2,
   category: 'school',
   keywords: ['课间', '弹珠', '画片', '跳皮筋', '手摇铃'],
@@ -12,9 +12,9 @@ export default {
     src: 'images/stories/23.webp',
     alt: '村小的泥操场上，几个孩子蹲着弹玻璃珠，女生在跳皮筋，红砖教室的廊下老师正摇着手铃',
     description:
-      '2001 年秋的苏北村小：操场是踩得发亮的泥地，几个男孩蹲在地上对着三个小坑弹玻璃珠，一个女孩在两根人腿撑起的皮筋中间抬脚，红砖平房的廊下，老师举着一只铁皮手摇铃，教室里木框窗户反着白光，空气里有浮土。',
+      '2000 年秋的苏北村小：操场是踩得发亮的泥地，几个男孩蹲在地上对着三个小坑弹玻璃珠，一个女孩在两根人腿撑起的皮筋中间抬脚，红砖平房的廊下，老师举着一只铁皮手摇铃，教室里木框窗户反着白光，空气里有浮土。',
     prompt:
-      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A village primary school playground in northern Jiangsu, early autumn 2001: a bare packed-earth yard polished by many feet, three small holes dug in the dirt, two boys crouching to flick glass marbles, other children slapping small printed picture cards on the ground, girls jumping a long rubber-band rope held between two classmates, a single-storey red-brick classroom building with wooden window frames behind, a teacher standing in the corridor holding a small brass hand bell, dust floating in the afternoon light, a concrete ping-pong table at the gate, faces gentle and softly detailed, lively and tender."
+      "Warm watercolor and gouache illustration with fine pencil linework, nostalgic Chinese picture-book memoir style, soft golden natural light, richly detailed lived-in environment, gentle expressive faces, restrained earthy palette of cream, brick red, ink blue and wheat, quiet cinematic mood, figures naturally placed, no text, no letters, no watermark, 4:3 composition. A village primary school playground in northern Jiangsu, early autumn 2000: a bare packed-earth yard polished by many feet, three small holes dug in the dirt, two boys crouching to flick glass marbles, other children slapping small printed picture cards on the ground, girls jumping a long rubber-band rope held between two classmates, a single-storey red-brick classroom building with wooden window frames behind, a teacher standing in the corridor holding a small brass hand bell, dust floating in the afternoon light, a concrete ping-pong table at the gate, faces gentle and softly detailed, lively and tender."
   },
   body: [
     '上课铃是手摇的，铁皮铃，老师站在廊下摇。',

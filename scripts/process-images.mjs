@@ -6,7 +6,8 @@ const root = process.cwd();
 const sourceDir = path.join(root, 'raw-images', 'generated');
 const outputRoot = path.join(root, 'public', 'images');
 
-const storyIds = Array.from({ length: 100 }, (_, index) => String(index + 1).padStart(2, '0'));
+const storyFiles = (await fs.readdir(path.join(root, 'src', 'data', 'stories'))).filter((file) => /^\d+\.js$/.test(file));
+const storyIds = storyFiles.map((file) => file.replace(/\.js$/, '')).sort((a, b) => Number(a) - Number(b));
 const portraits = ['me', 'father', 'mother', 'grandpa', 'grandma', 'great-grandma', 'wife', 'daughter', 'ouyang', 'lihengjun'];
 
 const targets = [
